@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N JOBNAME_100_P
+#PBS --group=hp230089
+#PBS -q SQUID
+#PBS -l elapstim_req=1:00:00
+
+#PBS -l cpunum_job=2
+#PBS -b 50
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+module load BaseCPU
+#module load BasePy
+python3  $PBS_O_WORKDIR/100Mpc_paralell.py > logfile_100Mpc_paralell
+
+

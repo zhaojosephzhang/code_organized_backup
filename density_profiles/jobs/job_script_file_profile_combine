@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -N JOBNAME_profile
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=40:00:00
+
+#PBS -l cpunum_job=1
+#PBS -b 1
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+module load BaseCPU
+#module load BasePy
+python3  $PBS_O_WORKDIR/density_profile.py > profile_2.txt 2>&1 & 

@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N DM_mn
+#PBS --group=hp240141
+#PBS -l elapstim_req=2:00:00,cpunum_job=60,memsz_job=248GB
+#PBS -b 56
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=60
+
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+#source activate zhangzhao-env
+conda activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+#emodule load mpi/latest
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "10-11" 200 > with_stellar_DM_map_process_thread_joblib_100_10_11_200.txt 2>&1 &
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "11-12" 200 > with_stellar_DM_map_process_thread_joblib_100_11_12_200.txt 2>&1 &
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "12-13" 200 > with_stellar_DM_map_process_thread_joblib_100_12_13_200.txt 2>&1 &
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "13-14" 200 > with_stellar_DM_map_process_thread_joblib_100_13_14_200.txt 2>&1 &
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "14-15" 200 > with_stellar_DM_map_process_thread_joblib_100_14_15_200.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 5 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_1D_map_joblib_withstellar.py "15" 10 > with_stellar_DM_map_process_thread_joblib_100_15.txt 2>&1 &

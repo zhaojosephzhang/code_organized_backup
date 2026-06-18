@@ -1,0 +1,177 @@
+input number: ['/sqfs2/cmc/1/home/z6b340/code/Halo_local_data_withstellar.py', '1', '0.6774', '18']
+Boxsize: [100]
+Boxname: ['018_f']
+tot_snapfile: 1
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: sphpos, Index: 130000000
+Processing particle type: sphpos, Index: 140000000
+Processing particle type: sphpos, Index: 150000000
+Processing particle type: sphpos, Index: 160000000
+Processing particle type: sphpos, Index: 170000000
+Processing particle type: sphpos, Index: 180000000
+Processing particle type: sphpos, Index: 190000000
+Processing particle type: sphpos, Index: 200000000
+Processing particle type: sphpos, Index: 210000000
+Processing particle type: sphpos, Index: 220000000
+Processing particle type: sphpos, Index: 230000000
+Processing particle type: sphpos, Index: 240000000
+Processing particle type: sphpos, Index: 250000000
+Processing particle type: sphpos, Index: 260000000
+Processing particle type: sphpos, Index: 270000000
+Processing particle type: sphpos, Index: 280000000
+Processing particle type: sphpos, Index: 290000000
+Processing particle type: sphpos, Index: 300000000
+Processing particle type: sphpos, Index: 310000000
+Processing particle type: sphpos, Index: 320000000
+Processing particle type: sphpos, Index: 330000000
+Processing particle type: sphpos, Index: 340000000
+Processing particle type: sphpos, Index: 350000000
+Processing particle type: sphpos, Index: 360000000
+Processing particle type: sphpos, Index: 370000000
+Processing particle type: sphpos, Index: 380000000
+Processing particle type: sphpos, Index: 390000000
+Processing particle type: sphpos, Index: 400000000
+Processing particle type: sphpos, Index: 410000000
+Processing particle type: sphpos, Index: 420000000
+Processing particle type: sphpos, Index: 430000000
+Processing particle type: sphpos, Index: 440000000
+Processing particle type: sphpos, Index: 450000000
+Processing particle type: sphpos, Index: 460000000
+Processing particle type: sphpos, Index: 470000000
+Processing particle type: sphpos, Index: 480000000
+Processing particle type: sphpos, Index: 490000000
+Processing particle type: sphpos, Index: 500000000
+Processing particle type: sphpos, Index: 510000000
+Processing particle type: sphpos, Index: 520000000
+Processing particle type: sphpos, Index: 530000000
+Processing particle type: sphpos, Index: 540000000
+Processing particle type: sphpos, Index: 550000000
+Processing particle type: sphpos, Index: 560000000
+Processing particle type: sphpos, Index: 570000000
+Processing particle type: sphpos, Index: 580000000
+Processing particle type: sphpos, Index: 590000000
+Processing particle type: sphpos, Index: 600000000
+Processing particle type: sphpos, Index: 610000000
+Processing particle type: sphpos, Index: 620000000
+Processing particle type: sphpos, Index: 630000000
+Processing particle type: sphpos, Index: 640000000
+Processing particle type: sphpos, Index: 650000000
+Processing particle type: sphpos, Index: 660000000
+Processing particle type: sphpos, Index: 670000000
+Processing particle type: sphpos, Index: 680000000
+Processing particle type: sphpos, Index: 690000000
+Processing particle type: sphpos, Index: 700000000
+Processing particle type: sphpos, Index: 710000000
+Processing particle type: sphpos, Index: 720000000
+Processing particle type: sphpos, Index: 730000000
+Processing particle type: sphpos, Index: 740000000
+Processing particle type: sphpos, Index: 750000000
+Processing particle type: sphpos, Index: 760000000
+Processing particle type: sphpos, Index: 770000000
+Processing particle type: sphpos, Index: 780000000
+Processing particle type: sphpos, Index: 790000000
+Processing particle type: sphpos, Index: 800000000
+Processing particle type: sphpos, Index: 810000000
+Processing particle type: sphpos, Index: 820000000
+Processing particle type: sphpos, Index: 830000000
+Processing particle type: sphpos, Index: 840000000
+Processing particle type: sphpos, Index: 850000000
+Processing particle type: sphpos, Index: 860000000
+Processing particle type: sphpos, Index: 870000000
+Processing particle type: sphpos, Index: 880000000
+Processing particle type: sphpos, Index: 890000000
+Processing particle type: sphpos, Index: 900000000
+Processing particle type: sphpos, Index: 910000000
+Processing particle type: sphpos, Index: 920000000
+Processing particle type: sphpos, Index: 930000000
+Processing particle type: sphpos, Index: 940000000
+Processing particle type: sphpos, Index: 950000000
+Processing particle type: sphpos, Index: 960000000
+Processing particle type: sphpos, Index: 970000000
+Processing particle type: sphpos, Index: 980000000
+Processing particle type: sphpos, Index: 990000000
+Processing particle type: sphpos, Index: 1000000000
+Processing particle type: sphpos, Index: 1010000000
+Processing particle type: sphpos, Index: 1020000000
+Processing particle type: sphpos, Index: 1030000000
+Processing particle type: sphpos, Index: 1040000000
+Processing particle type: starpos, Index: 0
+Processing particle type: starpos, Index: 10000000
+Processing particle type: starpos, Index: 20000000
+Processing particle type: starpos, Index: 30000000
+Processing particle type: starpos, Index: 40000000
+Processing particle type: starpos, Index: 50000000
+Processing particle type: starpos, Index: 60000000
+Processing particle type: starpos, Index: 70000000
+Processing particle type: starpos, Index: 80000000
+len_grid_indices: 1
+mass_min: 8.792012
+pos_max: 114.716576
+pos_max: 114.716576
+Total halos in snapfile 1: 1405474
+total_halos: 1405474
+data_content_len: 1
+Selected 123 halos in mass range 1.00e+10 - 3.16e+10
+Selected 123 halos in mass range 3.16e+10 - 1.00e+11
+Selected 123 halos in mass range 1.00e+11 - 3.16e+11
+Selected 123 halos in mass range 3.16e+11 - 1.00e+12
+Selected 123 halos in mass range 1.00e+12 - 3.16e+12
+Selected 123 halos in mass range 3.16e+12 - 1.00e+13
+Selected 123 halos in mass range 1.00e+13 - 3.16e+13
+Selected 123 halos in mass range 3.16e+13 - 1.00e+14
+Selected 41 halos in mass range 1.00e+14 - 3.16e+15
+ HaloRV:0.05446893721818924
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 123/1025. Estimated remaining time: 1 hours 40 minutes 59.96 seconds.
+ HaloRV:0.0817343145608902
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 246/1025. Estimated remaining time: 1 hours 24 minutes 58.40 seconds.
+ HaloRV:0.12082501500844955
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 369/1025. Estimated remaining time: 1 hours 10 minutes 53.61 seconds.
+ HaloRV:0.1672210991382599
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 492/1025. Estimated remaining time: 0 hours 56 minutes 39.17 seconds.
+ HaloRV:0.22706764936447144
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 615/1025. Estimated remaining time: 0 hours 44 minutes 24.80 seconds.
+ HaloRV:0.3753052055835724
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 738/1025. Estimated remaining time: 0 hours 32 minutes 7.39 seconds.
+ HaloRV:0.5003425478935242
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 861/1025. Estimated remaining time: 0 hours 19 minutes 12.52 seconds.
+ HaloRV:0.6407093405723572
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1405374 halos. 
+###################
+Processed snapfile 1/1, halo 984/1025. Estimated remaining time: 0 hours 5 minutes 8.74 seconds.
+Processed snapfile 1/1, halo 1025/1025. Estimated remaining time: 0 hours 0 minutes 0.00 seconds.
+all_DM_Haloinfo has been saved to /sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_18/Haloinfo_2RV_N500_B100_018_f_alongx_withstellar_addition.h5
+程序总运行时间为：2.26小时 

@@ -1,0 +1,38 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.8  Build 20221129 (id: 339ec755a1)
+[0] MPI startup(): Copyright (C) 2003-2022 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat"
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi.json" not found
+[0] MPI startup(): Unable to read tuning file for ch4 level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_network.json" not found
+[0] MPI startup(): Unable to read tuning file for net level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_node.json" not found
+[0] MPI startup(): Unable to read tuning file for shm level
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       1232021  cpu0310    {0}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA environment variable is not supported.
+[0] MPI startup(): Similar variables:
+[0] 	 I_MPI_RETURN_INTERNAL_MEM_NUMA
+[0] MPI startup(): To check the list of supported variables, use the impi_info utility or refer to https://software.intel.com/en-us/mpi-library/documentation/get-started.
+Start the DM_IGM calucalte part
+Starting to merge 1 files...
+All files are generated. Proceeding to merge...
+Merging file 1/1: /sqfs/home/z6b340/code/temp_file/temp_grid_density_0.npy merged successfully.
+All available files merged successfully. Total files merged: 1/1.
+max_grid_density: 3.0550341736055397e+70
+Grid density data saved to /sqfs/work/hp230089/z6b340/results/grid_density_parallel_0.h5

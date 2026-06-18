@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N Box_Connection
+#PBS --group=hp230089
+#PBS -q SQUID
+#PBS -l elapstim_req=24:00:00
+
+#PBS -l cpunum_job=1
+#PBS -b 30
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+module load BaseCPU
+#module load BasePy
+python3  $PBS_O_WORKDIR/DM_LC_Box_coneection_paralell.py > logfile_Box_nfile_coneection_P
+

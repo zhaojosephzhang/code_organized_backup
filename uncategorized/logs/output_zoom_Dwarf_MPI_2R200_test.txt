@@ -1,0 +1,330 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.8  Build 20221129 (id: 339ec755a1)
+[0] MPI startup(): Copyright (C) 2003-2022 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat"
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi.json" not found
+[0] MPI startup(): Unable to read tuning file for ch4 level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_network.json" not found
+[0] MPI startup(): Unable to read tuning file for net level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_node.json" not found
+[0] MPI startup(): Unable to read tuning file for shm level
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       33861    cpu7004    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): 1       11455    cpu6016    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): 2       71782    cpu6514    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA environment variable is not supported.
+[0] MPI startup(): Similar variables:
+[0] 	 I_MPI_RETURN_INTERNAL_MEM_NUMA
+[0] MPI startup(): To check the list of supported variables, use the impi_info utility or refer to https://software.intel.com/en-us/mpi-library/documentation/get-started.
+MPI Parallel Execution: 3 MPI processes, each using 50 CPU cores.
+Galaxy: Dwarf
+Mode: Center
+factor_R200: 2
+los_length: 0.0867 Mpc, n_bins: 444, Rd: 0.108375 Mpc
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/halo1858/snapshot_188...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.702
+Mass table: [0.00000000e+00 7.31765996e-07 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00]
+Total number of particles: [ 3289755  3307080        0        0    17325 17325456]
+
+reading 0th file.
+Number of particles in this file: [ 3289755  3307080        0        0    17325 17325456]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/halo1858/snapshot_188...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.702
+Mass table: [0.00000000e+00 7.31765996e-07 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00]
+Total number of particles: [ 3289755  3307080        0        0    17325 17325456]
+
+reading 0th file.
+Number of particles in this file: [ 3289755  3307080        0        0    17325 17325456]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/halo1858/snapshot_188...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.702
+Mass table: [0.00000000e+00 7.31765996e-07 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00]
+Total number of particles: [ 3289755  3307080        0        0    17325 17325456]
+
+reading 0th file.
+Number of particles in this file: [ 3289755  3307080        0        0    17325 17325456]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+Halomass0 =  1.1321110725402832
+HaloMV =  0.9332907795906067
+HaloRV =  0.04335030913352966
+Halomass0 =  1.1321110725402832
+HaloMV =  0.9332907795906067
+HaloRV =  0.04335030913352966
+Halomass0 =  1.1321110725402832
+HaloMV =  0.9332907795906067
+HaloRV =  0.04335030913352966
+start data storing
+start data storing
+start data storing
+Plotting N-R
+Galaxy_type, center_type, Halo_center: Dwarf, True, [13.7662344  13.51087093 13.58606148]
+Plotting N-R
+Galaxy_type, center_type, Halo_center: Dwarf, True, [13.7662344  13.51087093 13.58606148]
+Plotting N-R
+Galaxy_type, center_type, Halo_center: Dwarf, True, [13.7662344  13.51087093 13.58606148]
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:885: RuntimeWarning: divide by zero encountered in log10
+  data[i]["sphlogr"] = np.log10(np.sqrt(r2))
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:975: RuntimeWarning: invalid value encountered in divide
+  profile[i]["temperature"] = NT / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:982: RuntimeWarning: invalid value encountered in divide
+  profile[i]["pressure"] = NP / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:989: RuntimeWarning: invalid value encountered in divide
+  profile[i]["entropy"] = NS / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:1133: RuntimeWarning: divide by zero encountered in log10
+  "sphlogr": np.log10(np.sqrt(r2_sph)).astype(np.float32),
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:885: RuntimeWarning: divide by zero encountered in log10
+  data[i]["sphlogr"] = np.log10(np.sqrt(r2))
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:975: RuntimeWarning: invalid value encountered in divide
+  profile[i]["temperature"] = NT / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:982: RuntimeWarning: invalid value encountered in divide
+  profile[i]["pressure"] = NP / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:989: RuntimeWarning: invalid value encountered in divide
+  profile[i]["entropy"] = NS / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:1133: RuntimeWarning: divide by zero encountered in log10
+  "sphlogr": np.log10(np.sqrt(r2_sph)).astype(np.float32),
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:885: RuntimeWarning: divide by zero encountered in log10
+  data[i]["sphlogr"] = np.log10(np.sqrt(r2))
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:975: RuntimeWarning: invalid value encountered in divide
+  profile[i]["temperature"] = NT / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:982: RuntimeWarning: invalid value encountered in divide
+  profile[i]["pressure"] = NP / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:989: RuntimeWarning: invalid value encountered in divide
+  profile[i]["entropy"] = NS / N
+/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py:1133: RuntimeWarning: divide by zero encountered in log10
+  "sphlogr": np.log10(np.sqrt(r2_sph)).astype(np.float32),
+store the zoom-in data to zoomin_Dwarf_DM_results_10000_444_2R200.h5
+Task finished!
+store the zoom-in data to zoomin_Dwarf_DM_results_10000_444_2R200.h5
+Task finished!
+Computing DM_arr_global from n_e_arr1_global...
+store the zoom-in data to zoomin_Dwarf_DM_results_10000_444_2R200.h5
+Task finished!

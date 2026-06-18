@@ -1,0 +1,544 @@
+Directory /sqfs/work/hp240141/z6b340/results/Agora_figure already exists.
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/Zoom_in/snapshot_304/snapshot_304...
+This is cosmological run. Scaling code values to physical value.
+a = 0.7692203518368665, h = 0.702
+Mass table: [0.00000000e+00 1.97576819e-05 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00]
+Total number of particles: [13583965 14843736        0        0  1259771  4740809]
+
+reading 0th file.
+Number of particles in this file: [12568870 13754864        0        0  1257840  4428811]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [320644 342813      0      0    239 119055]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 2th file.
+Number of particles in this file: [208191 204153      0      0    240  49574]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 3th file.
+Number of particles in this file: [130648 151760      0      0    346  34044]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 4th file.
+Number of particles in this file: [109741 113100      0      0    279  33759]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 5th file.
+Number of particles in this file: [93563 99894     0     0   210 29138]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 6th file.
+Number of particles in this file: [78406 88440     0     0   325 24742]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 7th file.
+Number of particles in this file: [73902 88712     0     0   292 21686]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+num_cores: 76
+Process 0:   0%|          | 0/10000 [00:00<?, ?it/s]/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/externals/loky/backend/resource_tracker.py:314: UserWarning: resource_tracker: There appear to be 4 leaked file objects to clean up at shutdown
+  warnings.warn(
+/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/externals/loky/backend/resource_tracker.py:314: UserWarning: resource_tracker: There appear to be 82 leaked semlock objects to clean up at shutdown
+  warnings.warn(
+/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/externals/loky/backend/resource_tracker.py:314: UserWarning: resource_tracker: There appear to be 2 leaked folder objects to clean up at shutdown
+  warnings.warn(
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 0 PID 583657 RUNNING AT cpu1408
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

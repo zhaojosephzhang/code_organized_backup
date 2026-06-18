@@ -1,0 +1,10 @@
+[mpiexec@cpu0803] match_arg (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:91): unrecognized argument npernode
+[mpiexec@cpu0803] Similar arguments:
+[mpiexec@cpu0803] 	 np
+[mpiexec@cpu0803] 	 n
+[mpiexec@cpu0803] 	 envnone
+[mpiexec@cpu0803] 	 verbose
+[mpiexec@cpu0803] 	 perhost
+[mpiexec@cpu0803] HYD_arg_parse_array (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:128): argument matching returned error
+[mpiexec@cpu0803] mpiexec_get_parameters (../../../../../src/pm/i_hydra/mpiexec/mpiexec_params.c:1359): error parsing input array
+[mpiexec@cpu0803] main (../../../../../src/pm/i_hydra/mpiexec/mpiexec.c:1893): error parsing parameters

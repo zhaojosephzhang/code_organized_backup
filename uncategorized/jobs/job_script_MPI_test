@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N MPI_test
+#PBS --group=hp230089
+#PBS -l elapstim_req=00:05:00,cpunum_job=1
+#PBS -b 4
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 4  python3  MPI_test.py > MPI_test.txt

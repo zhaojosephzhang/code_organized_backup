@@ -1,0 +1,552 @@
+Input a_: [1]
+Input h_: [0.6774]
+Input Boxsize: [100]
+Input Boxname: ['20_n']
+Input impact parameter b: 0.1
+Input C_R_max (end_factor): 11
+Input data_source: halo2d
+Resolved files:
+Data_filepaths: ['/sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/data_100_020_NoBH_with_stellar.h5']
+Halo_filepaths: ['/sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/halo_100_020_NoBH_with_stellar.h5']
+['/sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/data_100_020_NoBH_with_stellar.h5'] ['/sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/halo_100_020_NoBH_with_stellar.h5']
+tot_snapfile: 1
+[Auto cosmology] snapfile 0: use HubbleParam=0.67742, Time=1.0 from data attributes.
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: sphpos, Index: 130000000
+Processing particle type: sphpos, Index: 140000000
+Processing particle type: sphpos, Index: 150000000
+Processing particle type: sphpos, Index: 160000000
+Processing particle type: sphpos, Index: 170000000
+Processing particle type: sphpos, Index: 180000000
+Processing particle type: sphpos, Index: 190000000
+Processing particle type: sphpos, Index: 200000000
+Processing particle type: sphpos, Index: 210000000
+Processing particle type: sphpos, Index: 220000000
+Processing particle type: sphpos, Index: 230000000
+Processing particle type: sphpos, Index: 240000000
+Processing particle type: sphpos, Index: 250000000
+Processing particle type: sphpos, Index: 260000000
+Processing particle type: sphpos, Index: 270000000
+Processing particle type: sphpos, Index: 280000000
+Processing particle type: sphpos, Index: 290000000
+Processing particle type: sphpos, Index: 300000000
+Processing particle type: sphpos, Index: 310000000
+Processing particle type: sphpos, Index: 320000000
+Processing particle type: sphpos, Index: 330000000
+Processing particle type: sphpos, Index: 340000000
+Processing particle type: sphpos, Index: 350000000
+Processing particle type: sphpos, Index: 360000000
+Processing particle type: sphpos, Index: 370000000
+Processing particle type: sphpos, Index: 380000000
+Processing particle type: sphpos, Index: 390000000
+Processing particle type: sphpos, Index: 400000000
+Processing particle type: sphpos, Index: 410000000
+Processing particle type: sphpos, Index: 420000000
+Processing particle type: sphpos, Index: 430000000
+Processing particle type: sphpos, Index: 440000000
+Processing particle type: sphpos, Index: 450000000
+Processing particle type: sphpos, Index: 460000000
+Processing particle type: sphpos, Index: 470000000
+Processing particle type: sphpos, Index: 480000000
+Processing particle type: sphpos, Index: 490000000
+Processing particle type: sphpos, Index: 500000000
+Processing particle type: sphpos, Index: 510000000
+Processing particle type: sphpos, Index: 520000000
+Processing particle type: sphpos, Index: 530000000
+Processing particle type: sphpos, Index: 540000000
+Processing particle type: sphpos, Index: 550000000
+Processing particle type: sphpos, Index: 560000000
+Processing particle type: sphpos, Index: 570000000
+Processing particle type: sphpos, Index: 580000000
+Processing particle type: sphpos, Index: 590000000
+Processing particle type: sphpos, Index: 600000000
+Processing particle type: sphpos, Index: 610000000
+Processing particle type: sphpos, Index: 620000000
+Processing particle type: sphpos, Index: 630000000
+Processing particle type: sphpos, Index: 640000000
+Processing particle type: sphpos, Index: 650000000
+Processing particle type: sphpos, Index: 660000000
+Processing particle type: sphpos, Index: 670000000
+Processing particle type: sphpos, Index: 680000000
+Processing particle type: sphpos, Index: 690000000
+Processing particle type: sphpos, Index: 700000000
+Processing particle type: sphpos, Index: 710000000
+Processing particle type: sphpos, Index: 720000000
+Processing particle type: sphpos, Index: 730000000
+Processing particle type: sphpos, Index: 740000000
+Processing particle type: sphpos, Index: 750000000
+Processing particle type: sphpos, Index: 760000000
+Processing particle type: sphpos, Index: 770000000
+Processing particle type: sphpos, Index: 780000000
+Processing particle type: sphpos, Index: 790000000
+Processing particle type: sphpos, Index: 800000000
+Processing particle type: sphpos, Index: 810000000
+Processing particle type: sphpos, Index: 820000000
+Processing particle type: sphpos, Index: 830000000
+Processing particle type: sphpos, Index: 840000000
+Processing particle type: sphpos, Index: 850000000
+Processing particle type: sphpos, Index: 860000000
+Processing particle type: sphpos, Index: 870000000
+Processing particle type: sphpos, Index: 880000000
+Processing particle type: sphpos, Index: 890000000
+Processing particle type: sphpos, Index: 900000000
+Processing particle type: sphpos, Index: 910000000
+Processing particle type: sphpos, Index: 920000000
+Processing particle type: sphpos, Index: 930000000
+Processing particle type: sphpos, Index: 940000000
+Processing particle type: sphpos, Index: 950000000
+Processing particle type: sphpos, Index: 960000000
+Processing particle type: sphpos, Index: 970000000
+Processing particle type: sphpos, Index: 980000000
+Processing particle type: sphpos, Index: 990000000
+Processing particle type: sphpos, Index: 1000000000
+Processing particle type: sphpos, Index: 1010000000
+Processing particle type: dmpos, Index: 0
+Processing particle type: dmpos, Index: 10000000
+Processing particle type: dmpos, Index: 20000000
+Processing particle type: dmpos, Index: 30000000
+Processing particle type: dmpos, Index: 40000000
+Processing particle type: dmpos, Index: 50000000
+Processing particle type: dmpos, Index: 60000000
+Processing particle type: dmpos, Index: 70000000
+Processing particle type: dmpos, Index: 80000000
+Processing particle type: dmpos, Index: 90000000
+Processing particle type: dmpos, Index: 100000000
+Processing particle type: dmpos, Index: 110000000
+Processing particle type: dmpos, Index: 120000000
+Processing particle type: dmpos, Index: 130000000
+Processing particle type: dmpos, Index: 140000000
+Processing particle type: dmpos, Index: 150000000
+Processing particle type: dmpos, Index: 160000000
+Processing particle type: dmpos, Index: 170000000
+Processing particle type: dmpos, Index: 180000000
+Processing particle type: dmpos, Index: 190000000
+Processing particle type: dmpos, Index: 200000000
+Processing particle type: dmpos, Index: 210000000
+Processing particle type: dmpos, Index: 220000000
+Processing particle type: dmpos, Index: 230000000
+Processing particle type: dmpos, Index: 240000000
+Processing particle type: dmpos, Index: 250000000
+Processing particle type: dmpos, Index: 260000000
+Processing particle type: dmpos, Index: 270000000
+Processing particle type: dmpos, Index: 280000000
+Processing particle type: dmpos, Index: 290000000
+Processing particle type: dmpos, Index: 300000000
+Processing particle type: dmpos, Index: 310000000
+Processing particle type: dmpos, Index: 320000000
+Processing particle type: dmpos, Index: 330000000
+Processing particle type: dmpos, Index: 340000000
+Processing particle type: dmpos, Index: 350000000
+Processing particle type: dmpos, Index: 360000000
+Processing particle type: dmpos, Index: 370000000
+Processing particle type: dmpos, Index: 380000000
+Processing particle type: dmpos, Index: 390000000
+Processing particle type: dmpos, Index: 400000000
+Processing particle type: dmpos, Index: 410000000
+Processing particle type: dmpos, Index: 420000000
+Processing particle type: dmpos, Index: 430000000
+Processing particle type: dmpos, Index: 440000000
+Processing particle type: dmpos, Index: 450000000
+Processing particle type: dmpos, Index: 460000000
+Processing particle type: dmpos, Index: 470000000
+Processing particle type: dmpos, Index: 480000000
+Processing particle type: dmpos, Index: 490000000
+Processing particle type: dmpos, Index: 500000000
+Processing particle type: dmpos, Index: 510000000
+Processing particle type: dmpos, Index: 520000000
+Processing particle type: dmpos, Index: 530000000
+Processing particle type: dmpos, Index: 540000000
+Processing particle type: dmpos, Index: 550000000
+Processing particle type: dmpos, Index: 560000000
+Processing particle type: dmpos, Index: 570000000
+Processing particle type: dmpos, Index: 580000000
+Processing particle type: dmpos, Index: 590000000
+Processing particle type: dmpos, Index: 600000000
+Processing particle type: dmpos, Index: 610000000
+Processing particle type: dmpos, Index: 620000000
+Processing particle type: dmpos, Index: 630000000
+Processing particle type: dmpos, Index: 640000000
+Processing particle type: dmpos, Index: 650000000
+Processing particle type: dmpos, Index: 660000000
+Processing particle type: dmpos, Index: 670000000
+Processing particle type: dmpos, Index: 680000000
+Processing particle type: dmpos, Index: 690000000
+Processing particle type: dmpos, Index: 700000000
+Processing particle type: dmpos, Index: 710000000
+Processing particle type: dmpos, Index: 720000000
+Processing particle type: dmpos, Index: 730000000
+Processing particle type: dmpos, Index: 740000000
+Processing particle type: dmpos, Index: 750000000
+Processing particle type: dmpos, Index: 760000000
+Processing particle type: dmpos, Index: 770000000
+Processing particle type: dmpos, Index: 780000000
+Processing particle type: dmpos, Index: 790000000
+Processing particle type: dmpos, Index: 800000000
+Processing particle type: dmpos, Index: 810000000
+Processing particle type: dmpos, Index: 820000000
+Processing particle type: dmpos, Index: 830000000
+Processing particle type: dmpos, Index: 840000000
+Processing particle type: dmpos, Index: 850000000
+Processing particle type: dmpos, Index: 860000000
+Processing particle type: dmpos, Index: 870000000
+Processing particle type: dmpos, Index: 880000000
+Processing particle type: dmpos, Index: 890000000
+Processing particle type: dmpos, Index: 900000000
+Processing particle type: dmpos, Index: 910000000
+Processing particle type: dmpos, Index: 920000000
+Processing particle type: dmpos, Index: 930000000
+Processing particle type: dmpos, Index: 940000000
+Processing particle type: dmpos, Index: 950000000
+Processing particle type: dmpos, Index: 960000000
+Processing particle type: dmpos, Index: 970000000
+Processing particle type: dmpos, Index: 980000000
+Processing particle type: dmpos, Index: 990000000
+Processing particle type: dmpos, Index: 1000000000
+Processing particle type: dmpos, Index: 1010000000
+Processing particle type: dmpos, Index: 1020000000
+Processing particle type: dmpos, Index: 1030000000
+Processing particle type: dmpos, Index: 1040000000
+Processing particle type: dmpos, Index: 1050000000
+Processing particle type: dmpos, Index: 1060000000
+Processing particle type: dmpos, Index: 1070000000
+Processing particle type: starpos, Index: 0
+Processing particle type: starpos, Index: 10000000
+Processing particle type: starpos, Index: 20000000
+Processing particle type: starpos, Index: 30000000
+Processing particle type: starpos, Index: 40000000
+Processing particle type: starpos, Index: 50000000
+Processing particle type: starpos, Index: 60000000
+Processing particle type: starpos, Index: 70000000
+Processing particle type: starpos, Index: 80000000
+Processing particle type: starpos, Index: 90000000
+Processing particle type: starpos, Index: 100000000
+Processing particle type: starpos, Index: 110000000
+Processing particle type: starpos, Index: 120000000
+Processing particle type: starpos, Index: 130000000
+Processing particle type: starpos, Index: 140000000
+len_grid_indices: 1
+Total halos in snapfile 1: 1289662
+total_halos: 1289662
+data_content_len: 1
+Selected 500 halos in mass range 1.00e+09 - 1.00e+10
+Selected 500 halos in mass range 1.00e+10 - 1.00e+11
+Selected 500 halos in mass range 1.00e+11 - 1.00e+12
+Selected 500 halos in mass range 1.00e+12 - 1.00e+13
+Selected 500 halos in mass range 1.00e+13 - 1.00e+14
+Selected 56 halos in mass range 1.00e+14 - 1.00e+15
+sphlogr shape: (239,)
+sphmass_near shape: (239,)
+f_e_near shape: (239,)
+weights shape: (239,)
+HaloRV: 0.026705377
+sphlogr shape: (2368,)
+sphmass_near shape: (2368,)
+f_e_near shape: (2368,)
+weights shape: (2368,)
+HaloRV: 0.034272637
+sphlogr shape: (99,)
+sphmass_near shape: (99,)
+f_e_near shape: (99,)
+weights shape: (99,)
+HaloRV: 0.030170385
+sphlogr shape: (59,)
+sphmass_near shape: (59,)
+f_e_near shape: (59,)
+weights shape: (59,)
+HaloRV: 0.025237586
+sphlogr shape: (104,)
+sphmass_near shape: (104,)
+f_e_near shape: (104,)
+weights shape: (104,)
+HaloRV: 0.033437442
+sphlogr shape: (141,)
+sphmass_near shape: (141,)
+f_e_near shape: (141,)
+weights shape: (141,)
+HaloRV: 0.025142057
+sphlogr shape: (744,)
+sphmass_near shape: (744,)
+f_e_near shape: (744,)
+weights shape: (744,)
+HaloRV: 0.031074142
+sphlogr shape: (2265,)
+sphmass_near shape: (2265,)
+f_e_near shape: (2265,)
+weights shape: (2265,)
+HaloRV: 0.03150448
+sphlogr shape: (712,)
+sphmass_near shape: (712,)
+f_e_near shape: (712,)
+weights shape: (712,)
+HaloRV: 0.034837045
+sphlogr shape: (127,)
+sphmass_near shape: (127,)
+f_e_near shape: (127,)
+weights shape: (127,)
+HaloRV: 0.027966795
+sphlogr shape: (1378,)
+sphmass_near shape: (1378,)
+f_e_near shape: (1378,)
+weights shape: (1378,)
+HaloRV: 0.03331862
+sphlogr shape: (340,)
+sphmass_near shape: (340,)
+f_e_near shape: (340,)
+weights shape: (340,)
+HaloRV: 0.031806253
+sphlogr shape: (120,)
+sphmass_near shape: (120,)
+f_e_near shape: (120,)
+weights shape: (120,)
+HaloRV: 0.027398687
+Processed snapfile 1/1, halo 501/2556. Estimated remaining time: 2 hours 8 minutes 52.22 seconds.
+[1.26809120e+12 4.80713701e+11 1.20859821e+11 4.40431843e+11
+ 2.94314819e+11 5.08426265e+11 2.88848027e+11 3.69323701e+11
+ 4.74627131e+11 3.04165373e+11 2.62078258e+11 1.49229643e+10
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00]
+sphlogr shape: (307,)
+sphmass_near shape: (307,)
+f_e_near shape: (307,)
+weights shape: (307,)
+HaloRV: 0.049919438
+sphlogr shape: (244,)
+sphmass_near shape: (244,)
+f_e_near shape: (244,)
+weights shape: (244,)
+HaloRV: 0.041249678
+sphlogr shape: (1461,)
+sphmass_near shape: (1461,)
+f_e_near shape: (1461,)
+weights shape: (1461,)
+HaloRV: 0.0629955
+sphlogr shape: (378,)
+sphmass_near shape: (378,)
+f_e_near shape: (378,)
+weights shape: (378,)
+HaloRV: 0.044893302
+sphlogr shape: (442,)
+sphmass_near shape: (442,)
+f_e_near shape: (442,)
+weights shape: (442,)
+HaloRV: 0.04771495
+sphlogr shape: (920,)
+sphmass_near shape: (920,)
+f_e_near shape: (920,)
+weights shape: (920,)
+HaloRV: 0.048689622
+sphlogr shape: (3260,)
+sphmass_near shape: (3260,)
+f_e_near shape: (3260,)
+weights shape: (3260,)
+HaloRV: 0.048469383
+sphlogr shape: (201,)
+sphmass_near shape: (201,)
+f_e_near shape: (201,)
+weights shape: (201,)
+HaloRV: 0.044261843
+Processed snapfile 1/1, halo 501/2556. Estimated remaining time: 5 hours 2 minutes 27.11 seconds.
+[1.24216268e+12 4.70898934e+11 8.43637098e+11 7.12741964e+10
+ 1.46802449e+11 2.08303634e+11 5.22802403e+10 6.17327084e+10
+ 3.26631893e+10 5.52995727e+10 4.00092930e+10 4.02046256e+10
+ 3.82791412e+10 4.72335063e+10 7.97070444e+10 5.91975969e+10
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00]
+sphlogr shape: (9277,)
+sphmass_near shape: (9277,)
+f_e_near shape: (9277,)
+weights shape: (9277,)
+HaloRV: 0.093234584
+sphlogr shape: (1757,)
+sphmass_near shape: (1757,)
+f_e_near shape: (1757,)
+weights shape: (1757,)
+HaloRV: 0.09131133
+sphlogr shape: (5045,)
+sphmass_near shape: (5045,)
+f_e_near shape: (5045,)
+weights shape: (5045,)
+HaloRV: 0.099566795
+sphlogr shape: (4094,)
+sphmass_near shape: (4094,)
+f_e_near shape: (4094,)
+weights shape: (4094,)
+HaloRV: 0.0981301
+Processed snapfile 1/1, halo 501/2556. Estimated remaining time: 8 hours 9 minutes 32.24 seconds.
+[1.27312008e+13 4.53565775e+12 3.18873580e+12 1.60021214e+12
+ 2.30682463e+12 1.27253247e+12 1.41965299e+12 1.34054170e+12
+ 1.10019308e+12 6.99016228e+11 2.77902592e+11 1.32681258e+11
+ 7.75230818e+10 4.77994654e+10 3.40364548e+10 2.68720028e+10
+ 2.30435237e+10 2.04981038e+10 1.20843234e+10]
+sphlogr shape: (65537,)
+sphmass_near shape: (65537,)
+f_e_near shape: (65537,)
+weights shape: (65537,)
+HaloRV: 0.18919899
+sphlogr shape: (39095,)
+sphmass_near shape: (39095,)
+f_e_near shape: (39095,)
+weights shape: (39095,)
+HaloRV: 0.24350443
+sphlogr shape: (367612,)
+sphmass_near shape: (367612,)
+f_e_near shape: (367612,)
+weights shape: (367612,)
+HaloRV: 0.30337754
+sphlogr shape: (28916,)
+sphmass_near shape: (28916,)
+f_e_near shape: (28916,)
+weights shape: (28916,)
+HaloRV: 0.22005925
+sphlogr shape: (159236,)
+sphmass_near shape: (159236,)
+f_e_near shape: (159236,)
+weights shape: (159236,)
+HaloRV: 0.29133072
+sphlogr shape: (122188,)
+sphmass_near shape: (122188,)
+f_e_near shape: (122188,)
+weights shape: (122188,)
+HaloRV: 0.27523842
+sphlogr shape: (35722,)
+sphmass_near shape: (35722,)
+f_e_near shape: (35722,)
+weights shape: (35722,)
+HaloRV: 0.19777627
+sphlogr shape: (58944,)
+sphmass_near shape: (58944,)
+f_e_near shape: (58944,)
+weights shape: (58944,)
+HaloRV: 0.2517905
+sphlogr shape: (956358,)
+sphmass_near shape: (956358,)
+f_e_near shape: (956358,)
+weights shape: (956358,)
+HaloRV: 0.31580606
+sphlogr shape: (505192,)
+sphmass_near shape: (505192,)
+f_e_near shape: (505192,)
+weights shape: (505192,)
+HaloRV: 0.26310074
+Processed snapfile 1/1, halo 501/2556. Estimated remaining time: 11 hours 42 minutes 23.48 seconds.
+[4.06165045e+13 2.56297363e+13 1.69880140e+13 1.33701754e+13
+ 1.10355704e+13 9.18945334e+12 7.13494004e+12 5.66319525e+12
+ 5.14799069e+12 2.14203241e+12 6.51590539e+11 2.74473574e+11
+ 1.39202718e+11 8.31059880e+10 5.95910101e+10 4.36266004e+10
+ 3.36996873e+10 2.85858375e+10 2.11722033e+10]
+sphlogr shape: (3950337,)
+sphmass_near shape: (3950337,)
+f_e_near shape: (3950337,)
+weights shape: (3950337,)
+HaloRV: 0.41849798
+sphlogr shape: (912660,)
+sphmass_near shape: (912660,)
+f_e_near shape: (912660,)
+weights shape: (912660,)
+HaloRV: 0.5893049
+sphlogr shape: (497437,)
+sphmass_near shape: (497437,)
+f_e_near shape: (497437,)
+weights shape: (497437,)
+HaloRV: 0.46300927
+sphlogr shape: (606531,)
+sphmass_near shape: (606531,)
+f_e_near shape: (606531,)
+weights shape: (606531,)
+HaloRV: 0.6267473
+sphlogr shape: (1075456,)
+sphmass_near shape: (1075456,)
+f_e_near shape: (1075456,)
+weights shape: (1075456,)
+HaloRV: 0.5716591
+sphlogr shape: (1099687,)
+sphmass_near shape: (1099687,)
+f_e_near shape: (1099687,)
+weights shape: (1099687,)
+HaloRV: 0.5005784
+sphlogr shape: (1669974,)
+sphmass_near shape: (1669974,)
+f_e_near shape: (1669974,)
+weights shape: (1669974,)
+HaloRV: 0.5792348
+sphlogr shape: (599303,)
+sphmass_near shape: (599303,)
+f_e_near shape: (599303,)
+weights shape: (599303,)
+HaloRV: 0.58110386
+sphlogr shape: (490891,)
+sphmass_near shape: (490891,)
+f_e_near shape: (490891,)
+weights shape: (490891,)
+HaloRV: 0.5311141
+Processed snapfile 1/1, halo 501/2556. Estimated remaining time: 18 hours 41 minutes 40.27 seconds.
+[6.73983110e+14 2.47151383e+14 1.40377318e+14 9.39776662e+13
+ 6.99350851e+13 5.16967125e+13 3.80160675e+13 2.98763468e+13
+ 2.49102260e+13 9.70484160e+12 3.20247887e+12 1.52295307e+12
+ 8.35624632e+11 5.03390118e+11 3.08210535e+11 2.00108105e+11
+ 1.49436223e+11 1.25870034e+11 4.85931256e+10]
+sphlogr shape: (11694765,)
+sphmass_near shape: (11694765,)
+f_e_near shape: (11694765,)
+weights shape: (11694765,)
+HaloRV: 1.632211
+Processed snapfile 1/1, halo 57/2556. Estimated remaining time: 230 hours 38 minutes 11.12 seconds.
+[1.82756824e+15 7.46814610e+14 4.27111942e+14 2.86613588e+14
+ 2.15598328e+14 1.64869972e+14 1.27435462e+14 1.05430649e+14
+ 9.08897204e+13 3.83502631e+13 1.52389475e+13 7.90057860e+12
+ 4.61139407e+12 2.96840636e+12 2.03220498e+12 1.38045230e+12
+ 9.83005384e+11 8.15128757e+11 2.16132376e+11]
+########################
+all_profile_path: /sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/all_profile_100_020_NoBH_morebin_ineq_outer_impact0p1_11RVnew.h5
+Halo_info_path: /sqfs/work/hp240141/z6b340/results/Halo_data_2D/snap_20/haloinfo_100_020_NoBH_morebin_ineq_outer_imapct0p1_11RVnew.h5
+########################
+Data storing part for Haloinfo_100
+Data storing part for profile_100
+finished the Data storing part
+Finished plotting for Box_100
+Data storing part for Halo informaiton
+Data storing part for overall profiles
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Finsh the plotting part 2
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:408: RuntimeWarning: divide by zero encountered in log10
+  "dmlogr": np.where(dist_DM > 0, np.log10(dist_DM), np.nan),
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:407: RuntimeWarning: divide by zero encountered in log10
+  "sphlogr": np.where(dist_sph > 0, np.log10(dist_sph), np.nan),
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:409: RuntimeWarning: divide by zero encountered in log10
+  "starlogr": np.where(dist_star > 0, np.log10(dist_star), np.nan),
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:265: RuntimeWarning: divide by zero encountered in log
+  log_data = np.log(data)
+/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/numpy/lib/function_base.py:4573: RuntimeWarning: invalid value encountered in subtract
+  diff_b_a = subtract(b, a)
+/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/numpy/lib/function_base.py:4575: RuntimeWarning: invalid value encountered in add
+  lerp_interpolation = asanyarray(add(a, diff_b_a * t, out=out))
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:512: UserWarning: Data has no positive values, and therefore cannot be log-scaled.
+  plt.yscale("log")
+/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py:488: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(figure_path, bbox_inches="tight", dpi=400)

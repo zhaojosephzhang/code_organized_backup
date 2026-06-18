@@ -1,0 +1,35 @@
+#!/bin/bash
+#PBS -N halo_star_f    
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=12:00:00
+#PBS -l cpunum_job=60
+#PBS -b 1  
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+#source activate zhangzhao-env
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+NP=1
+SNAP_NUM=15
+C_R_MAX=11
+AGN_TAG=n
+
+# Recommended input format: pass snap number, C_R_max, and AGN_TAG.
+# The script will read Time/HubbleParam from the data file automatically.
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np ${NP} \
+  python3 $PBS_O_WORKDIR/Halo_local_data_withstellar.py ${SNAP_NUM} ${C_R_MAX} ${AGN_TAG} \
+  > Halo_local_data_withstellar_${AGN_TAG}_${SNAP_NUM}.txt 2>&1 &
+
+# Optional legacy format (manual a/h):
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np ${NP} \
+#  python3 $PBS_O_WORKDIR/Halo_local_data_withstellar.py 1 0.6774 ${SNAP_NUM} ${C_R_MAX} ${AGN_TAG} \
+#  > Halo_local_data_withstellar_${AGN_TAG}_${SNAP_NUM}.txt 2>&1 &
+
+
+
+#python3 $PBS_O_WORKDIR/DM_Impact_factor.py > DM_Impact_2RV_B50_20.txt 2>&1 &

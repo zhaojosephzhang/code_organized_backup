@@ -1,0 +1,146 @@
+nohup: ignoring input
+Copying /sqfs/work/hp240141/CROCODILE/L100N1024_NoBH/output/snapdir_015 to /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output
+sending incremental file list
+snapdir_015/
+snapdir_015/snapshot_015.0.hdf5
+snapdir_015/snapshot_015.1.hdf5
+snapdir_015/snapshot_015.10.hdf5
+snapdir_015/snapshot_015.11.hdf5
+snapdir_015/snapshot_015.12.hdf5
+snapdir_015/snapshot_015.13.hdf5
+snapdir_015/snapshot_015.14.hdf5
+snapdir_015/snapshot_015.15.hdf5
+snapdir_015/snapshot_015.16.hdf5
+snapdir_015/snapshot_015.17.hdf5
+snapdir_015/snapshot_015.18.hdf5
+snapdir_015/snapshot_015.19.hdf5
+snapdir_015/snapshot_015.2.hdf5
+snapdir_015/snapshot_015.20.hdf5
+snapdir_015/snapshot_015.21.hdf5
+snapdir_015/snapshot_015.22.hdf5
+snapdir_015/snapshot_015.23.hdf5
+snapdir_015/snapshot_015.24.hdf5
+snapdir_015/snapshot_015.25.hdf5
+snapdir_015/snapshot_015.26.hdf5
+snapdir_015/snapshot_015.27.hdf5
+snapdir_015/snapshot_015.28.hdf5
+snapdir_015/snapshot_015.29.hdf5
+snapdir_015/snapshot_015.3.hdf5
+snapdir_015/snapshot_015.30.hdf5
+snapdir_015/snapshot_015.31.hdf5
+snapdir_015/snapshot_015.32.hdf5
+snapdir_015/snapshot_015.33.hdf5
+snapdir_015/snapshot_015.34.hdf5
+snapdir_015/snapshot_015.35.hdf5
+snapdir_015/snapshot_015.36.hdf5
+snapdir_015/snapshot_015.37.hdf5
+snapdir_015/snapshot_015.38.hdf5
+snapdir_015/snapshot_015.39.hdf5
+snapdir_015/snapshot_015.4.hdf5
+snapdir_015/snapshot_015.40.hdf5
+snapdir_015/snapshot_015.41.hdf5
+snapdir_015/snapshot_015.42.hdf5
+snapdir_015/snapshot_015.43.hdf5
+snapdir_015/snapshot_015.44.hdf5
+snapdir_015/snapshot_015.45.hdf5
+snapdir_015/snapshot_015.46.hdf5
+snapdir_015/snapshot_015.47.hdf5
+snapdir_015/snapshot_015.48.hdf5
+snapdir_015/snapshot_015.49.hdf5
+snapdir_015/snapshot_015.5.hdf5
+snapdir_015/snapshot_015.50.hdf5
+snapdir_015/snapshot_015.51.hdf5
+snapdir_015/snapshot_015.52.hdf5
+snapdir_015/snapshot_015.53.hdf5
+snapdir_015/snapshot_015.54.hdf5
+snapdir_015/snapshot_015.55.hdf5
+snapdir_015/snapshot_015.56.hdf5
+snapdir_015/snapshot_015.57.hdf5
+snapdir_015/snapshot_015.58.hdf5
+snapdir_015/snapshot_015.59.hdf5
+snapdir_015/snapshot_015.6.hdf5
+snapdir_015/snapshot_015.60.hdf5
+snapdir_015/snapshot_015.61.hdf5
+snapdir_015/snapshot_015.62.hdf5
+snapdir_015/snapshot_015.63.hdf5
+snapdir_015/snapshot_015.7.hdf5
+snapdir_015/snapshot_015.8.hdf5
+snapdir_015/snapshot_015.9.hdf5
+
+sent 259,621,268,564 bytes  received 1,236 bytes  387,783,823.45 bytes/sec
+total size is 259,557,896,161  speedup is 1.00
+nohup: ignoring input
+./copy_snapdir.sh: line 15: [: 0*: integer expression expected
+nohup: ignoring input
+./copy_snapdir.sh: line 15: [: 0*: integer expression expected
+nohup: ignoring input
+Copying /sqfs/work/hp240141/CROCODILE_v2/L100N1024_Fiducial/output/snapdir_020 to /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v2/output
+sending incremental file list
+snapdir_020/
+snapdir_020/snapshot_020.0.hdf5
+snapdir_020/snapshot_020.1.hdf5
+snapdir_020/snapshot_020.10.hdf5
+snapdir_020/snapshot_020.11.hdf5
+snapdir_020/snapshot_020.12.hdf5
+snapdir_020/snapshot_020.13.hdf5
+snapdir_020/snapshot_020.14.hdf5
+snapdir_020/snapshot_020.15.hdf5
+snapdir_020/snapshot_020.16.hdf5
+snapdir_020/snapshot_020.17.hdf5
+snapdir_020/snapshot_020.18.hdf5
+snapdir_020/snapshot_020.19.hdf5
+snapdir_020/snapshot_020.2.hdf5
+snapdir_020/snapshot_020.20.hdf5
+snapdir_020/snapshot_020.21.hdf5
+snapdir_020/snapshot_020.22.hdf5
+snapdir_020/snapshot_020.23.hdf5
+snapdir_020/snapshot_020.24.hdf5
+snapdir_020/snapshot_020.25.hdf5
+snapdir_020/snapshot_020.26.hdf5
+snapdir_020/snapshot_020.27.hdf5
+snapdir_020/snapshot_020.28.hdf5
+snapdir_020/snapshot_020.29.hdf5
+snapdir_020/snapshot_020.3.hdf5
+snapdir_020/snapshot_020.30.hdf5
+snapdir_020/snapshot_020.31.hdf5
+snapdir_020/snapshot_020.32.hdf5
+snapdir_020/snapshot_020.33.hdf5
+snapdir_020/snapshot_020.34.hdf5
+snapdir_020/snapshot_020.35.hdf5
+snapdir_020/snapshot_020.36.hdf5
+snapdir_020/snapshot_020.37.hdf5
+snapdir_020/snapshot_020.38.hdf5
+snapdir_020/snapshot_020.39.hdf5
+snapdir_020/snapshot_020.4.hdf5
+snapdir_020/snapshot_020.40.hdf5
+snapdir_020/snapshot_020.41.hdf5
+snapdir_020/snapshot_020.42.hdf5
+snapdir_020/snapshot_020.43.hdf5
+snapdir_020/snapshot_020.44.hdf5
+snapdir_020/snapshot_020.45.hdf5
+snapdir_020/snapshot_020.46.hdf5
+snapdir_020/snapshot_020.47.hdf5
+snapdir_020/snapshot_020.48.hdf5
+snapdir_020/snapshot_020.49.hdf5
+snapdir_020/snapshot_020.5.hdf5
+snapdir_020/snapshot_020.50.hdf5
+snapdir_020/snapshot_020.51.hdf5
+snapdir_020/snapshot_020.52.hdf5
+snapdir_020/snapshot_020.53.hdf5
+snapdir_020/snapshot_020.54.hdf5
+snapdir_020/snapshot_020.55.hdf5
+snapdir_020/snapshot_020.56.hdf5
+snapdir_020/snapshot_020.57.hdf5
+snapdir_020/snapshot_020.58.hdf5
+snapdir_020/snapshot_020.59.hdf5
+snapdir_020/snapshot_020.6.hdf5
+snapdir_020/snapshot_020.60.hdf5
+snapdir_020/snapshot_020.61.hdf5
+snapdir_020/snapshot_020.62.hdf5
+snapdir_020/snapshot_020.63.hdf5
+snapdir_020/snapshot_020.7.hdf5
+snapdir_020/snapshot_020.8.hdf5
+snapdir_020/snapshot_020.9.hdf5
+
+sent 259,874,866,366 bytes  received 1,236 bytes  398,275,659.16 bytes/sec
+total size is 259,811,432,078  speedup is 1.00

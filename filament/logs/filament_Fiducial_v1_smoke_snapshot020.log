@@ -1,0 +1,67 @@
+(cpu6619:0,1,2,3)
+
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.13  Build 20240515 (id: df72937)
+[0] MPI startup(): Copyright (C) 2003-2024 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200_x1.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx.dat"
+[0] MPI startup(): Number of NICs:  1 
+[0] MPI startup(): ===== NIC pinning on cpu6619 =====
+[0] MPI startup(): Rank    Thread id  Pin nic
+[0] MPI startup(): 0       0          mlx
+[0] MPI startup(): 1       0          mlx
+[0] MPI startup(): 2       0          mlx
+[0] MPI startup(): 3       0          mlx
+[0] MPI startup(): ===== CPU pinning =====
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       412848   cpu6619    {0,1,2,3}
+[0] MPI startup(): 1       412849   cpu6619    {0,1,2,3}
+[0] MPI startup(): 2       412850   cpu6619    {0,1,2,3}
+[0] MPI startup(): 3       412851   cpu6619    {0,1,2,3}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA=0
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+[rank 000/004] a=1.0, h=0.67742, Omega_b=0.0488911, Omega_m=0.3099, rbins=0.05-30.0 Mpc, N=40
+[rank 000/004] reading filament catalogue: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/Filaments_data/crocodile_galaxies_Mmin1e9.ascii.NDnet.SD.NDnet_s4.up.NDskl.S001.a.NDskl.npy
+[rank 000/004] N_filaments=5; length median=19.827 Mpc
+[rank 000/004] loading gas: PartType0/Coordinates
+[rank 002/004] loading gas: PartType0/Coordinates
+[rank 001/004] loading gas: PartType0/Coordinates
+[rank 003/004] loading gas: PartType0/Coordinates
+[rank 002/004] gas: N=103,879,676, Mtot=1.9320e+16 Msun
+[rank 002/004] loading dm: PartType1/Coordinates
+[rank 000/004] gas: N=103,879,676, Mtot=1.9320e+16 Msun
+[rank 000/004] loading dm: PartType1/Coordinates
+[rank 003/004] gas: N=103,879,676, Mtot=1.9320e+16 Msun
+[rank 003/004] loading dm: PartType1/Coordinates
+[rank 001/004] gas: N=103,879,676, Mtot=1.9320e+16 Msun
+[rank 001/004] loading dm: PartType1/Coordinates
+[rank 003/004] dm: N=107,374,182, Mtot=1.0693e+17 Msun
+[rank 003/004] loading star: PartType4/Coordinates
+[rank 002/004] dm: N=107,374,182, Mtot=1.0693e+17 Msun
+[rank 002/004] loading star: PartType4/Coordinates
+[rank 000/004] dm: N=107,374,182, Mtot=1.0693e+17 Msun
+[rank 000/004] loading star: PartType4/Coordinates
+[rank 001/004] dm: N=107,374,182, Mtot=1.0693e+17 Msun
+[rank 001/004] loading star: PartType4/Coordinates
+[rank 003/004] star: N=9,107,715, Mtot=7.0541e+14 Msun
+[rank 000/004] star: N=9,107,715, Mtot=7.0541e+14 Msun
+[rank 002/004] star: N=9,107,715, Mtot=7.0541e+14 Msun
+[rank 001/004] star: N=9,107,715, Mtot=7.0541e+14 Msun
+[rank 000/004] box densities [Msun/Mpc^3]: {'gas': 19320039756.620335, 'dm': 106928012431.20085, 'star': 705412117.6474891}
+[rank 000/004] valid profiles gathered: 5 / 5
+[rank 000/004] short: N=2
+[rank 000/004] long: N=2
+[rank 000/004] intermediate: N=1
+[rank 000/004] DONE in 0.238 h. Output: /sqfs/work/hp240141/z6b340/results/filament_profiles/Fiducial_v1/smoke_snapshot_020

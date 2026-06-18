@@ -1,0 +1,66 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N DM_mn
+#PBS --group=hp240141
+#PBS -l elapstim_req=24:00:00,cpunum_job=30,memsz_job=248GB
+#PBS -b 30
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+#PBS -T intmpi
+#PBS -v  OMP_NUM_THREADS=30
+#PBS -v LD_LIBRARY_PATH=/sqfs/home/z6b340/gsl/lib:/sqfs/home/z6b340/hdf5/lib:/sqfs/home/z6b340/fftw3/lib:/sqfs/home/z6b340/Grackle/lib:$LD_LIBRARY_PATH
+
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+#source activate zhangzhao-env
+conda activate zhangzhao-env
+#module load BaseGCC
+#module load BaseCPU
+#module load BasePy
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5\
+#       	-np 30\
+#       	-ppn 1\
+#	-genv I_MPI_PIN_DOMAIN=node\
+#       	-genv OMP_NUM_THREADS 30\
+#       	-print-rank-map\
+#	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer.py 1 > DM_map_observer_f.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer.py 0 > DM_map_observer_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 20 1 > DM_map_observer_20_f.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 20 0 > DM_map_observer_20_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 19 1 > DM_map_observer_19_f1.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 19 0 > DM_map_observer_19_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 18 1 > DM_map_observer_18_f.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 18 0 > DM_map_observer_18_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 17 1 > DM_map_observer_17_f.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 17 0 > DM_map_observer_17_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 16 1 > DM_map_observer_16_f.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 16 0 > DM_map_observer_16_n.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+#       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 15 1 > DM_map_observer_15_f.txt 2>&1 &
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 30 -ppn 1 -genv I_MPI_PIN_DOMAIN=node -genv OMP_NUM_THREADS 30 -print-rank-map\
+       	python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_observer_z.py 15 0 > DM_map_observer_15_n.txt 2>&1 &

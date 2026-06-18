@@ -1,0 +1,7 @@
+input number: ['/sqfs2/cmc/1/home/z6b340/code/Halo_local_data_withstellar.py', '15', '11']
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 0 PID 45885 RUNNING AT cpu1218
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

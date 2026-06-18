@@ -1,0 +1,37 @@
+[START] Ray tracing job started. pid=37166 cwd=/sqfs2/cmc/1/home/z6b340/code
+[ARGS] base_dir=/sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output agn=f level=9 snap=[12,20] nlos=100000 z_max=2.21 output_dir=/sqfs/work/hp240141/z6b340/results verbose=True
+[INIT] Output directories ready: /sqfs/work/hp240141/z6b340/results and /sqfs/work/hp240141/z6b340/results/figures
+[INIT] Found 2 snapshot files. Start loading...
+[LOAD] (1/2) /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/fullbox_012_f_lv9.hdf5
+[LOAD] done (1/2) z=2.2129 grid_len=512
+[LOAD] (2/2) /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/fullbox_020_f_lv9.hdf5
+[LOAD] done (2/2) z=0.0000 grid_len=512
+[INIT] Snapshot loading finished.
+=== Cosmology used ===
+h = 0.67742
+H0 = 67.742 km/s/Mpc
+Omega_m = 0.3090
+Omega_L = 0.6910
+=== Snapshots (sorted by z desc) ===
+z=2.212934  file=fullbox_012_f_lv9.hdf5
+z=0.000000  file=fullbox_020_f_lv9.hdf5
+===================================
+k=12670 z~1.107 A_z=0.000 B_z=2.213 a=0.03
+k=12671 z~1.107 A_z=0.000 B_z=2.213 a=0.09
+k=12672 z~1.107 A_z=0.000 B_z=2.213 a=0.16
+k=12673 z~1.107 A_z=0.000 B_z=2.213 a=0.22
+k=12674 z~1.107 A_z=0.000 B_z=2.213 a=0.28
+k=12675 z~1.107 A_z=0.000 B_z=2.213 a=0.34
+k=12676 z~1.107 A_z=0.000 B_z=2.213 a=0.41
+k=12677 z~1.107 A_z=0.000 B_z=2.213 a=0.47
+k=12678 z~1.108 A_z=0.000 B_z=2.213 a=0.53
+k=12679 z~1.108 A_z=0.000 B_z=2.213 a=0.59
+k=12680 z~1.108 A_z=0.000 B_z=2.213 a=0.66
+k=12681 z~1.108 A_z=0.000 B_z=2.213 a=0.72
+k=12682 z~1.108 A_z=0.000 B_z=2.213 a=0.78
+k=12683 z~1.108 A_z=0.000 B_z=2.213 a=0.84
+k=12684 z~1.108 A_z=0.000 B_z=2.213 a=0.91
+k=12685 z~1.108 A_z=0.000 B_z=2.213 a=0.97
+[PROG] k=   0/19447  z~0.000  snap_z~0.000  DM_mean~0.27
+[PROG] k=1944/19447  z~0.131  snap_z~0.000  DM_mean~119.39
+[PROG] k=3888/19447  z~0.271  snap_z~0.000  DM_mean~202.36

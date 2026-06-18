@@ -1,0 +1,1014 @@
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_018/snapshot_018...
+This is cosmological run. Scaling code values to physical value.
+a = 0.7771130109647322, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1043812146 1073741824          0          0   81156520     112353]
+
+reading 0th file.
+Number of particles in this file: [16028718 16348803        0        0  1398925     1335]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [17555750 17726726        0        0  1369983     1625]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 2th file.
+Number of particles in this file: [16903570 17070065        0        0  1384958     1536]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 3th file.
+Number of particles in this file: [16485378 16736441        0        0  1384681     1595]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 4th file.
+Number of particles in this file: [17568842 17681371        0        0  1469672     1628]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 5th file.
+Number of particles in this file: [17345098 17831616        0        0  1443113     1733]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 6th file.
+Number of particles in this file: [17347580 17691605        0        0  1365681     1792]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 7th file.
+Number of particles in this file: [17606931 18048353        0        0  1406025     1618]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 8th file.
+Number of particles in this file: [17285501 17503645        0        0  1384953     1620]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 9th file.
+Number of particles in this file: [17625634 17782501        0        0  1404170     1646]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 10th file.
+Number of particles in this file: [17327427 17765085        0        0  1436121     1634]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 11th file.
+Number of particles in this file: [17381908 17768362        0        0  1329093     1658]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 12th file.
+Number of particles in this file: [17642660 17971166        0        0  1329086     1693]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 13th file.
+Number of particles in this file: [18021034 18540600        0        0  1306473     1542]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 14th file.
+Number of particles in this file: [17436854 17814555        0        0  1339795     1588]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 15th file.
+Number of particles in this file: [17718751 18102293        0        0  1326546     1781]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 16th file.
+Number of particles in this file: [17719826 18196816        0        0  1297536     1811]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 17th file.
+Number of particles in this file: [17709169 18150294        0        0  1305800     1678]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 18th file.
+Number of particles in this file: [17897226 18028079        0        0  1283127     1687]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 19th file.
+Number of particles in this file: [17868042 18003626        0        0  1278339     1655]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 20th file.
+Number of particles in this file: [17817907 17884295        0        0  1250248     1634]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 21th file.
+Number of particles in this file: [16753429 17180084        0        0  1278179     1669]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 22th file.
+Number of particles in this file: [17699448 18017119        0        0  1296481     1723]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 23th file.
+Number of particles in this file: [17404618 17710673        0        0  1338378     1774]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 24th file.
+Number of particles in this file: [17839570 18127708        0        0  1335091     1835]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 25th file.
+Number of particles in this file: [17729890 17915211        0        0  1315883     1879]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 26th file.
+Number of particles in this file: [17978213 18388023        0        0  1339535     1806]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 27th file.
+Number of particles in this file: [17833374 18162747        0        0  1285194     1770]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 28th file.
+Number of particles in this file: [17909458 18217085        0        0  1309522     1791]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 29th file.
+Number of particles in this file: [17855237 18219302        0        0  1298366     1906]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 30th file.
+Number of particles in this file: [17354792 17630934        0        0  1268730     1891]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 31th file.
+Number of particles in this file: [17657486 18004543        0        0  1263883     1779]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 32th file.
+Number of particles in this file: [17369825 17855088        0        0  1344674     2030]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 33th file.
+Number of particles in this file: [17470280 17931946        0        0  1253554     1946]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 34th file.
+Number of particles in this file: [17953260 18179033        0        0  1270686     1939]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 35th file.
+Number of particles in this file: [17610249 18036901        0        0  1256687     1881]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 36th file.
+Number of particles in this file: [17696429 18150836        0        0  1287069     1921]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 37th file.
+Number of particles in this file: [17008373 17465838        0        0  1260129     1932]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 38th file.
+Number of particles in this file: [17213672 17609747        0        0  1260270     2053]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 39th file.
+Number of particles in this file: [17178037 17551020        0        0  1303262     1931]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 40th file.
+Number of particles in this file: [17164362 17563439        0        0  1284946     1911]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 41th file.
+Number of particles in this file: [17022345 17531755        0        0  1297175     2091]
+loading rho.
+	multipling by a^-3.0 h^2.0 to get physical value
+loading u.
+	multipling by a^0.0 h^0.0 to get physical value
+loading sphpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1.0 h^-1.0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value

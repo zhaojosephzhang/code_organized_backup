@@ -1,0 +1,575 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.13  Build 20240515 (id: df72937)
+[0] MPI startup(): Copyright (C) 2003-2024 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200_x1.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx.dat"
+[0] MPI startup(): Number of NICs:  1 
+[0] MPI startup(): ===== NIC pinning on cpu1406 =====
+[0] MPI startup(): Rank    Thread id  Pin nic
+[0] MPI startup(): 0       0          mlx
+[0] MPI startup(): ===== CPU pinning =====
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       1544346  cpu1406    {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,38,39,40,41,42,43,44,45,
+                                 46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72
+                                 ,73,74,75}
+[0] MPI startup(): 1       2099200  cpu0116    {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,38,39,40,41,42,43,44,45,
+                                 46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72
+                                 ,73,74,75}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA=0
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+Snapshots for noAGN:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+
+Snapshots for fiducial:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+R_max=2.0, R_num=2 -> step=1.0 ; C_list[0:5]=[0. 1. 2.] ... C_list[-1]=2.0
+mass_bin_log10=[10.0,11.0], z_target=0.0, z_tol=0.001
+Search Radius is 5 RV
+[Rank0] noBH: fb(<0.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Snapshots for noAGN:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+
+Snapshots for fiducial:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+Search Radius is 5 RV
+[Rank1] fiducial: fb(<0.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.37e+06, median rho_ratio=9.88e+00
+Cold condensed gas mass: 2.0601e+04
+Hot condensed gas mass: 7.4034e+04
+Cold IGM gas mass: 3.0755e+05
+Hot IGM gas mass: 1.4763e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [46388.855 38468.02  35331.77  29825.174 29678.053 28792.648 28144.645
+ 26996.176 24377.586 24238.443]
+M_FoF: [59558.062 53076.23  51185.49  55126.285 37902.098 34154.094 35742.76
+ 32684.191 57429.723 25788.754]
+Number of valid halos: 1289662
+Number of halos in mass range: 214561
+[      0      12      14      17      20      24      29      35      42
+      51      61      73      87     105     126     151     181     217
+     260     312     373     448     537     643     771     924    1107
+    1327    1591    1907    2285    2739    3282    3933    4714    5650
+    6771    8114    9725   11655   13967   16739   20061   24041   28812
+   34529   41381   49593   59434   71228   85362  102301  122601  146929
+  176084  211026  252900  303084  363226  435303  521682  625201  749262
+  897941 1076123 1289662]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.39e+06, median rho_ratio=1.01e+01
+Cold condensed gas mass: 1.1798e+04
+Hot condensed gas mass: 6.3386e+04
+Cold IGM gas mass: 3.0306e+05
+Hot IGM gas mass: 1.5537e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [45863.35  37699.87  35165.18  29812.225 29378.229 28882.996 27886.768
+ 26766.25  24306.498 23885.691]
+M_FoF: [59611.414 52625.055 51677.6   37990.77  54715.24  40808.17  35538.63
+ 32718.865 57095.457 25951.475]
+Number of valid halos: 1352720
+Number of halos in mass range: 215136
+[      0      12      15      18      22      26      32      38      45
+      55      65      79      94     113     135     162     194     233
+     279     335     401     480     575     689     826     989    1185
+    1419    1700    2037    2440    2922    3500    4193    5023    6016
+    7207    8632   10340   12386   14836   17771   21287   25499   30543
+   36585   43823   52493   62877   75316   90216  108064  129442  155049
+  185722  222464  266474  319190  382335  457972  548572  657096  787088
+  942797 1129309 1352720]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_n_z0.000_C0.0_M10.0_11.0.txt
+[Rank0] noBH: fb(<1.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_f_z0.000_C0.0_M10.0_11.0.txt
+[Rank1] fiducial: fb(<1.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.37e+06, median rho_ratio=9.88e+00
+Cold condensed gas mass: 2.0601e+04
+Hot condensed gas mass: 7.4034e+04
+Cold IGM gas mass: 3.0755e+05
+Hot IGM gas mass: 1.4763e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [46388.855 38468.02  35331.77  29825.174 29678.053 28792.648 28144.645
+ 26996.176 24377.586 24238.443]
+M_FoF: [59558.062 53076.23  51185.49  55126.285 37902.098 34154.094 35742.76
+ 32684.191 57429.723 25788.754]
+Number of valid halos: 1289662
+Number of halos in mass range: 214561
+[      0      12      14      17      20      24      29      35      42
+      51      61      73      87     105     126     151     181     217
+     260     312     373     448     537     643     771     924    1107
+    1327    1591    1907    2285    2739    3282    3933    4714    5650
+    6771    8114    9725   11655   13967   16739   20061   24041   28812
+   34529   41381   49593   59434   71228   85362  102301  122601  146929
+  176084  211026  252900  303084  363226  435303  521682  625201  749262
+  897941 1076123 1289662]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.39e+06, median rho_ratio=1.01e+01
+Cold condensed gas mass: 1.1798e+04
+Hot condensed gas mass: 6.3386e+04
+Cold IGM gas mass: 3.0306e+05
+Hot IGM gas mass: 1.5537e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [45863.35  37699.87  35165.18  29812.225 29378.229 28882.996 27886.768
+ 26766.25  24306.498 23885.691]
+M_FoF: [59611.414 52625.055 51677.6   37990.77  54715.24  40808.17  35538.63
+ 32718.865 57095.457 25951.475]
+Number of valid halos: 1352720
+Number of halos in mass range: 215136
+[      0      12      15      18      22      26      32      38      45
+      55      65      79      94     113     135     162     194     233
+     279     335     401     480     575     689     826     989    1185
+    1419    1700    2037    2440    2922    3500    4193    5023    6016
+    7207    8632   10340   12386   14836   17771   21287   25499   30543
+   36585   43823   52493   62877   75316   90216  108064  129442  155049
+  185722  222464  266474  319190  382335  457972  548572  657096  787088
+  942797 1129309 1352720]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_n_z0.000_C1.0_M10.0_11.0.txt
+[Rank0] noBH: fb(<2.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_f_z0.000_C1.0_M10.0_11.0.txt
+[Rank1] fiducial: fb(<2.0 R200) ...
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupMass
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.39e+06, median rho_ratio=1.01e+01
+Cold condensed gas mass: 1.1798e+04
+Hot condensed gas mass: 6.3386e+04
+Cold IGM gas mass: 3.0306e+05
+Hot IGM gas mass: 1.5537e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [45863.35  37699.87  35165.18  29812.225 29378.229 28882.996 27886.768
+ 26766.25  24306.498 23885.691]
+M_FoF: [59611.414 52625.055 51677.6   37990.77  54715.24  40808.17  35538.63
+ 32718.865 57095.457 25951.475]
+Number of valid halos: 1352720
+Number of halos in mass range: 215136
+[      0      12      15      18      22      26      32      38      45
+      55      65      79      94     113     135     162     194     233
+     279     335     401     480     575     689     826     989    1185
+    1419    1700    2037    2440    2922    3500    4193    5023    6016
+    7207    8632   10340   12386   14836   17771   21287   25499   30543
+   36585   43823   52493   62877   75316   90216  108064  129442  155049
+  185722  222464  266474  319190  382335  457972  548572  657096  787088
+  942797 1129309 1352720]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.37e+06, median rho_ratio=9.88e+00
+Cold condensed gas mass: 2.0601e+04
+Hot condensed gas mass: 7.4034e+04
+Cold IGM gas mass: 3.0755e+05
+Hot IGM gas mass: 1.4763e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.000e+01 (10^11.0)
+M_200: [46388.855 38468.02  35331.77  29825.174 29678.053 28792.648 28144.645
+ 26996.176 24377.586 24238.443]
+M_FoF: [59558.062 53076.23  51185.49  55126.285 37902.098 34154.094 35742.76
+ 32684.191 57429.723 25788.754]
+Number of valid halos: 1289662
+Number of halos in mass range: 214561
+[      0      12      14      17      20      24      29      35      42
+      51      61      73      87     105     126     151     181     217
+     260     312     373     448     537     643     771     924    1107
+    1327    1591    1907    2285    2739    3282    3933    4714    5650
+    6771    8114    9725   11655   13967   16739   20061   24041   28812
+   34529   41381   49593   59434   71228   85362  102301  122601  146929
+  176084  211026  252900  303084  363226  435303  521682  625201  749262
+  897941 1076123 1289662]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_n_z0.000_C2.0_M10.0_11.0.txt
+[DONE] fb(<Rcut) grid finished in 0.63 hours
+Outputs: one TXT per (sim,label,C) in storage_path with prefix fb_within_Rcut_*
+[OK] wrote fb profile txt: /sqfs/work/hp240141/z6b340/results/f_IGM_results/fb_within_Rcut_f_z0.000_C2.0_M10.0_11.0.txt

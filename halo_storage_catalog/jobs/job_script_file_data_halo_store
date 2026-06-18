@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N DH50_fiducial_18
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=40:00:00
+
+#PBS -l cpunum_job=1
+#PBS -b 1
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+#python3  $PBS_O_WORKDIR/data_halo_storing.py > logfile_data_halo_store_100_noAGN
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node  python3 $PBS_O_WORKDIR/data_halo_storing.py > logfile_data_halo_store_100_mix_fiducial
+

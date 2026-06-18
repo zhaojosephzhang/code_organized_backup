@@ -1,0 +1,57 @@
+#!/bin/bash
+#PBS -N FilamentFull
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=24:00:00,cpunum_job=8,memsz_job=248GB
+#PBS -b 4
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=1
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+
+SCRIPT=/sqfs/home/z6b340/code_organized/filament/scripts/filament_profiles_MPI_crocodile.py
+CATALOGUE=/sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/Filaments_data/crocodile_galaxies_Mmin1e9.ascii.NDnet.SD.NDnet_s4.up.NDskl.S001.a.NDskl.npy
+RESULT_ROOT=/sqfs/work/hp240141/z6b340/results/filament_profiles
+SNAPSHOT=snapdir_020/snapshot_020
+COMMON_ARGS="--snapshot ${SNAPSHOT} --filament-catalogue ${CATALOGUE} --box-size 100 --r-min 0.05 --r-max 30 --n-rbins 40 --length-split 9 20 --subsample 10"
+
+mpirun ${NQSV_MPIOPTS} \
+  -genv I_MPI_DEBUG 5 \
+  -np 8 \
+  -ppn 2 \
+  -genv I_MPI_PIN_DOMAIN=node \
+  -genv OMP_NUM_THREADS 1 \
+  -print-rank-map \
+  python3 ${SCRIPT} \
+  --base-path /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output \
+  --outdir ${RESULT_ROOT}/Fiducial_v1/snapshot_020_subsample10 \
+  ${COMMON_ARGS} > filament_Fiducial_v1_snapshot020_subsample10.log 2>&1
+
+# Enable these after the Fiducial_v1 full-filament run succeeds.
+# mpirun ${NQSV_MPIOPTS} \
+#   -genv I_MPI_DEBUG 5 \
+#   -np 8 \
+#   -ppn 2 \
+#   -genv I_MPI_PIN_DOMAIN=node \
+#   -genv OMP_NUM_THREADS 1 \
+#   -print-rank-map \
+#   python3 ${SCRIPT} \
+#   --base-path /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v2/output \
+#   --outdir ${RESULT_ROOT}/Fiducial_v2/snapshot_020_subsample10 \
+#   ${COMMON_ARGS} > filament_Fiducial_v2_snapshot020_subsample10.log 2>&1
+
+# mpirun ${NQSV_MPIOPTS} \
+#   -genv I_MPI_DEBUG 5 \
+#   -np 8 \
+#   -ppn 2 \
+#   -genv I_MPI_PIN_DOMAIN=node \
+#   -genv OMP_NUM_THREADS 1 \
+#   -print-rank-map \
+#   python3 ${SCRIPT} \
+#   --base-path /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output \
+#   --outdir ${RESULT_ROOT}/NoBH/snapshot_020_subsample10 \
+#   ${COMMON_ARGS} > filament_NoBH_snapshot020_subsample10.log 2>&1

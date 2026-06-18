@@ -1,0 +1,536 @@
+Directory /sqfs/work/hp230089/z6b340/results/Agora_figure_test already exists.
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/Zoom_in/snapshot_304/snapshot_304...
+This is cosmological run. Scaling code values to physical value.
+a = 0.7692203518368665, h = 0.702
+Mass table: [0.00000000e+00 1.97576819e-05 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00]
+Total number of particles: [13583965 14843736        0        0  1259771  4740809]
+
+reading 0th file.
+Number of particles in this file: [12568870 13754864        0        0  1257840  4428811]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [320644 342813      0      0    239 119055]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 2th file.
+Number of particles in this file: [208191 204153      0      0    240  49574]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 3th file.
+Number of particles in this file: [130648 151760      0      0    346  34044]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 4th file.
+Number of particles in this file: [109741 113100      0      0    279  33759]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 5th file.
+Number of particles in this file: [93563 99894     0     0   210 29138]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 6th file.
+Number of particles in this file: [78406 88440     0     0   325 24742]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 7th file.
+Number of particles in this file: [73902 88712     0     0   292 21686]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^-1 to get physical value
+num_cores: 76
+HaloRV: 201.28312706947327
+len_sphpos: 13583965
+Process 0:   0%|          | 0/10000 [00:00<?, ?it/s]Process 0:   1%|          | 76/10000 [11:40<25:25:20,  9.22s/it]Process 0:   2%|▏         | 152/10000 [23:27<25:20:42,  9.27s/it]Process 0:   2%|▏         | 228/10000 [35:15<25:12:51,  9.29s/it]Process 0:   3%|▎         | 304/10000 [46:57<24:57:38,  9.27s/it]Process 0:   4%|▍         | 380/10000 [58:39<24:44:34,  9.26s/it]Process 0:   5%|▍         | 456/10000 [1:10:16<24:27:32,  9.23s/it]Process 0:   5%|▌         | 532/10000 [1:22:13<24:27:10,  9.30s/it]Process 0:   6%|▌         | 608/10000 [1:34:08<24:20:42,  9.33s/it]Process 0:   7%|▋         | 684/10000 [1:45:59<24:09:43,  9.34s/it]Process 0:   8%|▊         | 760/10000 [1:57:41<23:53:24,  9.31s/it]Process 0:   8%|▊         | 836/10000 [2:09:28<23:41:12,  9.31s/it]Process 0:   9%|▉         | 912/10000 [2:21:23<23:34:06,  9.34s/it]Process 0:  10%|▉         | 988/10000 [2:33:04<23:17:13,  9.30s/it]Process 0:  11%|█         | 1064/10000 [2:45:01<23:11:33,  9.34s/it]Process 0:  11%|█▏        | 1140/10000 [2:57:02<23:06:15,  9.39s/it]Process 0:  12%|█▏        | 1216/10000 [3:08:47<22:49:18,  9.35s/it]Process 0:  13%|█▎        | 1292/10000 [3:20:38<22:37:35,  9.35s/it]Process 0:  14%|█▎        | 1368/10000 [3:32:14<22:16:49,  9.29s/it]Process 0:  14%|█▍        | 1444/10000 [3:44:00<22:05:05,  9.29s/it]Process 0:  15%|█▌        | 1520/10000 [3:55:37<21:48:29,  9.26s/it]Process 0:  16%|█▌        | 1596/10000 [4:07:43<21:48:47,  9.34s/it]Process 0:  17%|█▋        | 1672/10000 [4:19:43<21:42:28,  9.38s/it]Process 0:  17%|█▋        | 1748/10000 [4:31:21<21:22:32,  9.33s/it]Process 0:  18%|█▊        | 1824/10000 [4:43:07<21:09:14,  9.31s/it]Process 0:  19%|█▉        | 1900/10000 [4:54:45<20:51:53,  9.27s/it]Process 0:  20%|█▉        | 1976/10000 [5:06:35<20:42:52,  9.29s/it]Process 0:  21%|██        | 2052/10000 [5:18:25<20:33:06,  9.31s/it]Process 0:  21%|██▏       | 2128/10000 [5:30:05<20:17:21,  9.28s/it]Process 0:  22%|██▏       | 2204/10000 [5:41:44<20:02:24,  9.25s/it]Process 0:  23%|██▎       | 2280/10000 [5:53:45<19:59:59,  9.33s/it]Process 0:  24%|██▎       | 2356/10000 [6:05:25<19:43:48,  9.29s/it]Process 0:  24%|██▍       | 2432/10000 [6:17:12<19:32:20,  9.29s/it]Process 0:  25%|██▌       | 2508/10000 [6:29:02<19:22:15,  9.31s/it]Process 0:  26%|██▌       | 2584/10000 [6:40:46<19:08:44,  9.29s/it]Process 0:  27%|██▋       | 2660/10000 [6:52:44<19:02:32,  9.34s/it]Process 0:  27%|██▋       | 2736/10000 [7:04:34<18:50:53,  9.34s/it]Process 0:  28%|██▊       | 2812/10000 [7:16:18<18:36:31,  9.32s/it]Process 0:  29%|██▉       | 2888/10000 [7:28:10<18:26:24,  9.33s/it]Process 0:  30%|██▉       | 2964/10000 [7:40:19<18:23:20,  9.41s/it]Process 0:  30%|███       | 3040/10000 [7:52:26<18:17:07,  9.46s/it]Process 0:  31%|███       | 3116/10000 [8:04:09<17:57:51,  9.39s/it]Process 0:  32%|███▏      | 3192/10000 [8:16:00<17:44:41,  9.38s/it]Process 0:  33%|███▎      | 3268/10000 [8:27:54<17:33:01,  9.39s/it]Process 0:  33%|███▎      | 3344/10000 [8:39:25<17:11:31,  9.30s/it]Process 0:  34%|███▍      | 3420/10000 [8:51:32<17:08:21,  9.38s/it]Process 0:  35%|███▍      | 3496/10000 [9:03:44<17:04:49,  9.45s/it]Process 0:  36%|███▌      | 3572/10000 [9:15:24<16:45:09,  9.38s/it]Process 0:  36%|███▋      | 3648/10000 [9:27:11<16:30:34,  9.36s/it]Process 0:  37%|███▋      | 3724/10000 [9:39:07<16:20:47,  9.38s/it]Process 0:  38%|███▊      | 3800/10000 [9:50:46<16:03:29,  9.32s/it]Process 0:  39%|███▉      | 3876/10000 [10:02:31<15:49:58,  9.31s/it]Process 0:  40%|███▉      | 3952/10000 [10:14:20<15:39:02,  9.32s/it]Process 0:  40%|████      | 4028/10000 [10:26:05<15:26:00,  9.30s/it]Process 0:  41%|████      | 4104/10000 [10:37:48<15:12:37,  9.29s/it]Process 0:  42%|████▏     | 4180/10000 [10:49:28<14:58:44,  9.27s/it]Process 0:  43%|████▎     | 4256/10000 [11:01:03<14:43:33,  9.23s/it]Process 0:  43%|████▎     | 4332/10000 [11:12:34<14:27:57,  9.19s/it]Process 0:  44%|████▍     | 4408/10000 [11:24:29<14:22:20,  9.25s/it]Process 0:  45%|████▍     | 4484/10000 [11:36:07<14:08:41,  9.23s/it]Process 0:  46%|████▌     | 4560/10000 [11:47:54<13:58:52,  9.25s/it]Process 0:  46%|████▋     | 4636/10000 [11:59:48<13:51:03,  9.30s/it]Process 0:  47%|████▋     | 4712/10000 [12:11:38<13:40:26,  9.31s/it]Process 0:  48%|████▊     | 4788/10000 [12:23:38<13:33:02,  9.36s/it]Process 0:  49%|████▊     | 4864/10000 [12:35:19<13:17:45,  9.32s/it]Process 0:  49%|████▉     | 4940/10000 [12:47:06<13:05:22,  9.31s/it]Process 0:  50%|█████     | 5016/10000 [12:58:58<12:55:00,  9.33s/it]Process 0:  51%|█████     | 5092/10000 [13:10:37<12:40:06,  9.29s/it]Process 0:  52%|█████▏    | 5168/10000 [13:22:30<12:30:23,  9.32s/it]Process 0:  52%|█████▏    | 5244/10000 [13:34:10<12:15:58,  9.28s/it]Process 0:  53%|█████▎    | 5320/10000 [13:46:19<12:11:38,  9.38s/it]Process 0:  54%|█████▍    | 5396/10000 [13:58:07<11:58:07,  9.36s/it]Process 0:  55%|█████▍    | 5472/10000 [14:09:50<11:43:51,  9.33s/it]Process 0:  55%|█████▌    | 5548/10000 [14:21:47<11:34:26,  9.36s/it]Process 0:  56%|█████▌    | 5624/10000 [14:33:43<11:23:52,  9.38s/it]Process 0:  57%|█████▋    | 5700/10000 [14:45:47<11:15:07,  9.42s/it]Process 0:  58%|█████▊    | 5776/10000 [14:57:37<11:01:42,  9.40s/it]Process 0:  59%|█████▊    | 5852/10000 [15:09:15<10:45:20,  9.33s/it]Process 0:  59%|█████▉    | 5928/10000 [15:21:05<10:33:33,  9.34s/it]Process 0:  60%|██████    | 6004/10000 [15:32:53<10:21:24,  9.33s/it]Process 0:  61%|██████    | 6080/10000 [15:44:56<10:13:02,  9.38s/it]Process 0:  62%|██████▏   | 6156/10000 [15:56:46<10:00:29,  9.37s/it]Process 0:  62%|██████▏   | 6232/10000 [16:08:53<9:52:08,  9.43s/it] Process 0:  63%|██████▎   | 6308/10000 [16:20:37<9:37:13,  9.38s/it]Process 0:  64%|██████▍   | 6384/10000 [16:32:18<9:22:33,  9.33s/it]Process 0:  65%|██████▍   | 6460/10000 [16:44:06<9:10:25,  9.33s/it]Process 0:  65%|██████▌   | 6536/10000 [16:55:50<8:57:21,  9.31s/it]Process 0:  66%|██████▌   | 6612/10000 [17:07:49<8:48:11,  9.35s/it]Process 0:  67%|██████▋   | 6688/10000 [17:19:41<8:36:36,  9.36s/it]Process 0:  68%|██████▊   | 6764/10000 [17:31:24<8:23:03,  9.33s/it]Process 0:  68%|██████▊   | 6840/10000 [17:43:07<8:09:54,  9.30s/it]Process 0:  69%|██████▉   | 6916/10000 [17:54:51<7:57:35,  9.29s/it]Process 0:  70%|██████▉   | 6992/10000 [18:06:30<7:44:25,  9.26s/it]Process 0:  71%|███████   | 7068/10000 [18:18:26<7:34:57,  9.31s/it]Process 0:  71%|███████▏  | 7144/10000 [18:30:18<7:23:56,  9.33s/it]Process 0:  72%|███████▏  | 7220/10000 [18:42:15<7:13:36,  9.36s/it]Process 0:  73%|███████▎  | 7296/10000 [18:54:17<7:03:39,  9.40s/it]Process 0:  74%|███████▎  | 7372/10000 [19:06:16<6:52:31,  9.42s/it]Process 0:  74%|███████▍  | 7448/10000 [19:18:13<6:40:53,  9.43s/it]Process 0:  75%|███████▌  | 7524/10000 [19:29:56<6:26:49,  9.37s/it]Process 0:  76%|███████▌  | 7600/10000 [19:41:36<6:12:59,  9.32s/it]Process 0:  77%|███████▋  | 7676/10000 [19:53:25<6:01:09,  9.32s/it]Process 0:  78%|███████▊  | 7752/10000 [20:05:16<5:49:40,  9.33s/it]Process 0:  78%|███████▊  | 7828/10000 [20:16:53<5:36:03,  9.28s/it]Process 0:  79%|███████▉  | 7904/10000 [20:28:33<5:23:36,  9.26s/it]Process 0:  80%|███████▉  | 7980/10000 [20:40:12<5:11:08,  9.24s/it]Process 0:  81%|████████  | 8056/10000 [20:51:57<4:59:52,  9.26s/it]Process 0:  81%|████████▏ | 8132/10000 [21:03:36<4:47:35,  9.24s/it]Process 0:  82%|████████▏ | 8208/10000 [21:15:28<4:37:02,  9.28s/it]Process 0:  83%|████████▎ | 8284/10000 [21:27:20<4:26:04,  9.30s/it]Process 0:  84%|████████▎ | 8360/10000 [21:38:56<4:13:06,  9.26s/it]Process 0:  84%|████████▍ | 8436/10000 [21:50:40<4:01:21,  9.26s/it]Process 0:  85%|████████▌ | 8512/10000 [22:02:19<3:49:11,  9.24s/it]Process 0:  86%|████████▌ | 8588/10000 [22:14:04<3:37:42,  9.25s/it]Process 0:  87%|████████▋ | 8664/10000 [22:25:51<3:26:20,  9.27s/it]Process 0:  87%|████████▋ | 8740/10000 [22:37:23<3:13:39,  9.22s/it]Process 0:  88%|████████▊ | 8816/10000 [22:49:01<3:01:42,  9.21s/it]Process 0:  89%|████████▉ | 8892/10000 [23:00:51<2:50:47,  9.25s/it]Process 0:  90%|████████▉ | 8968/10000 [23:12:47<2:39:59,  9.30s/it]Process 0:  90%|█████████ | 9044/10000 [23:24:37<2:28:21,  9.31s/it]Process 0:  91%|█████████ | 9120/10000 [23:36:24<2:16:31,  9.31s/it]Process 0:  92%|█████████▏| 9196/10000 [23:48:08<2:04:33,  9.30s/it]Process 0:  93%|█████████▎| 9272/10000 [23:59:44<1:52:17,  9.26s/it]Process 0:  93%|█████████▎| 9348/10000 [24:11:40<1:41:05,  9.30s/it]Process 0:  94%|█████████▍| 9424/10000 [24:23:45<1:30:01,  9.38s/it]Process 0:  95%|█████████▌| 9500/10000 [24:35:26<1:17:44,  9.33s/it]Process 0:  96%|█████████▌| 9576/10000 [24:47:14<1:05:53,  9.32s/it]Process 0:  97%|█████████▋| 9652/10000 [24:59:11<54:16,  9.36s/it]  Process 0:  97%|█████████▋| 9728/10000 [25:10:53<42:15,  9.32s/it]Process 0:  98%|█████████▊| 9804/10000 [25:22:39<30:24,  9.31s/it]Process 0:  99%|█████████▉| 9880/10000 [25:34:29<18:38,  9.32s/it]Process 0: 100%|█████████▉| 9956/10000 [25:46:11<06:49,  9.30s/it]Process 0: 100%|██████████| 10000/10000 [25:55:14<00:00,  9.90s/it]Process 0: 100%|██████████| 10000/10000 [25:55:14<00:00,  9.33s/it]Process 0 - Total execution time: 93314.77 seconds
+

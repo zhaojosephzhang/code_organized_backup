@@ -1,0 +1,497 @@
+from cProfile import label
+import numpy as np
+import h5py
+import matplotlib.pyplot as plt
+from scipy.spatial import cKDTree
+from joblib import Parallel, delayed
+import multiprocessing
+from scipy.integrate import quad
+import astropy
+from astropy.io import ascii
+import astropy.units as u
+from matplotlib import units
+from numpy import histogram2d
+import matplotlib.colors as colors
+import bisect
+import math
+from math import atan
+import time
+import warnings
+import sys
+import os
+from numpy import array, sqrt, sin, cos, tan
+from mpl_toolkits.mplot3d import Axes3D
+import random
+import copy
+import re
+from astropy.cosmology import Planck15 as cosmo
+from scipy.optimize import root_scalar
+H0 = cosmo.H0
+from astropy.constants import G, c, m_e, m_p
+#print(H_mass_frac, He_mass_frac)
+#f_IGM =  0.65
+SPHmasstocgs =  1.989e+43
+Mpctokpc = 1e3
+warnings.simplefilter('always', RuntimeWarning)
+me = 9.1*10**-28
+mH = 1.67*10**-24
+mp = 1.67*10**-24
+solartog = 2.0*10**33
+# 宇宙学参数
+Omega_m = 0.31  # 物质密度参数
+Omega_Lambda = 0.69  # 暗能量密度参数
+H_0 = 67.66  # 哈勃常数，单位为 km/s/Mpc
+c = 299792.458  # 光速，单位为 km/s
+MpcTocm = 3.08567758*10**24
+directory_path = "/sqfs/work/hp230089/z6b340/results/"
+def format_mass_range(mass_range_key):
+    # 分割mass_range_key到两部分
+    parts = mass_range_key.split('-')
+    
+    # 将每部分转换为科学计数法并取对数，然后构造LaTeX格式的字符串
+    formatted_parts = [r'10^{' + f"{round(math.log10(float(part)),1)}" + '}' for part in parts]
+    
+    # 将转换后的部分再次组合
+    return '-'.join(formatted_parts)
+
+def log_mean_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    log_mean = np.nanmean(np.log(arr), axis=0)
+    return np.exp(log_mean)
+
+def linear_mean_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    linear_mean = np.nanmean(arr, axis=0)
+    return linear_mean
+
+def median_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    median = np.nanmedian(arr, axis=0)
+    return median
+
+def calculate_error_bands(data):
+    """
+    计算上下两条曲线作为误差范围。
+
+    参数：
+    data (numpy.ndarray): 数据数组。
+
+    返回：
+    (numpy.ndarray, numpy.ndarray): 返回上限曲线和下限曲线。
+    """
+    # 在对数空间中计算 percentiles
+    data[data == 0] = np.nan
+    log_data = np.log(data)
+
+    # 计算上下限
+    percentiles = [16, 84]  # 16th and 84th percentiles
+    percentile_values = np.nanpercentile(log_data, percentiles, axis=0)
+
+    # 上下限曲线
+    lower_bound_curve = percentile_values[0]
+    upper_bound_curve = percentile_values[1]
+
+    return np.exp(lower_bound_curve), np.exp(upper_bound_curve)
+# 假设共动距离为5330 Mpc
+
+def M6(r, r0, h, D):
+    ##unit in cm
+    d = np.sqrt((r-r0)**2)
+    q = d/h
+    V = [2.0, 2*np.pi*d, 4*np.pi*d**2]
+    sigma = np.array([1.0/120*3, 7.0/(478.0*np.pi)*3**2, 1.0/(120*np.pi)*3**3])
+    if q >= 0 and q < 1.0/3:
+        w = (3.0)**5*(1.0 - q)**5 - 6*(3.0)**5*(2.0/3-q)**5 + 15*(3)**5*(1.0/3-q)**5
+    elif q >= 1.0/3 and q < 2.0/3:
+        w = (3.0)**5*(1.0 - q)**5 - 6*(3.0)**5*(2.0/3-q)**5
+    elif q >= 2.0/3 and q < 1.0:
+        w = (3.0)**5*(1.0 - q)**5
+    else:
+        w = 0
+    W = h**(-D)*sigma[D-1]*w
+    return W
+# 计算共动距离和尺度因子的函数
+def comoving_distance(z):
+    integrand = lambda zp: 1.0 / np.sqrt(Omega_m * (1.0+zp)**3 + Omega_Lambda)
+    integral, _ = quad(integrand, 0, z)
+    return c/H_0 * integral
+
+def scale_factor(z):
+    return 1.0 / (1.0 + z)
+
+def log_mean_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    log_mean = np.nanmean(np.log(arr), axis=0)
+    return np.exp(log_mean)
+
+def linear_mean_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    linear_mean = np.nanmean(arr, axis=0)
+    return linear_mean
+
+def median_without_zeros(arr):
+    # 将数组中的零替换为NaN
+    arr[arr == 0] = np.nan
+    # 计算对数平均值，忽略NaN值
+    median = np.nanmedian(arr, axis=0)
+    return median
+
+def calculate_error_bands(data):
+    """
+    计算上下两条曲线作为误差范围。
+
+    参数：
+    data (numpy.ndarray): 数据数组。
+
+    返回：
+    (numpy.ndarray, numpy.ndarray): 返回上限曲线和下限曲线。
+    """
+    # 在对数空间中计算 percentiles
+    data[data == 0] = np.nan
+    log_data = np.log(data)
+
+    # 计算上下限
+    percentiles = [16, 84]  # 16th and 84th percentiles
+    percentile_values = np.nanpercentile(log_data, percentiles, axis=0)
+
+    # 上下限曲线
+    lower_bound_curve = percentile_values[0]
+    upper_bound_curve = percentile_values[1]
+
+    return np.exp(lower_bound_curve), np.exp(upper_bound_curve)
+
+# 已知共动距离，求红移和尺度因子的函数
+def find_redshift_and_scale_factor(dC):
+    # 定义被求解的方程
+    equation = lambda z: comoving_distance(z) - dC
+
+    # 使用root_scalar函数求解方程
+    sol = root_scalar(equation, bracket=[0, 10])
+
+    # 检查解是否收敛，如果不收敛则返回None
+    if not sol.converged:
+        return None, None
+
+    # 返回红移和尺度因子
+    z = sol.root
+    a = scale_factor(z)
+    return z, a
+def find_particles_within_RV_sph(pos, halo_center, RV, Lbox):
+    halo_center = np.mod(halo_center, Lbox)
+    pos = np.array(pos)
+    halo_center = np.array(halo_center)
+    tree = cKDTree(pos, boxsize=Lbox)
+    idx = tree.query_ball_point(halo_center, RV)
+    dist = np.sqrt(np.sum((pos[idx] - halo_center)**2, axis=1))
+    crossings = pos[idx] - halo_center
+    crossings = np.mod(crossings + Lbox/2, Lbox) - Lbox/2
+    crossing_dist = np.sqrt(np.sum((crossings)**2, axis=1))
+    mask = crossing_dist < dist
+    idx = np.array(idx)
+    idx[mask] = idx[mask] + len(pos)
+    dist[mask] = crossing_dist[mask]
+    return idx, dist
+
+def calc_ne_LOS_shifted(k, i, LOS_shifted, sphpos, h_smooth_max, Lbox, SPHmasstocgs, f_e, mp, Smoothlen):
+    ne_LC_shifted_k_i = 0
+    idx_LC, dist_LC = find_particles_within_RV_sph(sphpos, LOS_shifted[k][i], h_smooth_max, Lbox)
+    for j in range(len(idx_LC)):
+        if idx_LC[j] >= len(sphpos):
+            idx_LC[j] = idx_LC[j] - len(sphpos)
+        if dist_LC[j] >= Smoothlen[idx_LC[j]]:
+            continue
+        else:
+            weight = M6(dist_LC[j], 0, Smoothlen[idx_LC[j]], 3)
+            ne_LC_shifted_k_i += SPHmasstocgs[idx_LC[j]] * f_e[idx_LC[j]] / mp * weight
+    return ne_LC_shifted_k_i
+
+def get_halo_indices(halo_group):
+    halo_indices = []
+    for key in halo_group.keys():
+        idx = int(key.replace('halo_', ''))
+        halo_indices.append(idx)
+    return halo_indices
+
+# Function to load halo data
+def load_halo_data(directory_path):
+    #halo_100_noAGN = h5py.File(directory_path + "all_ne_DM_2RV_N500_B100_18_n_alongx.h5", 'r')
+    haloinfo_100_noAGN = h5py.File(directory_path + "all_DM_Haloinfo_2RV_N500_B100_18_n_alongx.h5", 'r')
+
+    #halo_100_AGN = h5py.File(directory_path + "all_ne_DM_2RV_N500_B100_18_f_alongx.h5", 'r')
+    haloinfo_100_AGN = h5py.File(directory_path + "all_DM_Haloinfo_2RV_N500_B100_18_f_alongx.h5", 'r')
+
+    #halo_500_noAGN = h5py.File(directory_path + "all_ne_DM_2RV_N500_B500_alongx.h5", 'r')
+    haloinfo_500_noAGN = h5py.File(directory_path + "all_DM_Haloinfo_2RV_N500_B500_24_n_alongx.h5", 'r')
+    
+    #data_100_noAGN = h5py.File(directory_path + "data_100_018_noAGN.h5", 'r')
+    #data_100_AGN = h5py.File(directory_path + "data_100_018_fiducial.h5", 'r')
+    #data_500_noAGN = h5py.File(directory_path + "data_500_024.h5", 'r')
+    #Halocenter_100_noAGN = data_100_noAGN['data']['halopos']
+    #Halocenter_100_AGN = data_100_AGN['data']['halopos']
+    #Halocenter_500_noAGN = data_500_noAGN['data']['halopos']
+    
+    return  haloinfo_100_noAGN, haloinfo_100_AGN, haloinfo_500_noAGN
+
+
+
+# Function to get top N halos by mass PRIVOUS
+def get_top_n_halos(halo_data, haloinfo_data, Halocenter, n=1):
+    top_halos = {}
+    for box_key, box_halo_data in halo_data.items():
+        box_halo_info_data = haloinfo_data[box_key]
+        for mass_range_key in box_halo_data.keys():
+            halo_masses = []
+            for Halo_idx in box_halo_data[mass_range_key].keys():
+                halomass = box_halo_data[mass_range_key][Halo_idx]['Halomass'][()]
+                halo_mv = box_halo_data[mass_range_key][Halo_idx]['Halo_MV'][()]
+                halo_rv = box_halo_data[mass_range_key][Halo_idx]['Halo_RV'][()]
+                idx = int(Halo_idx.replace('halo_', ''))
+                halo_center = Halocenter[idx]
+                halo_masses.append((Halo_idx, halomass, halo_mv, halo_rv, halo_center))
+            # 排序并获取前n个Halo
+            halo_masses.sort(key=lambda x: x[1], reverse=True)
+            top_halo_keys = halo_masses[:n]
+            if mass_range_key not in top_halos:
+                top_halos[mass_range_key] = {}
+            for key, halomass, halo_mv, halo_rv, halo_center in top_halo_keys:
+                top_halos[mass_range_key][key] = {
+                    'Halomass': halomass,
+                    'Halo_MV': halo_mv,
+                    'Halo_RV': halo_rv,
+                    "halo_center": halo_center,
+                    'halo_group': box_halo_data[mass_range_key][key],
+                    'sphpos': box_halo_info_data[mass_range_key][key]['sphpos'][()],
+                    'sphmass': box_halo_info_data[mass_range_key][key]['sphmass'][()],
+                    'smoothlen': box_halo_info_data[mass_range_key][key]['smoothlen'][()],
+                    'f_e': box_halo_info_data[mass_range_key][key]['f_e'][()]
+                }
+    return top_halos
+
+# Function to plot the halo maps
+def get_top_n_halos(haloinfo_data, n=1):
+    top_halos = {}
+    for box_key, box_halo_info_data in haloinfo_data.items():
+        for mass_range_key, mass_range_data in box_halo_info_data.items():
+            halo_masses = []
+            for Halo_idx in mass_range_data.keys():
+                halomass = mass_range_data[Halo_idx]['Halomass'][()]
+                halo_mv = mass_range_data[Halo_idx]['Halo_MV'][()]
+                halo_rv = mass_range_data[Halo_idx]['Halo_RV'][()]
+                halo_center = mass_range_data[Halo_idx]['halo_center'][()]
+                halo_masses.append((Halo_idx, halomass, halo_mv, halo_rv, halo_center))
+            # 排序并获取前n个Halo
+            halo_masses.sort(key=lambda x: x[1], reverse=True)
+            top_halo_keys = halo_masses[:n]
+            if mass_range_key not in top_halos:
+                top_halos[mass_range_key] = {}
+            for key, halomass, halo_mv, halo_rv, halo_center in top_halo_keys:
+                top_halos[mass_range_key][key] = {
+                    'Halomass': halomass,
+                    'Halo_MV': halo_mv,
+                    'Halo_RV': halo_rv,
+                    'halo_center': halo_center,
+                    'sphpos': mass_range_data[key]['sphpos'][()],
+                    'sphmass': mass_range_data[key]['sphmass'][()],
+                    'smoothlen': mass_range_data[key]['smoothlen'][()],
+                    'f_e': mass_range_data[key]['f_e'][()]
+                }
+    return top_halos
+
+# Function to calculate column density for a given halo
+# Function to calculate column density for a given halo
+# Function to calculate column density for a given halo
+save_path = "./"
+
+def calculate_column_density(halo, Lbox, grid_size = 100, z_grid_size = 10, axis=2):
+    #Lbox = 100.0  # Assuming the box size is 100 Mpc
+    HaloRV = halo['Halo_RV']
+    halo_center = halo['halo_center']
+    sphpos = halo['sphpos']
+    sphmass = halo['sphmass']*SPHmasstocgs
+    smoothlen = halo['smoothlen']
+    f_e = halo['f_e']
+    h_smooth_max = np.max(smoothlen)
+    
+    #grid_size = 10
+    #z_grid_size = 10
+    column_density_map = np.zeros((grid_size, grid_size))
+    bin_size = 2 * HaloRV / grid_size
+
+    # Set the appropriate bins and center based on the chosen axis
+    if axis == 0:
+        x_bins = np.linspace(halo_center[1] - 2 * HaloRV, halo_center[1] + 2 * HaloRV, grid_size)
+        y_bins = np.linspace(halo_center[2] - 2 * HaloRV, halo_center[2] + 2 * HaloRV, grid_size)
+        z_bins = np.linspace(halo_center[0] - 2 * HaloRV, halo_center[0] + 2 * HaloRV, z_grid_size)
+    elif axis == 1:
+        x_bins = np.linspace(halo_center[0] - 2 * HaloRV, halo_center[0] + 2 * HaloRV, grid_size)
+        y_bins = np.linspace(halo_center[2] - 2 * HaloRV, halo_center[2] + 2 * HaloRV, grid_size)
+        z_bins = np.linspace(halo_center[1] - 2 * HaloRV, halo_center[1] + 2 * HaloRV, z_grid_size)
+    else:
+        x_bins = np.linspace(halo_center[0] - 2 * HaloRV, halo_center[0] + 2 * HaloRV, grid_size)
+        y_bins = np.linspace(halo_center[1] - 2 * HaloRV, halo_center[1] + 2 * HaloRV, grid_size)
+        z_bins = np.linspace(halo_center[2] - 2 * HaloRV, halo_center[2] + 2 * HaloRV, z_grid_size)
+    Bin_edges_shifted = np.linspace(0, 4 * HaloRV, z_grid_size)
+    z_list = np.array([find_redshift_and_scale_factor(dC)[0] for dC in Bin_edges_shifted])
+    z_center = (z_list[1:] + z_list[:-1])/2
+    dz = np.zeros(len(z_list))
+    dz =  z_list[1:] - z_list[:-1]
+    c = 299792.458  # 光速，单位为 km/s
+    H_0 = 67.66  # 哈勃常数，单位为 km/s/Mpc
+    Omega_0 = 0.31  # 物质密度参数
+    Omega_Lambda = 0.69  # 暗能量密度参数
+    total_iterations = grid_size * grid_size
+    iteration = 0
+    start_time = time.time()
+    for i, x in enumerate(x_bins):
+        for j, y in enumerate(y_bins):
+            ne_LC_shifted = np.zeros(z_grid_size)
+            for k, z in enumerate(z_bins):
+                LOS_origin = [x, y, z]
+                LOS_shifted = LOS_origin
+                idx_LC, dist_LC = find_particles_within_RV_sph(sphpos, LOS_shifted, h_smooth_max, Lbox)
+                for m in range(len(idx_LC)):
+                    if idx_LC[m] >= len(sphpos):
+                        idx_LC[m] = idx_LC[m] - len(sphpos)
+                    if dist_LC[m] >= smoothlen[idx_LC[m]]:
+                        continue
+                    else:
+                        weight = M6(dist_LC[m]*MpcTocm, 0, smoothlen[idx_LC[m]]*MpcTocm, 3)
+                        ne_LC_shifted[k] += sphmass[idx_LC[m]] * f_e[idx_LC[m]] / 1.67e-24 * weight
+            DM = np.zeros(z_grid_size-1)
+            DM[0] = c / H_0 * ne_LC_shifted[0]*(1+z_center[0])* dz[0] / np.sqrt(Omega_m * (1 + z_center[0]) ** 3 + Omega_Lambda) * 1e6
+            for k in range(1,  z_grid_size-1):
+                DM[k] = DM[k - 1] + c / H_0 * ne_LC_shifted[k] * dz[k] / np.sqrt(Omega_m * (1 + z_center[k]) ** 3 + Omega_Lambda) * 1e6
+            column_density_map[i, j] = DM[-1]
+            iteration += 1
+
+            if iteration % (total_iterations // 100) == 0:  # 每完成 10% 的工作打印一次进度
+                elapsed_time = time.time() - start_time
+                progress = iteration / total_iterations * 100
+                estimated_total_time = elapsed_time / (iteration / total_iterations)
+                remaining_time = estimated_total_time - elapsed_time
+                print(f"Progress: {progress:.2f}%")
+                print(f"Elapsed time: {elapsed_time:.2f} seconds")
+                print(f"Estimated remaining time: {remaining_time:.2f} seconds")
+
+    total_time = time.time() - start_time
+    print(f"Total execution time: {total_time:.2f} seconds")
+    return column_density_map
+
+def calculate_DM_from_column_density(column_density_map, halo_center, HaloRV, grid_size):
+    x_bins = np.linspace(halo_center[0] - 2 * HaloRV, halo_center[0] + 2 * HaloRV, grid_size)
+    y_bins = np.linspace(halo_center[1] - 2 * HaloRV, halo_center[1] + 2 * HaloRV, grid_size)
+
+    b_values = []
+    DM_values = []
+    
+    for i, x in enumerate(x_bins):
+        for j, y in enumerate(y_bins):
+            b = np.sqrt((x - halo_center[0]) ** 2 + (y - halo_center[1]) ** 2)
+            b_values.append(b)
+            DM_values.append(column_density_map[i, j])
+
+    b_values = np.array(b_values)
+    DM_values = np.array(DM_values)
+
+    # Bin the b values and calculate the DM scatter within each bin
+    bin_edges = np.linspace(0, 2 * HaloRV, grid_size // 2)
+    binned_DM = [[] for _ in range(len(bin_edges) - 1)]
+
+    for b, DM in zip(b_values, DM_values):
+        bin_index = np.digitize(b, bin_edges) - 1
+        if 0 <= bin_index < len(binned_DM):
+            binned_DM[bin_index].append(DM)
+
+    bin_centers = (bin_edges[:-1] + bin_edges[1:]) / 2*1e3   #kpc
+    mean_DM = [log_mean_without_zeros(np.array(DM)) if len(DM) > 0 else 0 for DM in binned_DM]
+    std_DM = [np.std(np.array(DM)) if len(DM) > 0 else 0 for DM in binned_DM]
+    median_DM = [median_without_zeros(np.array(DM)) if len(DM) > 0 else 0 for DM in binned_DM]
+    lower_bound = []
+    upper_bound = []
+
+    for DM in binned_DM:
+        if len(DM) > 0:
+            lb, ub = calculate_error_bands(np.array(DM))
+            lower_bound.append(lb)
+            upper_bound.append(ub)
+        else:
+            lower_bound.append(0)
+            upper_bound.append(0)
+
+    return bin_centers, mean_DM, median_DM, lower_bound, upper_bound
+
+
+def save_to_hdf5(file_path, column_density_map, bin_centers, mean_DM, median_DM, lower_bound, upper_bound, halo):
+    with h5py.File(file_path, 'w') as f:
+        f.create_dataset('column_density_map', data=column_density_map)
+        f.create_dataset('bin_centers', data=bin_centers)
+        f.create_dataset('mean_DM', data=mean_DM)
+        f.create_dataset('median_DM', data=median_DM)
+        f.create_dataset('lower_bound', data=lower_bound)
+        f.create_dataset('upper_bound', data=upper_bound)
+
+        # Set attributes
+        f.attrs['halomass'] = halo['Halomass']
+        f.attrs['HaloMV'] = halo['Halo_MV']
+        f.attrs['HaloRV'] = halo['Halo_RV']
+
+
+def plot_halo_maps(halo_data, save_path, Lbox = 100, AGN_info = "n"):
+    for mass_bin, halos in halo_data.items():
+            if mass_bin == '3.16e+11-3.16e+12':
+                for halo_key, halo in halos.items():
+                    halomass = halo['Halomass']
+                    column_density_map = calculate_column_density(halo, Lbox, 100, 10)
+                    plt.imshow(column_density_map, cmap='viridis', origin='lower')
+                    plt.colorbar(label='DM [pc cm$^{-3}$]')
+                    halo_index = int(halo_key.replace('halo_', ''))
+                    plt.title(f'Halo {halo_index} ({Lbox} Mpc, {AGN_info})')
+                    plt.xlabel('X [kpc]')
+                    plt.ylabel('Y [kpc]')
+                    plt.savefig(f'{save_path}/{halo_index}_{Lbox}_{AGN_info}_DM_map_.png')
+                    plt.show()
+                    plt.close()
+                    bin_centers, mean_DM, median_DM, lower_bound, upper_bound = calculate_DM_from_column_density(
+                        column_density_map, halo['halo_center'], halo['Halo_RV'], grid_size=10)
+
+                    plt.plot(bin_centers, mean_DM, '-', label='Log Mean Curve')
+                    plt.plot(bin_centers, median_DM, '--', label='Median Curve')
+                    plt.fill_between(bin_centers, lower_bound, upper_bound, color='gray', alpha=0.3, label='Error bands')
+                    plt.title(f'Halo {halo_index} - DM-b Relation')
+                    plt.xlabel('b [kpc]')
+                    plt.ylabel('DM [pc cm$^{-3}$]')
+                    plt.legend()
+                    plt.yscale("log")
+                    plt.savefig(f'{save_path}/{halo_index}_{Lbox}_{AGN_info}_dm_b_relation.png')
+                    plt.show()
+                    plt.close()
+                    # Save to HDF5
+                    file_path = f'{directory_path}/DM_map_Halo{halo_index}.h5'
+                    save_to_hdf5(file_path, column_density_map, bin_centers, mean_DM, median_DM, lower_bound, upper_bound, halo)
+                
+haloinfo_100_noAGN, haloinfo_100_AGN, haloinfo_500_noAGN = load_halo_data(directory_path)
+top_halos_500_noAGN = get_top_n_halos(haloinfo_500_noAGN)
+plot_halo_maps(top_halos_500_noAGN, save_path, 500, "f")
+
+#directory_path = '/root/jupyter_notebook/user_work/results/'
+haloinfo_100_noAGN, haloinfo_100_AGN, haloinfo_500_noAGN = load_halo_data(directory_path)
+top_halos_500_noAGN = get_top_n_halos(haloinfo_500_noAGN)
+#top_halos_100_AGN = get_top_n_halos(haloinfo_500_AGN)
+#top_halos_500_noAGN = get_top_n_halos(halo_500_noAGN, haloinfo_500_noAGN)
+
+save_path = './'
+
+#plot_halo_maps_and_dm(top_halos_100_noAGN, save_path)
+
+plot_halo_maps(top_halos_500_noAGN, "./")
+

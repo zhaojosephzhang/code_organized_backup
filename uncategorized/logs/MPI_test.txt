@@ -1,0 +1,31 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.8  Build 20221129 (id: 339ec755a1)
+[0] MPI startup(): Copyright (C) 2003-2022 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.18.0-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/etc/tuning_icx_shm-ofi_mlx.dat"
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       134557   cpu5208    {0}
+[0] MPI startup(): 1       103200   cpu5019    {0}
+[0] MPI startup(): 2       31505    cpu4104    {0}
+[0] MPI startup(): 3       31492    cpu4517    {0}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA environment variable is not supported.
+[0] MPI startup(): Similar variables:
+[0] 	 I_MPI_RETURN_INTERNAL_MEM_NUMA
+[0] MPI startup(): To check the list of supported variables, use the impi_info utility or refer to https://software.intel.com/en-us/mpi-library/documentation/get-started.
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 0 PID 134557 RUNNING AT cpu5208
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

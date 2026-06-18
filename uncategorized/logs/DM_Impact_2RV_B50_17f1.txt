@@ -1,0 +1,76 @@
+Input a_: [1]
+Input h_: [0.6774]
+Input Boxsize: [50]
+Input Boxname: ['17_f1']
+Generated file_list:
+file_list:['data_50_020_fiducial_v1.h5', 'halo_50_020_fiducial_v1.h5']
+tot_snapfile: 1
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: starpos, Index: 0
+Processing particle type: starpos, Index: 10000000
+len_grid_indices: 1
+mass_min: 8.771151
+pos_max: 73.80945
+pos_max: 73.80945
+Total halos in snapfile 1: 167511
+total_halos: 167511
+data_content_len: 1
+Selected 500 halos in mass range 3.16e+10 - 3.16e+11
+Selected 500 halos in mass range 3.16e+11 - 3.16e+12
+Selected 222 halos in mass range 3.16e+12 - 3.16e+13
+Selected 28 halos in mass range 3.16e+13 - 3.16e+14
+Selected 0 halos in mass range 3.16e+14 - 3.16e+15
+ HaloRV:0.0657387524843216
+Inside function: process_halo_block
+We have processed 100 Halos, Left 167411 halos. 
+###################
+ne_DM_results[DM]:[6.82378962e+01 6.89822149e+01 6.92549990e+01 6.90524755e+01
+ 6.83814506e+01 6.72589724e+01 6.57116424e+01 6.37745828e+01
+ 6.14901141e+01 5.89062466e+01 3.74776543e+01 1.91802074e+01
+ 9.02361150e+00 4.49563438e+00 2.58673578e+00 1.82263451e+00
+ 1.52125527e+00 1.36551227e+00 1.24491156e+00 5.85897278e-01
+ 2.37675048e-01 1.58289095e-01 1.25507965e-01 9.88848972e-02
+ 7.88685083e-02 6.50548244e-02 5.55326927e-02]
+ HaloRV:0.06423021852970123
+Inside function: process_halo_block
+We have processed 200 Halos, Left 167311 halos. 
+###################
+ne_DM_results[DM]:[3.79010425 3.79432106 3.79791543 3.80088583 3.80323121 3.80495095
+ 3.80604491 3.80651338 3.80635712 3.80557732 3.78382076 3.73429153
+ 3.65892989 3.56044037 3.442145   3.30781619 3.16149729 3.00731864
+ 2.84931602 1.90792568 1.42305722 1.19586687 1.04633205 0.93814906
+ 0.85405563 0.78257554 0.72331162]
+ HaloRV:0.061720021069049835
+Inside function: process_halo_block
+We have processed 300 Halos, Left 167211 halos. 
+###################
+ne_DM_results[DM]:[0.53173124 0.53185248 0.53195614 0.53204221 0.53211067 0.53216153
+ 0.53219477 0.5322104  0.53220842 0.53218883 0.53158675 0.53017197
+ 0.52795498 0.52495154 0.52118247 0.51667347 0.51145477 0.50556091
+ 0.49903033 0.44114315 0.37192367 0.30767288 0.25955337 0.23104479
+ 0.21916941 0.21747575 0.21933677]
+Traceback (most recent call last):
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor_morebin.py", line 1008, in <module>
+    ne_DM_results, halo_local_data_selected = process_halo_block(selected_indices_range, data_content[i], halo_content[i]["Halomass"], halo_content[i]["HaloMV"], halo_content[i]["HaloRV"], Boxsize[i], Grid_indices[i], Grid_size[i], Xbins, a_[i], h_[i])
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor_morebin.py", line 638, in process_halo_block
+    ne_DM_results[j] = calculate_density_DM(halo_local_data[j], HaloRV[j], Halomass[j], HaloMV[j], halo_center, b_values, Lbox/h*a)
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor_morebin.py", line 467, in calculate_density_DM
+    h_smooth_max = np.max(h_smooth_local)
+  File "<__array_function__ internals>", line 200, in amax
+  File "/sqfs/home/z6b340/.local/lib/python3.8/site-packages/numpy/core/fromnumeric.py", line 2820, in amax
+    return _wrapreduction(a, np.maximum, 'max', axis, None, out,
+  File "/sqfs/home/z6b340/.local/lib/python3.8/site-packages/numpy/core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+ValueError: zero-size array to reduction operation maximum which has no identity

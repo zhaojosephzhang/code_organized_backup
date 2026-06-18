@@ -1,0 +1,385 @@
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_000n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType4/Masses
+Max sphpos for snapshot 0.0: 7.3700 Mpc
+Min sphpos for snapshot 0.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 0.0: 7.2909 Mpc
+Min halopos for snapshot 0.0: 0.0313 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 13
+Halo 0: ID=0, Center=[3.147207  4.3894997 6.7151527], R200=0.001984237926080823, M200=0.20755071938037872
+Halo 1: ID=1, Center=[0.8458323  1.8303506  0.77537704], R200=0.001851817942224443, M200=0.16870234906673431
+Halo 2: ID=2, Center=[0.18961681 5.839529   0.46596563], R200=0.0018206513486802578, M200=0.16035056114196777
+Halo 3: ID=3, Center=[3.8750234 3.7775187 6.7106595], R200=0.001814815797843039, M200=0.15879541635513306
+Halo 4: ID=4, Center=[4.7172165 2.754711  1.3067863], R200=0.0016752566443756223, M200=0.12491034716367722
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=19.03, f_IGM=1.0000
+Saved/Updated f_IGM data for z=19.029668 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_001n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType4/Masses
+Max sphpos for snapshot 1.0: 8.5739 Mpc
+Min sphpos for snapshot 1.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 1.0: 8.5692 Mpc
+Min halopos for snapshot 1.0: 0.0023 Mpc
+region counts: 19
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 442
+Halo 0: ID=0, Center=[1.7113459 3.9916372 5.5296664], R200=0.0033893773797899485, M200=0.6571664214134216
+Halo 1: ID=1, Center=[8.098145 1.115819 4.252665], R200=0.0033088442869484425, M200=0.6113895773887634
+Halo 2: ID=2, Center=[4.512154  4.3993044 7.814152 ], R200=0.0032492312602698803, M200=0.5789414644241333
+Halo 3: ID=3, Center=[3.6647804 5.1096115 7.8239794], R200=0.003194881370291114, M200=0.5503808259963989
+Halo 4: ID=4, Center=[5.819311  2.1721463 6.3916864], R200=0.003189564449712634, M200=0.5475930571556091
+[  0   6  13  20  27  34  41  48  55  62  69  75  82  89  96 103 110 117
+ 124 131 138 145 151 158 165 172 179 186 193 200 207 214 221 227 234 241
+ 248 255 262 269 276 283 290 296 303 310 317 324 331 338 345 352 359 366
+ 372 379 386 393 400 407 414 421 428 435 442]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=16.22, f_IGM=1.0000
+Saved/Updated f_IGM data for z=16.217268 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_002n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType4/Masses
+Max sphpos for snapshot 2.0: 9.9744 Mpc
+Min sphpos for snapshot 2.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 2.0: 9.9744 Mpc
+Min halopos for snapshot 2.0: 0.0003 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 5849
+Halo 0: ID=0, Center=[7.790694  9.847767  7.0599957], R200=0.005827521905303001, M200=2.1219863891601562
+Halo 1: ID=1, Center=[9.437553  1.2941504 4.9426327], R200=0.0057927705347537994, M200=2.083853006362915
+Halo 2: ID=2, Center=[3.9309857 3.262911  4.6461134], R200=0.005719851702451706, M200=2.006308078765869
+Halo 3: ID=3, Center=[1.985541  4.6417494 6.4281487], R200=0.005473462399095297, M200=1.757967233657837
+Halo 4: ID=4, Center=[0.11263787 5.1119547  7.166376  ], R200=0.005416956264525652, M200=1.7042795419692993
+[   0   91  182  274  365  456  548  639  731  822  913 1005 1096 1188
+ 1279 1370 1462 1553 1645 1736 1827 1919 2010 2101 2193 2284 2376 2467
+ 2558 2650 2741 2833 2924 3015 3107 3198 3290 3381 3472 3564 3655 3747
+ 3838 3929 4021 4112 4203 4295 4386 4478 4569 4660 4752 4843 4935 5026
+ 5117 5209 5300 5392 5483 5574 5666 5757 5849]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=13.80, f_IGM=0.9999
+Saved/Updated f_IGM data for z=13.799763 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_003n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType4/Masses
+Max sphpos for snapshot 3.0: 11.6876 Mpc
+Min sphpos for snapshot 3.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 3.0: 11.6876 Mpc
+Min halopos for snapshot 3.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 40953
+Halo 0: ID=0, Center=[0.14313184 5.994676   8.396119  ], R200=0.010477005504071712, M200=7.66602087020874
+Halo 1: ID=1, Center=[ 9.922399 11.259156  7.981452], R200=0.010436942800879478, M200=7.579619407653809
+Halo 2: ID=2, Center=[ 9.130351 11.522238  8.274665], R200=0.010224191471934319, M200=7.125166416168213
+Halo 3: ID=3, Center=[ 0.7131555  2.8248417 11.535463 ], R200=0.00956631638109684, M200=5.835960388183594
+Halo 4: ID=4, Center=[7.457868  4.3784704 2.2038271], R200=0.009429626166820526, M200=5.5891523361206055
+[    0   639  1279  1919  2559  3199  3839  4479  5119  5759  6398  7038
+  7678  8318  8958  9598 10238 10878 11518 12157 12797 13437 14077 14717
+ 15357 15997 16637 17277 17916 18556 19196 19836 20476 21116 21756 22396
+ 23036 23675 24315 24955 25595 26235 26875 27515 28155 28795 29434 30074
+ 30714 31354 31994 32634 33274 33914 34554 35193 35833 36473 37113 37753
+ 38393 39033 39673 40313 40953]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=11.63, f_IGM=0.9988
+Saved/Updated f_IGM data for z=11.630375 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_004n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType4/Masses
+Max sphpos for snapshot 4.0: 13.5968 Mpc
+Min sphpos for snapshot 4.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 4.0: 13.5967 Mpc
+Min halopos for snapshot 4.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 153579
+Halo 0: ID=0, Center=[10.624314 13.383302  9.628535], R200=0.01581570692360401, M200=16.761363983154297
+Halo 1: ID=1, Center=[11.539163 13.088972  9.294799], R200=0.015307461842894554, M200=15.197630882263184
+Halo 2: ID=2, Center=[12.922856   1.7464421  6.719626 ], R200=0.014813431538641453, M200=13.772119522094727
+Halo 3: ID=3, Center=[0.18204983 6.9827056  9.764223  ], R200=0.014808602631092072, M200=13.759278297424316
+Halo 4: ID=4, Center=[8.681066  5.099033  2.5370445], R200=0.014473997056484222, M200=12.845194816589355
+[     0      1      2      3      4      5      6      7      9     11
+     13     16     19     23     28     34     41     50     60     73
+     88    106    127    154    185    223    269    325    391    472
+    569    685    826    996   1200   1446   1743   2101   2532   3051
+   3677   4432   5341   6437   7757   9349  11267  13578  16364  19721
+  23766  28642  34517  41598  50131  60415  72809  87745 105744 127436
+ 153579]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=9.86, f_IGM=0.9949
+Saved/Updated f_IGM data for z=9.856923 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_005n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType4/Masses
+Max sphpos for snapshot 5.0: 15.8177 Mpc
+Min sphpos for snapshot 5.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 5.0: 15.8177 Mpc
+Min halopos for snapshot 5.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 392150
+Halo 0: ID=0, Center=[ 4.574593  14.417477   3.8358822], R200=0.026797164231538773, M200=51.82915115356445
+Halo 1: ID=1, Center=[ 0.24620871  8.136499   11.340522  ], R200=0.025970755144953728, M200=47.179019927978516
+Halo 2: ID=2, Center=[12.397193 15.521269 11.185583], R200=0.02532685361802578, M200=43.76213836669922
+Halo 3: ID=3, Center=[10.104161   5.9308577  2.9148684], R200=0.02410392090678215, M200=37.720420837402344
+Halo 4: ID=4, Center=[ 4.9550323 12.657187   3.1208963], R200=0.0226140059530735, M200=31.147436141967773
+[     0      3      4      5      6      7      9     10     13     15
+     18     22     27     32     39     47     57     68     82     99
+    119    143    172    206    248    299    359    432    519    624
+    750    902   1084   1303   1567   1884   2264   2722   3272   3934
+   4729   5685   6834   8215   9876  11872  14271  17156  20623  24792
+  29802  35825  43066  51770  62233  74811  89931 108106 129955 156220
+ 187793 225748 271373 326219 392150]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=8.33, f_IGM=0.9848
+Saved/Updated f_IGM data for z=8.332484 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_006n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType4/Masses
+Max sphpos for snapshot 6.0: 18.4015 Mpc
+Min sphpos for snapshot 6.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 6.0: 18.4015 Mpc
+Min halopos for snapshot 6.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 757515
+Halo 0: ID=0, Center=[14.402626 18.022709 13.017103], R200=0.044476065784692764, M200=150.73753356933594
+Halo 1: ID=1, Center=[ 5.7456527 14.718394   3.6349337], R200=0.04087911918759346, M200=117.03551483154297
+Halo 2: ID=2, Center=[ 5.3217854 16.766397   4.4600964], R200=0.03900542110204697, M200=101.674072265625
+Halo 3: ID=3, Center=[ 0.3128652  9.470896  13.211576 ], R200=0.03676111623644829, M200=85.12146759033203
+Halo 4: ID=4, Center=[11.763289  6.898191  3.355703], R200=0.034816592931747437, M200=72.31200408935547
+[     0      6      8     10     12     14     17     20     24     29
+     35     42     51     61     73     88    105    126    152    182
+    218    262    314    376    451    540    648    776    930   1115
+   1337   1602   1921   2302   2759   3308   3964   4752   5695   6826
+   8182   9806  11754  14088  16885  20238  24256  29073  34846  41765
+  50058  59998  71911  86190 103305 123817 148403 177870 213189 255520
+ 306257 367069 439955 527314 632019 757515]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=7.02, f_IGM=0.9656
+Saved/Updated f_IGM data for z=7.022094 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_007n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType4/Masses
+Max sphpos for snapshot 7.0: 21.4074 Mpc
+Min sphpos for snapshot 7.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 7.0: 21.4074 Mpc
+Min halopos for snapshot 7.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1153920
+Halo 0: ID=0, Center=[16.738708 20.917583 15.150841], R200=0.060331959277391434, M200=239.55592346191406
+Halo 1: ID=1, Center=[ 6.684834 17.12556   4.211188], R200=0.05513051524758339, M200=182.78379821777344
+Halo 2: ID=2, Center=[ 1.9947838 11.232764  14.864354 ], R200=0.0545525923371315, M200=177.09518432617188
+Halo 3: ID=3, Center=[12.899304 20.526924 10.721572], R200=0.054137811064720154, M200=173.09689331054688
+Halo 4: ID=4, Center=[ 6.166591 19.50663   5.202457], R200=0.05358855798840523, M200=167.87806701660156
+[      0      11      13      15      18      22      27      32      38
+      46      55      66      80      96     115     137     165     197
+     237     284     340     407     488     585     701     839    1006
+    1205    1443    1729    2072    2482    2973    3562    4268    5113
+    6125    7338    8790   10531   12616   15114   18106   21691   25985
+   31130   37293   44676   53521   64117   76812   92019  110237  132062
+  158208  189530  227053  272005  325857  390370  467656  560243  671160
+  804037  963221 1153920]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=5.90, f_IGM=0.9372
+Saved/Updated f_IGM data for z=5.895699 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_008n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType4/Masses
+Max sphpos for snapshot 8.0: 24.9042 Mpc
+Min sphpos for snapshot 8.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 8.0: 24.9042 Mpc
+Min halopos for snapshot 8.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1455480
+Halo 0: ID=0, Center=[19.462467 24.260405 17.628956], R200=0.08489640802145004, M200=425.5527038574219
+Halo 1: ID=1, Center=[ 7.142242 22.694418  6.083031], R200=0.07914883643388748, M200=344.8280944824219
+Halo 2: ID=2, Center=[ 2.3271875 13.06909   17.332293 ], R200=0.0765472799539566, M200=311.9234924316406
+Halo 3: ID=3, Center=[15.028791 23.835066 12.471339], R200=0.07479842752218246, M200=291.05108642578125
+Halo 4: ID=4, Center=[23.750748 23.337475 23.031584], R200=0.07389245927333832, M200=280.59576416015625
+[      0      13      16      20      24      28      34      41      49
+      59      71      85     101     122     146     175     209     251
+     301     360     432     517     619     742     889    1065    1275
+    1528    1830    2192    2626    3146    3768    4514    5406    6476
+    7757    9292   11130   13332   15969   19128   22912   27444   32873
+   39376   47165   56494   67670   81056   97090  116295  139300  166855
+  199862  239397  286752  343476  411419  492803  590286  707051  846915
+ 1014445 1215115 1455480]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=4.93, f_IGM=0.9027
+Saved/Updated f_IGM data for z=4.927462 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_009n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType4/Masses
+Max sphpos for snapshot 9.0: 28.9723 Mpc
+Min sphpos for snapshot 9.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 9.0: 28.9723 Mpc
+Min halopos for snapshot 9.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1615628
+Halo 0: ID=0, Center=[17.531391 27.642385 14.465342], R200=0.13814646005630493, M200=1171.651611328125
+Halo 1: ID=1, Center=[ 8.319365  26.391981   7.0628014], R200=0.1226838082075119, M200=820.6087646484375
+Halo 2: ID=2, Center=[18.339743 12.013707 27.807156], R200=0.1193481832742691, M200=755.4627685546875
+Halo 3: ID=3, Center=[22.630709 28.109388 20.530365], R200=0.11767403036355972, M200=724.1419677734375
+Halo 4: ID=4, Center=[14.517346 18.709055 25.958267], R200=0.11187366396188736, M200=622.232666015625
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     115     138     166     198     238     285
+     341     408     489     586     701     840    1005    1204    1441
+    1726    2066    2474    2962    3546    4246    5084    6087    7288
+    8725   10447   12507   14975   17929   21466   25700   30770   36840
+   44108   52809   63227   75699   90632  108511  129917  155546  186230
+  222967  266951  319611  382660  458146  548523  656729  786280  941387
+ 1127092 1349430 1615628]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=4.10, f_IGM=0.8671
+Saved/Updated f_IGM data for z=4.095177 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_n_2_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType4/Masses
+Max sphpos for snapshot 10.0: 33.7048 Mpc
+Min sphpos for snapshot 10.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 10.0: 33.7048 Mpc
+Min halopos for snapshot 10.0: 0.0000 Mpc
+region counts: 19
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1630650
+Halo 0: ID=0, Center=[20.376541 32.090267 16.90153 ], R200=0.19141608476638794, M200=1998.0665283203125
+Halo 1: ID=1, Center=[ 9.642327  30.655449   8.2421875], R200=0.1660536378622055, M200=1304.470458984375
+Halo 2: ID=2, Center=[15.651905 29.239086 20.441742], R200=0.16063730418682098, M200=1180.91845703125
+Halo 3: ID=3, Center=[21.302242 14.072531 32.24362 ], R200=0.15925152599811554, M200=1150.706787109375
+Halo 4: ID=4, Center=[26.315605 32.55561  23.880377], R200=0.15444731712341309, M200=1049.6910400390625
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     116     139     166     199     238     285
+     342     409     490     587     703     842    1009    1208    1446
+    1732    2074    2484    2974    3562    4265    5107    6116    7323
+    8770   10501   12575   15057   18030   21590   25853   30958   37070
+   44390   53154   63649   76216   91264  109283  130860  156697  187635
+  224682  269043  322163  385771  461938  553143  662356  793132  949728
+ 1137242 1361780 1630650]
+No KDTree files found. Rebuilding KDTree...

@@ -1,0 +1,67 @@
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_018f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType5/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_018/snapshot_018, dataset: PartType0/Density
+Max sphpos for snapshot 18.0: 114.7166 Mpc
+Min sphpos for snapshot 18.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_018/fof_subhalo_tab_018, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 18.0: 114.7166 Mpc
+Min halopos for snapshot 18.0: 0.0001 Mpc
+region counts: 20
+z=0.29, mean T=1.97e+06, median rho_ratio=7.61e+00
+Cold condensed gas mass: 1.3429e+04
+Hot condensed gas mass: 3.6990e+04
+Cold IGM gas mass: 2.7792e+05
+Hot IGM gas mass: 1.6124e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 3.162e+05 (10^15.5)
+[36966.855 34422.44  31541.977 30477.508 29034.951 21911.883 21420.389
+ 21387.387 16232.423 15551.903]
+Number of halos in mass range: 269632
+Number of valid halos: 1405474
+Halo 0: ID=0, Center=[ 69.2415   107.103386  58.053753], R200=1.3692874908447266, M200=36966.85546875
+Halo 1: ID=1, Center=[12.753676 58.368908 68.12442 ], R200=1.3370888233184814, M200=34422.44140625
+Halo 2: ID=2, Center=[ 87.189415 106.26675   85.27992 ], R200=1.2987712621688843, M200=31541.9765625
+Halo 3: ID=3, Center=[ 3.7675447 14.2464695 54.51231  ], R200=1.2839982509613037, M200=30477.5078125
+Halo 4: ID=4, Center=[ 97.24033  69.00865 101.25103], R200=1.263340950012207, M200=29034.951171875
+[      0      13      16      20      24      28      34      41      49
+      59      70      84     101     121     145     173     208     249
+     298     357     427     511     612     733     878    1051    1258
+    1506    1803    2159    2585    3095    3705    4435    5310    6357
+    7610    9111   10907   13058   15632   18714   22404   26821   32110
+   38440   46019   55092   65954   78958   94525  113162  135473  162182
+  194158  232438  278265  333127  398806  477434  571564  684253  819159
+  980663 1174008 1405474]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=0.29
+  f_IGM          = 0.80737304518752
+  f_CGM          = 0.1616136951788257
+  f_star         = 0.03084154985845089
+  f_BH           = 1.72e-04
+  f_cold_dense   = 0.006705004256218672
+  f_cold_IGM     = 0.13876165449619293
+  f_hot_dense    = 0.018468527123332024
+  f_hot_IGM      = 0.8050436973571777
+
+[DEBUG] z=0.286814  TO BE WRITTEN:
+  f_cold_dense = 0.006705004256218672
+  f_cold_diff  = 0.13876165449619293
+  f_hot_dense  = 0.018468527123332024
+  f_hot_diff   = 0.8050436973571777
+[INFO] Inserting new entry at z = 0.286814
+[SAVED] Updated multi-phase f_IGM data for z = 0.286814 → /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_IGM_components_z_f_1_M10p0_15p5_T4.0_rho3.5_temp_MPI.txt
+code finised in 0.47624844584200116 hours (Combied)

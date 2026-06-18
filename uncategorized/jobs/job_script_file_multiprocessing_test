@@ -1,0 +1,10 @@
+#PBS -q SQUID
+#PBS -N CPU_test
+#PBS --group=hp240141
+#PBS -l elapstim_req=00:02:00,cpunum_job=30
+#PBS -b 5
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+#export OMP_NUM_THREADS=6  # 假设每个MPI进程使用6个线程
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5  -genv I_MPI_PIN_DOMAIN=node -np 5 -npernode 1 python3 CPU_test.py > CPU_test.txt 2>&1 &

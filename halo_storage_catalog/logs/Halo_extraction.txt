@@ -1,0 +1,9 @@
+a = 1.0
+h = 0.67742
+Units: mass = 1e10 M_sun, length = Mpc
+Number of halos = 1289662
+First halo: M200 = 4.638886e+04 [1e10 M_sun], R200 = 1.632211e+00 [Mpc]
+First halo components: Mgas = 6.526059e+03, Mdm = 5.152542e+04, Mstar = 1.506584e+03, Mbh = 0.000000e+00 [1e10 M_sun]
+Number of subhalos = 1343973
+First subhalo: Msub = 5.154976e+04 [1e10 M_sun], Mstar = 9.407560e+02 [1e10 M_sun]
+First subhalo components: Mgas = 6.424306e+03, Mdm = 4.418470e+04, Mstar = 9.407560e+02, Mbh = 0.000000e+00 [1e10 M_sun]

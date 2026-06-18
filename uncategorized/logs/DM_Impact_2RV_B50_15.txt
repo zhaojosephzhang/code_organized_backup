@@ -1,0 +1,88 @@
+tot_snapfile: 1
+tot_snapfile: 2
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: sphpos, Index: 130000000
+Processing particle type: starpos, Index: 0
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: sphpos, Index: 130000000
+Processing particle type: starpos, Index: 0
+len_grid_indices: 2
+mass_min: 8.793731
+pos_max: 36.169178
+pos_max: 36.169178
+Total halos in snapfile 1: 187626
+total_halos: 371378
+data_content_len: 2
+Selected 500 halos in mass range 3.16e+10 - 3.16e+11
+Selected 500 halos in mass range 3.16e+11 - 3.16e+12
+Selected 181 halos in mass range 3.16e+12 - 3.16e+13
+Selected 9 halos in mass range 3.16e+13 - 3.16e+14
+Selected 0 halos in mass range 3.16e+14 - 3.16e+15
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+AttributeError: 'float' object has no attribute 'sqrt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/externals/loky/process_executor.py", line 463, in _process_worker
+    r = call_item()
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 589, in __call__
+    return [func(*args, **kwargs)
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 589, in <listcomp>
+    return [func(*args, **kwargs)
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor.py", line 278, in calc_ne_LOS_shifted
+    idx_LC, dist_LC = find_particles_within_RV_sph(sphpos, LOS_shifted[k][i], h_smooth_max, Lbox)
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor.py", line 232, in find_particles_within_RV_sph
+    dist = np.sqrt(np.sum((pos[idx] - halo_center)**2, axis=1))
+TypeError: loop of ufunc does not support argument 0 of type float which has no callable sqrt method
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor.py", line 805, in <module>
+    ne_DM_results, halo_local_data_selected = process_halo_block(selected_indices_range, data_content[i], halo_content[i]["Halomass"], halo_content[i]["HaloMV"], halo_content[i]["HaloRV"], Boxsize[i], Grid_indices[i], Grid_size[i], Xbins, a_[i], h_[i])
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor.py", line 509, in process_halo_block
+    ne_DM_results[j] = calculate_density_DM(halo_local_data[j], HaloRV[j], Halomass[j], HaloMV[j], halo_center, b_values, Lbox/h*a)
+  File "/sqfs2/cmc/1/home/z6b340/code/DM_Impact_factor.py", line 416, in calculate_density_DM
+    ne_results = Parallel(n_jobs=num_cores)(delayed(calc_ne_LOS_shifted)(k, i, LOS_shifted, sphpos_local, h_smooth_max, Lbox, sphmass_g_local, f_e_within_local, mp, h_smooth_local) for k in range(b_num) for i in range(n_bins_tot[k]))
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 1952, in __call__
+    return output if self.return_generator else list(output)
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 1595, in _get_outputs
+    yield from self._retrieve()
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 1699, in _retrieve
+    self._raise_error_fast()
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 1734, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 736, in get_result
+    return self._return_or_raise()
+  File "/sqfs/work/hp230089/z6b340/conda_env/zhangzhao-env/lib/python3.8/site-packages/joblib/parallel.py", line 754, in _return_or_raise
+    raise self._result
+TypeError: loop of ufunc does not support argument 0 of type float which has no callable sqrt method

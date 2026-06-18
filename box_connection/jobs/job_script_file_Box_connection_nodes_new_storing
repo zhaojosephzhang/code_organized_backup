@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N R500_Dala_load_P_new_storing_1000
+#PBS --group=hp240141
+#PBS -l elapstim_req=100:00:00,cpunum_job=1
+#PBS -b 50
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+export OMP_NUM_THREADS=10
+# Use all available CPU cores for each MPI process
+#export OMP_NUM_THREADS=$(nproc)
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 50 -genv I_MPI_PIN_DOMAIN=node  python3 500Mpc_nodes_parallell_newstoring.py  > Nodes_1050.txt 2>&1 &
+

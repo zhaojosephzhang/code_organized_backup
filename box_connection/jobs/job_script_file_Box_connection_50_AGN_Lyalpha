@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N R50_Dala_load_P_new_storing_Lyalpha
+#PBS --group=hp240141
+#PBS -l elapstim_req=100:00:00,cpunum_job=1
+#PBS -b 8
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 8 -genv I_MPI_PIN_DOMAIN=node  python3 50Mpc_nodes_Lyalpha.py  > Lyalpha.txt

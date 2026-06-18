@@ -1,0 +1,20 @@
+Input a_: [1]
+Input h_: [0.6774]
+Input Boxsize: [50]
+Input Boxname: ['20_f']
+Generated file_list:
+file_list:['data_50_020_fiducial.h5', 'halo_50_020_fiducial.h5']
+['/sqfs/work/hp240141/z6b340/results/CROCODILE_v1/data_50_020_fiducial.h5'] ['/sqfs/work/hp240141/z6b340/results/CROCODILE_v1/halo_50_020_fiducial.h5']
+Traceback (most recent call last):
+  File "/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py", line 852, in <module>
+    for data_content, halo_content in generator:
+  File "/sqfs2/cmc/1/home/z6b340/code/density_profile_rv_morebins.py", line 587, in hdf5_data_generator
+    with h5py.File(data_file, "r") as data_hf, h5py.File(halo_file, "r") as halo_hf:
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py-3.11.0-py3.8-linux-x86_64.egg/h5py/_hl/files.py", line 562, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py-3.11.0-py3.8-linux-x86_64.egg/h5py/_hl/files.py", line 235, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 102, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to open file (unable to open file: name = '/sqfs/work/hp240141/z6b340/results/CROCODILE_v1/data_50_020_fiducial.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)

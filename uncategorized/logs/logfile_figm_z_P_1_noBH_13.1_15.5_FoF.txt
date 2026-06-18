@@ -1,0 +1,35 @@
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_018n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Density
+Max sphpos for snapshot 18.0: 114.7166 Mpc
+Min sphpos for snapshot 18.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_M_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/GroupMass
+Max halopos for snapshot 18.0: 114.7166 Mpc
+Min halopos for snapshot 18.0: 0.0000 Mpc
+region counts: 20
+z=0.29, mean T=1.95e+06, median rho_ratio=7.51e+00
+Cold condensed gas mass: 2.1066e+04
+Hot condensed gas mass: 4.7495e+04
+Cold IGM gas mass: 2.8111e+05
+Hot IGM gas mass: 1.5539e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.259e+03 (10^13.1)
+M_filter_up  = 3.162e+05 (10^15.5)
+M_200: [36865.625 34474.84  31517.973 30695.78  29032.463 22105.326 21539.857
+ 21280.666 16365.669 15655.154]
+M_FoF: [42368.695 38033.5   30591.342 46150.785 29089.723 24387.938 23974.158
+ 29166.393 17449.463 16687.014]
+Number of halos in mass range: 488
+Number of valid halos: 1350919

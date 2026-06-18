@@ -1,0 +1,162 @@
+key: dmlogr
+-3.2782557
+key: dmmass
+0.009982395
+key: dmpos
+[35.774773  47.91836    1.6636178]
+key: halo0
+0.0
+key: haloMV
+18369.332
+key: haloMV_mean
+26833.232
+key: haloRV
+1.1986213
+key: haloRV_mean
+2.009731
+key: halolen
+4170348.0
+key: halomass
+24871.994
+key: halonum
+1593.0
+key: halopos
+[35.774395  47.91814    1.6639112]
+key: n_HI
+0.46445185
+key: n_HeI
+0.23784211
+key: n_e
+0.013152035
+key: rho
+28533780.0
+key: smoothlen
+0.0015468795
+key: sphlogr
+-1.0520128
+key: sphmass
+0.0035612392
+key: sphpos
+[35.826035  47.90613    1.7350389]
+key: starlogr
+-3.1045609
+key: starmass
+0.00077851396
+key: starpos
+[35.774517  47.918648   1.6633234]
+key: subhalomass
+19642.049
+key: subhalopos
+[35.774395  47.91814    1.6639112]
+key: HaloMV
+18369.332
+key: HaloMV_mean
+26833.232
+key: HaloRV
+1.1986213
+key: HaloRV_mean
+2.009731
+key: Halomass
+24871.994
+key: mfunc_press74
+0.13860273
+key: mfunc_tinker08
+0.22322635
+tot_snapfile: 1
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: dmpos, Index: 0
+Processing particle type: dmpos, Index: 10000000
+Processing particle type: dmpos, Index: 20000000
+Processing particle type: dmpos, Index: 30000000
+Processing particle type: dmpos, Index: 40000000
+Processing particle type: dmpos, Index: 50000000
+Processing particle type: dmpos, Index: 60000000
+Processing particle type: dmpos, Index: 70000000
+Processing particle type: dmpos, Index: 80000000
+Processing particle type: dmpos, Index: 90000000
+Processing particle type: dmpos, Index: 100000000
+Processing particle type: dmpos, Index: 110000000
+Processing particle type: dmpos, Index: 120000000
+Processing particle type: dmpos, Index: 130000000
+Processing particle type: starpos, Index: 0
+Processing particle type: starpos, Index: 10000000
+Total halos in snapfile 1: 167511
+total_halos: 167511
+data_content_len: 1
+Selected 300 halos in mass range 3.16e+10 - 3.16e+11
+Selected 300 halos in mass range 3.16e+11 - 3.16e+12
+Selected 222 halos in mass range 3.16e+12 - 3.16e+13
+Selected 28 halos in mass range 3.16e+13 - 3.16e+14
+Selected 0 halos in mass range 3.16e+14 - 3.16e+15
+ HaloRV:0.0526619590818882
+Inside function: process_halo_block
+We have processed 100 Halos, Left 167411 halos. 
+###################
+ne_DM_results[DM]:[12.45422518 12.44207205 12.40667714 12.31298655 12.20528935 12.08284355
+ 11.89819067 11.68498303 11.4263305  11.12791789 10.77212797 10.35301256
+  9.86378096  9.28434083  8.59756452  7.76290001  6.76071053  5.50629917
+  3.82222423  0.        ]
+ HaloRV:0.0537087619304657
+Inside function: process_halo_block
+We have processed 200 Halos, Left 167311 halos. 
+###################
+ne_DM_results[DM]:[217.9606215   90.40538492  26.50034876   8.89507756   5.39127285
+   4.09120695   3.69461937   3.37017696   3.06955477   2.82184618
+   2.59100967   2.37372909   2.19123194   2.03541212   1.87360324
+   1.74647924   1.59068215   1.42889299   1.23230454   0.        ]
+Processed snapfile 1/1, halo 300/850. Estimated remaining time: 0 hours 12 minutes 48.67 seconds.
+ HaloRV:0.17353612184524536
+Inside function: process_halo_block
+We have processed 100 Halos, Left 167411 halos. 
+###################
+ne_DM_results[DM]:[677.65585557 163.52922985  87.90645501  71.52733893  61.20478982
+  49.58487732  44.93475066  41.08803653  37.3358965   34.03647468
+  30.80631683  27.66034626  24.88870247  22.43501532  19.98843667
+  17.99310502  15.83444021  13.77774395  11.66103898   0.        ]
+ HaloRV:0.15238167345523834
+Inside function: process_halo_block
+We have processed 200 Halos, Left 167311 halos. 
+###################
+ne_DM_results[DM]:[427.83868339  85.21473556  36.22625743  41.73318139  38.71426935
+  24.01328538  21.79711372  20.0302052   18.47884398  17.2803746
+  16.18015522  15.12549845  14.23713559  13.4685636   12.61344642
+  11.93420649  10.99927853   9.88891955   8.16532436   0.        ]
+ HaloRV:0.20365506410598755
+Inside function: process_halo_block
+We have processed 300 Halos, Left 167211 halos. 
+###################
+ne_DM_results[DM]:[593.02057858 185.02849045 147.94260188 123.35388936 107.33162736
+  89.48879542  77.5264323   67.84120848  60.69819773  56.15566513
+  52.47306971  49.06945641  46.26488665  43.86246046  41.1306546
+  38.93173795  35.86971031  32.37137867  27.78518763   0.        ]
+Processed snapfile 1/1, halo 600/850. Estimated remaining time: 0 hours 7 minutes 16.70 seconds.
+ HaloRV:0.3605009615421295
+Inside function: process_halo_block
+We have processed 100 Halos, Left 167411 halos. 
+###################
+ne_DM_results[DM]:[126.91897277 116.94511495 108.13646077 104.98271849  97.62731994
+  85.80825901  79.69006899  74.64450153  69.82942712  65.7930607
+  61.80524814  57.79207194  54.20439033  50.85560906  47.025148
+  43.3036047   38.38005897  33.11437811  26.98459066   0.        ]
+ HaloRV:0.2951711118221283
+Inside function: process_halo_block
+We have processed 200 Halos, Left 167311 halos. 
+###################
+ne_DM_results[DM]:[425.74663955 327.27045829 276.79661924 278.94332569 249.84526953
+ 188.98605489 165.2867054  146.77162955 131.42699639 119.88897452
+ 109.65878043 100.014228    91.69025402  84.3240667   76.58686125
+  70.35934767  63.19493955  56.23951469  48.26875337   0.        ]
+Processed snapfile 1/1, halo 822/850. Estimated remaining time: 0 hours 1 minutes 58.04 seconds.
+Processed snapfile 1/1, halo 850/850. Estimated remaining time: 0 hours 0 minutes 0.00 seconds.

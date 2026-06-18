@@ -1,0 +1,50 @@
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType5/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+z=0.00, mean T=2.39e+06, median rho_ratio=1.01e+01
+Cold condensed gas mass: 1.1798e+04
+Hot condensed gas mass: 6.3386e+04
+Cold IGM gas mass: 3.0306e+05
+Hot IGM gas mass: 1.5537e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.259e+03 (10^13.1)
+[45863.35  37699.87  35165.18  29812.225 29378.229 28882.996 27886.768
+ 26766.25  24306.498 23885.691]
+Number of halos in mass range: 244937
+Number of valid halos: 1352720
+Halo 0: ID=0, Center=[ 5.5903983 18.351942  69.84068  ], R200=1.6260372400283813, M200=45863.3515625
+Halo 1: ID=1, Center=[ 88.81807  137.20395   74.761826], R200=1.5231927633285522, M200=37699.87109375
+Halo 2: ID=2, Center=[16.930386 74.594154 88.117195], R200=1.4882807731628418, M200=35165.1796875
+Halo 3: ID=3, Center=[112.14693 135.80882 109.96343], R200=1.4085357189178467, M200=29812.224609375
+Halo 4: ID=4, Center=[24.937027 14.799416  8.972281], R200=1.4017072916030884, M200=29378.228515625
+[      0      12      15      18      22      26      32      38      45
+      55      65      79      94     113     135     162     194     233
+     279     335     401     480     575     689     826     989    1185
+    1419    1700    2037    2440    2922    3500    4193    5023    6016
+    7207    8632   10340   12386   14836   17771   21287   25499   30543
+   36585   43823   52493   62877   75316   90216  108064  129442  155049
+  185722  222464  266474  319190  382335  457972  548572  657096  787088
+  942797 1129309 1352720]
+No KDTree files found. Rebuilding KDTree...
+KDTree construction and saving completed.
+Halo kdtree rebuilt and saved.

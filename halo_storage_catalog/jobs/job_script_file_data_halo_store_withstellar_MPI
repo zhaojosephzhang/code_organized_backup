@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -N DH100f_star_20
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=24:00:00,cpunum_job=60,memsz_job=248GB
+#PBS -b 5
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=60
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseGCC
+#module load BaseCPU
+#module load BasePy
+#python3  $PBS_O_WORKDIR/data_halo_storing.py > logfile_data_halo_store_100_noAGN
+SCRIPT_NAME=data_halo_storing_with_stellar_MPI_input.py
+MPI_NP=5
+SNAP_NUM=12
+LOGFILE=logfile_data_halo_store_MPI_${SNAP_NUM}
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np ${MPI_NP} -ppn 1 -genv I_MPI_PIN_DOMAIN=node \
+  python3 $PBS_O_WORKDIR/${SCRIPT_NAME} ${SNAP_NUM} > ${LOGFILE}
+
+# Quick switches:
+#SNAP_NUM=19
+#SNAP_NUM=18
+#SNAP_NUM=17
+#SNAP_NUM=16
+#SNAP_NUM=15

@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N DM_Impact_AGN_high
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=30:00:00
+
+#PBS -l cpunum_job=30
+#PBS -b 1
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+#module load BaseCPU
+source activate zhangzhao-env
+#module load BasePy
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3  $PBS_O_WORKDIR/DM_Impact_AGN.py > DM_Impact_AGN_high.txt

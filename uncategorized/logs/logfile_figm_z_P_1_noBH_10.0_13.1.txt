@@ -1,0 +1,71 @@
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_018n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Density
+Max sphpos for snapshot 18.0: 114.7166 Mpc
+Min sphpos for snapshot 18.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 18.0: 114.7166 Mpc
+Min halopos for snapshot 18.0: 0.0000 Mpc
+region counts: 20
+z=0.29, mean T=1.95e+06, median rho_ratio=7.51e+00
+Cold condensed gas mass: 2.1066e+04
+Hot condensed gas mass: 4.7495e+04
+Cold IGM gas mass: 2.8111e+05
+Hot IGM gas mass: 1.5539e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+M_filter_low = 1.000e+00 (10^10.0)
+M_filter_up  = 1.259e+03 (10^13.1)
+[36865.625 34474.84  31517.973 30695.78  29032.463 22105.326 21539.857
+ 21280.666 16365.669 15655.154]
+Number of halos in mass range: 268774
+Number of valid halos: 1350919
+Halo 0: ID=0, Center=[ 69.206894 107.12058   58.11293 ], R200=1.3680119514465332, M200=36865.625
+Halo 1: ID=1, Center=[12.738751 58.383675 68.12062 ], R200=1.3378161191940308, M200=34474.83984375
+Halo 2: ID=2, Center=[ 87.206985 106.255165  85.278984], R200=1.298433542251587, M200=31517.97265625
+Halo 3: ID=3, Center=[ 3.7480175 14.299247  54.48064  ], R200=1.2869960069656372, M200=30695.779296875
+Halo 4: ID=4, Center=[ 97.234726  68.998    101.248375], R200=1.263312578201294, M200=29032.462890625
+[      0      12      15      18      22      26      32      38      45
+      55      65      79      94     113     135     162     194     233
+     279     334     401     480     575     689     825     989    1184
+    1418    1699    2035    2438    2920    3498    4190    5019    6012
+    7201    8626   10332   12376   14824   17757   21269   25476   30516
+   36552   43782   52442   62816   75241   90124  107951  129304  154881
+  185518  222214  266169  318818  381882  457419  547899  656275  786089
+  941581 1127829 1350919 1350918]
+No KDTree files found. Rebuilding KDTree...
+KDTree construction and saving completed.
+Halo kdtree rebuilt and saved.
+Redshift z=0.29
+  f_IGM          = 0.8672962181740339
+  f_CGM          = 0.08314756744645849
+  f_star         = 0.04955621437950756
+  f_BH           = 0.00e+00
+  f_cold_dense   = 0.010517910921308512
+  f_cold_IGM     = 0.14035112163204577
+  f_hot_dense    = 0.02371307123848848
+  f_hot_IGM      = 0.7758360440065206
+
+[DEBUG] z=0.286814  TO BE WRITTEN:
+  f_cold_dense = 0.010517910921308512
+  f_cold_diff  = 0.14035112163204577
+  f_hot_dense  = 0.02371307123848848
+  f_hot_diff   = 0.7758360440065206
+[INFO] Inserting new entry at z = 0.286814
+[SAVED] Updated multi-phase f_IGM data for z = 0.286814 → /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_IGM_components_z_n_1_M10p0_13p1_T4.0_rho3.5_temp_MPI.txt
+code finised in 4.473593074878057 hours (Combied)
+All results consolidated and saved.
+Plot saved to f_IGM_CGM_evolution.png
+Plot saved to f_subcomponents_fiducial.png
+Total execution time: 4.47 hours
+Plot saved to f_BH_star_fiducial.png

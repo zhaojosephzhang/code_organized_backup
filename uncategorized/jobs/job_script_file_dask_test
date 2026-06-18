@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N simple_dask_test
+#PBS --group=hp240141
+#PBS -l elapstim_req=00:30:00,cpunum_job=3
+#PBS -b 3
+#PBS -T intmpi
+
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+module load BaseCPU
+# 启动 Dask 调度器和工作节点
+./start_dask_cluster.sh
+
+# 等待集群启动
+sleep 30
+
+# 运行 Python 脚本
+python3 simple_dask_test.py > output.txt

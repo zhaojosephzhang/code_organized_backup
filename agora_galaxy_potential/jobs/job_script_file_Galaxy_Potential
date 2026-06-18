@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N Potential
+#PBS --group=hp240141
+#PBS -l elapstim_req=24:00:00,cpunum_job=60,memsz_job=248GB
+#PBS -b 1
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=60
+#PBS -v LD_LIBRARY_PATH=/sqfs/home/z6b340/gsl/lib:/sqfs/home/z6b340/hdf5/lib:/sqfs/home/z6b340/fftw3/lib:/sqfs/home/z6b340/Grackle/lib:$LD_LIBRARY_PATH
+
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+#source activate zhangzhao-env
+conda activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/AGORA_Galaxy_Potential_extracting.py > Galaxy_Potential.txt
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/AGORA_Galaxy_Potential_extracting_up.py > Galaxy_Potential_up.txt
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/AGORA_Galaxy_Potential_extracting_within.py > Galaxy_Potential_within.txt
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/AGORA_Galaxy_Potential_extracting_below.py > Galaxy_Potential_below.txt

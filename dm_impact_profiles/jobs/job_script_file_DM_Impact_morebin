@@ -1,0 +1,29 @@
+#!/bin/bash
+#PBS -N DM_B50_15f
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=24:00:00
+#PBS -l cpunum_job=70
+#PBS -b 1
+#PBS -v OMP_NUM_THREADS=70
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseGCC
+#source activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 50 '"15_f1"' > DM_Impact_2RV_B50_15f1.txt 2>&1 &
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 50 '"16_f1"' > DM_Impact_2RV_B50_16f1.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 50 '"20_f2"' > DM_Impact_2RV_B50_20f2.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 50 '"20_n"' > DM_Impact_2RV_B50_20n.txt 2>&1 &
+
+#python3 $PBS_O_WORKDIR/DM_Impact_factor.py > DM_Impact_2RV_B50_20.txt 2>&1 &
+
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 100 '"20_f"' 3 > DM_Impact_2RV_B100_20f1.txt 2>&1 &
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 1  python3 $PBS_O_WORKDIR/DM_Impact_factor_morebin.py 1 0.6774 100 '"20_n"' 3 > DM_Impact_2RV_B100_20n.txt 2>&1 &

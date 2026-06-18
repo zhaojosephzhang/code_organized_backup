@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N DM_mn
+#PBS --group=hp240141
+#PBS -l elapstim_req=24:00:00,cpunum_job=60,memsz_job=248GB
+#PBS -b 4
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=60
+
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+#source activate zhangzhao-env
+conda activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+#module load mpi/latest
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 20 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib_pair.py > DM_map_process_thread_joblib_100n_batch_15.txt 2>&1 &
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 4 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P_joblib.py > DM_map_process_thread_joblib_100n_batch_specific.txt 2>&1 &

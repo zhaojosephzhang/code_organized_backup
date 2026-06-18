@@ -1,0 +1,9 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS --group=hp230089
+#PBS -l elapstim_req=1:00:00,cpunum_job=76
+#PBS -b 2
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate 20230901-env
+mpirun ${NQSV_MPIOPTS} -np 152 python3 helloworld.py > helloworld.txt

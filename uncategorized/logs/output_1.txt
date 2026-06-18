@@ -1,0 +1,49 @@
+['/sqfs/work/hp240141/z6a801/share_links/CROCODILE/L100/fiducial/snapdir_020', '/sqfs/work/hp240141/z6a801/share_links/CROCODILE/L100/fiducial/snapdir_018', '/sqfs/work/hp240141/z6a801/share_links/CROCODILE/L100/fiducial/snapdir_015']
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_020
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_020 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_018
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_018 已创建并复制文件。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_015
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/snapdir_015 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_006
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_006 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_003
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_003 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_013
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_013 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_011
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_011 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_005
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_005 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_004
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_004 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_015
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_015 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_007
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_007 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_001
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_001 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_019
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_019 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_016
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_016 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_009
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_009 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_002
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_002 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_008
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_008 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_000
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_000 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_014
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_014 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_017
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_017 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_010
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_010 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_018
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_018 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_020
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_020 中存在文件，将跳过复制。
+/sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_012
+目录 /sqfs/work/hp230089/z6b340/Data/L100N512_fiducial/groups_012 中存在文件，将跳过复制。

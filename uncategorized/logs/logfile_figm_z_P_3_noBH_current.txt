@@ -1,0 +1,1284 @@
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_000n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_000/snapshot_000, dataset: PartType0/Density
+Max sphpos for snapshot 0.0: 7.3700 Mpc
+Min sphpos for snapshot 0.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 0.0: 7.2909 Mpc
+Min halopos for snapshot 0.0: 0.0313 Mpc
+region counts: 20
+Cold condensed gas mass: 2.0028e+06
+Hot condensed gas mass: 1.0835e+02
+Cold IGM gas mass: 7.4722e-01
+Hot IGM gas mass: 0.0000e+00
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 13
+Halo 0: ID=0, Center=[3.147207  4.3894997 6.7151527], R200=0.001984237926080823, M200=0.20755071938037872
+Halo 1: ID=1, Center=[0.8458323  1.8303506  0.77537704], R200=0.001851817942224443, M200=0.16870234906673431
+Halo 2: ID=2, Center=[0.18961681 5.839529   0.46596563], R200=0.0018206513486802578, M200=0.16035056114196777
+Halo 3: ID=3, Center=[3.8750234 3.7775187 6.7106595], R200=0.001814815797843039, M200=0.15879541635513306
+Halo 4: ID=4, Center=[4.7172165 2.754711  1.3067863], R200=0.0016752566443756223, M200=0.12491034716367722
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 19.02966764075808, type = <class 'numpy.float64'>
+Redshift z = 19.02966764075808
+  f_IGM       = 0.9999999519946055
+  f_CGM       = 4.80053945009747e-08
+  f_star      = 0.0
+  f_BH        = 0.0
+  f_cold_dense= 0.9999446440669674
+  f_hot_dense = 5.409769716895397e-05
+  f_cold_IGM  = 3.7305820245762704e-07
+  f_hot_IGM   = 0.0
+Redshift z=19.03
+  f_IGM          = 1.0000
+  f_CGM          = 0.0000
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.9999
+  f_hot_dense    = 0.0001
+  f_cold_IGM     = 0.0000
+  f_hot_IGM      = 0.0000
+
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_001n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_001/snapshot_001, dataset: PartType0/Density
+Max sphpos for snapshot 1.0: 8.5739 Mpc
+Min sphpos for snapshot 1.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 1.0: 8.5692 Mpc
+Min halopos for snapshot 1.0: 0.0023 Mpc
+region counts: 19
+Cold condensed gas mass: 1.9424e+06
+Hot condensed gas mass: 1.0365e+03
+Cold IGM gas mass: 5.9502e+04
+Hot IGM gas mass: 0.0000e+00
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 442
+Halo 0: ID=0, Center=[1.7113459 3.9916372 5.5296664], R200=0.0033893773797899485, M200=0.6571664214134216
+Halo 1: ID=1, Center=[8.098145 1.115819 4.252665], R200=0.0033088442869484425, M200=0.6113895773887634
+Halo 2: ID=2, Center=[4.512154  4.3993044 7.814152 ], R200=0.0032492312602698803, M200=0.5789414644241333
+Halo 3: ID=3, Center=[3.6647804 5.1096115 7.8239794], R200=0.003194881370291114, M200=0.5503808259963989
+Halo 4: ID=4, Center=[5.819311  2.1721463 6.3916864], R200=0.003189564449712634, M200=0.5475930571556091
+[  0   6  13  20  27  34  41  48  55  62  69  75  82  89  96 103 110 117
+ 124 131 138 145 151 158 165 172 179 186 193 200 207 214 221 227 234 241
+ 248 255 262 269 276 283 290 296 303 310 317 324 331 338 345 352 359 366
+ 372 379 386 393 400 407 414 421 428 435 442]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 16.217268454947483, type = <class 'numpy.float64'>
+Redshift z = 16.217268454947483
+  f_IGM       = 0.9999889400871934
+  f_CGM       = 1.1054418358841406e-05
+  f_star      = 5.4944477587395775e-09
+  f_BH        = 0.0
+  f_cold_dense= 0.9697715991504429
+  f_hot_dense = 0.0005174741365101607
+  f_cold_IGM  = 0.029707610032147967
+  f_hot_IGM   = 0.0
+Redshift z=16.22
+  f_IGM          = 1.0000
+  f_CGM          = 0.0000
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.9698
+  f_hot_dense    = 0.0005
+  f_cold_IGM     = 0.0297
+  f_hot_IGM      = 0.0000
+
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_002n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_002/snapshot_002, dataset: PartType0/Density
+Max sphpos for snapshot 2.0: 9.9744 Mpc
+Min sphpos for snapshot 2.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 2.0: 9.9744 Mpc
+Min halopos for snapshot 2.0: 0.0003 Mpc
+region counts: 20
+Cold condensed gas mass: 1.1781e+06
+Hot condensed gas mass: 5.4351e+03
+Cold IGM gas mass: 8.1948e+05
+Hot IGM gas mass: 2.3826e-01
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 5849
+Halo 0: ID=0, Center=[7.790694  9.847767  7.0599957], R200=0.005827521905303001, M200=2.1219863891601562
+Halo 1: ID=1, Center=[9.437553  1.2941504 4.9426327], R200=0.0057927705347537994, M200=2.083853006362915
+Halo 2: ID=2, Center=[3.9309857 3.262911  4.6461134], R200=0.005719851702451706, M200=2.006308078765869
+Halo 3: ID=3, Center=[1.985541  4.6417494 6.4281487], R200=0.005473462399095297, M200=1.757967233657837
+Halo 4: ID=4, Center=[0.11263787 5.1119547  7.166376  ], R200=0.005416956264525652, M200=1.7042795419692993
+[   0   91  182  274  365  456  548  639  731  822  913 1005 1096 1188
+ 1279 1370 1462 1553 1645 1736 1827 1919 2010 2101 2193 2284 2376 2467
+ 2558 2650 2741 2833 2924 3015 3107 3198 3290 3381 3472 3564 3655 3747
+ 3838 3929 4021 4112 4203 4295 4386 4478 4569 4660 4752 4843 4935 5026
+ 5117 5209 5300 5392 5483 5574 5666 5757 5849]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 13.79976294996128, type = <class 'numpy.float64'>
+Redshift z = 13.79976294996128
+  f_IGM       = 0.999762386612446
+  f_CGM       = 0.0002374991911739513
+  f_star      = 1.1419638003416796e-07
+  f_BH        = 0.0
+  f_cold_dense= 0.588211340203612
+  f_hot_dense = 0.0027136035923145227
+  f_cold_IGM  = 0.4091431876948087
+  f_hot_IGM   = 1.1895449495838378e-07
+Redshift z=13.80
+  f_IGM          = 0.9998
+  f_CGM          = 0.0002
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.5882
+  f_hot_dense    = 0.0027
+  f_cold_IGM     = 0.4091
+  f_hot_IGM      = 0.0000
+
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_003n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_003/snapshot_003, dataset: PartType0/Density
+Max sphpos for snapshot 3.0: 11.6876 Mpc
+Min sphpos for snapshot 3.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 3.0: 11.6876 Mpc
+Min halopos for snapshot 3.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 4.9492e+05
+Hot condensed gas mass: 1.9448e+04
+Cold IGM gas mass: 1.4885e+06
+Hot IGM gas mass: 7.2502e+01
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 40953
+Halo 0: ID=0, Center=[0.14313184 5.994676   8.396119  ], R200=0.010477005504071712, M200=7.66602087020874
+Halo 1: ID=1, Center=[ 9.922399 11.259156  7.981452], R200=0.010436942800879478, M200=7.579619407653809
+Halo 2: ID=2, Center=[ 9.130351 11.522238  8.274665], R200=0.010224191471934319, M200=7.125166416168213
+Halo 3: ID=3, Center=[ 0.7131555  2.8248417 11.535463 ], R200=0.00956631638109684, M200=5.835960388183594
+Halo 4: ID=4, Center=[7.457868  4.3784704 2.2038271], R200=0.009429626166820526, M200=5.5891523361206055
+[    0   639  1279  1919  2559  3199  3839  4479  5119  5759  6398  7038
+  7678  8318  8958  9598 10238 10878 11518 12157 12797 13437 14077 14717
+ 15357 15997 16637 17277 17916 18556 19196 19836 20476 21116 21756 22396
+ 23036 23675 24315 24955 25595 26235 26875 27515 28155 28795 29434 30074
+ 30714 31354 31994 32634 33274 33914 34554 35193 35833 36473 37113 37753
+ 38393 39033 39673 40313 40953]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 11.630374969312046, type = <class 'numpy.float64'>
+Redshift z = 11.630374969312046
+  f_IGM       = 0.9980515116536656
+  f_CGM       = 0.0019471878933692724
+  f_star      = 1.300452965206227e-06
+  f_BH        = 0.0
+  f_cold_dense= 0.24709620536926238
+  f_hot_dense = 0.009709721755891217
+  f_cold_IGM  = 0.7431774595077334
+  f_hot_IGM   = 3.619806058027214e-05
+Redshift z=11.63
+  f_IGM          = 0.9981
+  f_CGM          = 0.0019
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.2471
+  f_hot_dense    = 0.0097
+  f_cold_IGM     = 0.7432
+  f_hot_IGM      = 0.0000
+
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_004n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_004/snapshot_004, dataset: PartType0/Density
+Max sphpos for snapshot 4.0: 13.5968 Mpc
+Min sphpos for snapshot 4.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 4.0: 13.5967 Mpc
+Min halopos for snapshot 4.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.5847e+05
+Hot condensed gas mass: 4.7397e+04
+Cold IGM gas mass: 1.6954e+06
+Hot IGM gas mass: 1.5871e+03
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 153579
+Halo 0: ID=0, Center=[10.624314 13.383302  9.628535], R200=0.01581570692360401, M200=16.761363983154297
+Halo 1: ID=1, Center=[11.539163 13.088972  9.294799], R200=0.015307461842894554, M200=15.197630882263184
+Halo 2: ID=2, Center=[12.922856   1.7464421  6.719626 ], R200=0.014813431538641453, M200=13.772119522094727
+Halo 3: ID=3, Center=[0.18204983 6.9827056  9.764223  ], R200=0.014808602631092072, M200=13.759278297424316
+Halo 4: ID=4, Center=[8.681066  5.099033  2.5370445], R200=0.014473997056484222, M200=12.845194816589355
+[     0      1      2      3      4      5      6      7      9     11
+     13     16     19     23     28     34     41     50     60     73
+     88    106    127    154    185    223    269    325    391    472
+    569    685    826    996   1200   1446   1743   2101   2532   3051
+   3677   4432   5341   6437   7757   9349  11267  13578  16364  19721
+  23766  28642  34517  41598  50131  60415  72809  87745 105744 127436
+ 153579]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 9.856922862303879, type = <class 'numpy.float64'>
+Redshift z = 9.856922862303879
+  f_IGM       = 0.9915978450821752
+  f_CGM       = 0.00839408752557276
+  f_star      = 8.0673922520046e-06
+  f_BH        = 0.0
+  f_cold_dense= 0.12904452314325107
+  f_hot_dense = 0.023663901839915718
+  f_cold_IGM  = 0.8464650161261061
+  f_hot_IGM   = 0.0007923977853681713
+Redshift z=9.86
+  f_IGM          = 0.9916
+  f_CGM          = 0.0084
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.1290
+  f_hot_dense    = 0.0237
+  f_cold_IGM     = 0.8465
+  f_hot_IGM      = 0.0008
+
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_005n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_005/snapshot_005, dataset: PartType0/Density
+Max sphpos for snapshot 5.0: 15.8177 Mpc
+Min sphpos for snapshot 5.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 5.0: 15.8177 Mpc
+Min halopos for snapshot 5.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 1.6427e+05
+Hot condensed gas mass: 9.1770e+04
+Cold IGM gas mass: 1.7353e+06
+Hot IGM gas mass: 1.1436e+04
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 392150
+Halo 0: ID=0, Center=[ 4.574593  14.417477   3.8358822], R200=0.026797164231538773, M200=51.82915115356445
+Halo 1: ID=1, Center=[ 0.24620871  8.136499   11.340522  ], R200=0.025970755144953728, M200=47.179019927978516
+Halo 2: ID=2, Center=[12.397193 15.521269 11.185583], R200=0.02532685361802578, M200=43.76213836669922
+Halo 3: ID=3, Center=[10.104161   5.9308577  2.9148684], R200=0.02410392090678215, M200=37.720420837402344
+Halo 4: ID=4, Center=[ 4.9550323 12.657187   3.1208963], R200=0.0226140059530735, M200=31.147436141967773
+[     0      3      4      5      6      7      9     10     13     15
+     18     22     27     32     39     47     57     68     82     99
+    119    143    172    206    248    299    359    432    519    624
+    750    902   1084   1303   1567   1884   2264   2722   3272   3934
+   4729   5685   6834   8215   9876  11872  14271  17156  20623  24792
+  29802  35825  43066  51770  62233  74811  89931 108106 129955 156220
+ 187793 225748 271373 326219 392150]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 8.33248413641016, type = <class 'numpy.float64'>
+Redshift z = 8.33248413641016
+  f_IGM       = 0.9749289615365074
+  f_CGM       = 0.02503704682486501
+  f_star      = 3.3991638627523457e-05
+  f_BH        = 0.0
+  f_cold_dense= 0.08201752316610376
+  f_hot_dense = 0.04581810083102092
+  f_cold_IGM  = 0.8663974587511701
+  f_hot_IGM   = 0.005709443341675558
+Redshift z=8.33
+  f_IGM          = 0.9749
+  f_CGM          = 0.0250
+  f_star         = 0.0000
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0820
+  f_hot_dense    = 0.0458
+  f_cold_IGM     = 0.8664
+  f_hot_IGM      = 0.0057
+
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_006n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_006/snapshot_006, dataset: PartType0/Density
+Max sphpos for snapshot 6.0: 18.4015 Mpc
+Min sphpos for snapshot 6.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 6.0: 18.4015 Mpc
+Min halopos for snapshot 6.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 1.6638e+04
+Hot condensed gas mass: 2.4732e+05
+Cold IGM gas mass: 9.5183e+01
+Hot IGM gas mass: 1.7386e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 757515
+Halo 0: ID=0, Center=[14.402626 18.022709 13.017103], R200=0.044476065784692764, M200=150.73753356933594
+Halo 1: ID=1, Center=[ 5.7456527 14.718394   3.6349337], R200=0.04087911918759346, M200=117.03551483154297
+Halo 2: ID=2, Center=[ 5.3217854 16.766397   4.4600964], R200=0.03900542110204697, M200=101.674072265625
+Halo 3: ID=3, Center=[ 0.3128652  9.470896  13.211576 ], R200=0.03676111623644829, M200=85.12146759033203
+Halo 4: ID=4, Center=[11.763289  6.898191  3.355703], R200=0.034816592931747437, M200=72.31200408935547
+[     0      6      8     10     12     14     17     20     24     29
+     35     42     51     61     73     88    105    126    152    182
+    218    262    314    376    451    540    648    776    930   1115
+   1337   1602   1921   2302   2759   3308   3964   4752   5695   6826
+   8182   9806  11754  14088  16885  20238  24256  29073  34846  41765
+  50058  59998  71911  86190 103305 123817 148403 177870 213189 255520
+ 306257 367069 439955 527314 632019 757515]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 7.022094405657901, type = <class 'numpy.float64'>
+Redshift z = 7.022094405657901
+  f_IGM       = 0.9433936929359915
+  f_CGM       = 0.05649779832251004
+  f_star      = 0.0001085087414984636
+  f_BH        = 0.0
+  f_cold_dense= 0.008306782946558872
+  f_hot_dense = 0.1234769757026321
+  f_cold_IGM  = 4.752170575030429e-05
+  f_hot_IGM   = 0.8680420163829744
+Redshift z=7.02
+  f_IGM          = 0.9434
+  f_CGM          = 0.0565
+  f_star         = 0.0001
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0083
+  f_hot_dense    = 0.1235
+  f_cold_IGM     = 0.0000
+  f_hot_IGM      = 0.8680
+
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_007n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_007/snapshot_007, dataset: PartType0/Density
+Max sphpos for snapshot 7.0: 21.4074 Mpc
+Min sphpos for snapshot 7.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 7.0: 21.4074 Mpc
+Min halopos for snapshot 7.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 1.2559e+04
+Hot condensed gas mass: 2.6781e+05
+Cold IGM gas mass: 2.6471e+03
+Hot IGM gas mass: 1.7194e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1153920
+Halo 0: ID=0, Center=[16.738708 20.917583 15.150841], R200=0.060331959277391434, M200=239.55592346191406
+Halo 1: ID=1, Center=[ 6.684834 17.12556   4.211188], R200=0.05513051524758339, M200=182.78379821777344
+Halo 2: ID=2, Center=[ 1.9947838 11.232764  14.864354 ], R200=0.0545525923371315, M200=177.09518432617188
+Halo 3: ID=3, Center=[12.899304 20.526924 10.721572], R200=0.054137811064720154, M200=173.09689331054688
+Halo 4: ID=4, Center=[ 6.166591 19.50663   5.202457], R200=0.05358855798840523, M200=167.87806701660156
+[      0      11      13      15      18      22      27      32      38
+      46      55      66      80      96     115     137     165     197
+     237     284     340     407     488     585     701     839    1006
+    1205    1443    1729    2072    2482    2973    3562    4268    5113
+    6125    7338    8790   10531   12616   15114   18106   21691   25985
+   31130   37293   44676   53521   64117   76812   92019  110237  132062
+  158208  189530  227053  272005  325857  390370  467656  560243  671160
+  804037  963221 1153920]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 5.895698692078596, type = <class 'numpy.float64'>
+Redshift z = 5.895698692078596
+  f_IGM       = 0.8968904662483255
+  f_CGM       = 0.10286106258811371
+  f_star      = 0.00024847116356080477
+  f_BH        = 0.0
+  f_cold_dense= 0.006270195649874277
+  f_hot_dense = 0.13371058013534015
+  f_cold_IGM  = 0.0013216406317772273
+  f_hot_IGM   = 0.8584408484378715
+Redshift z=5.90
+  f_IGM          = 0.8969
+  f_CGM          = 0.1029
+  f_star         = 0.0002
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0063
+  f_hot_dense    = 0.1337
+  f_cold_IGM     = 0.0013
+  f_hot_IGM      = 0.8584
+
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_008n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_008/snapshot_008, dataset: PartType0/Density
+Max sphpos for snapshot 8.0: 24.9042 Mpc
+Min sphpos for snapshot 8.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 8.0: 24.9042 Mpc
+Min halopos for snapshot 8.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 1.8437e+04
+Hot condensed gas mass: 2.6673e+05
+Cold IGM gas mass: 7.1913e+05
+Hot IGM gas mass: 9.9732e+05
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1455480
+Halo 0: ID=0, Center=[19.462467 24.260405 17.628956], R200=0.08489640802145004, M200=425.5527038574219
+Halo 1: ID=1, Center=[ 7.142242 22.694418  6.083031], R200=0.07914883643388748, M200=344.8280944824219
+Halo 2: ID=2, Center=[ 2.3271875 13.06909   17.332293 ], R200=0.0765472799539566, M200=311.9234924316406
+Halo 3: ID=3, Center=[15.028791 23.835066 12.471339], R200=0.07479842752218246, M200=291.05108642578125
+Halo 4: ID=4, Center=[23.750748 23.337475 23.031584], R200=0.07389245927333832, M200=280.59576416015625
+[      0      13      16      20      24      28      34      41      49
+      59      71      85     101     122     146     175     209     251
+     301     360     432     517     619     742     889    1065    1275
+    1528    1830    2192    2626    3146    3768    4514    5406    6476
+    7757    9292   11130   13332   15969   19128   22912   27444   32873
+   39376   47165   56494   67670   81056   97090  116295  139300  166855
+  199862  239397  286752  343476  411419  492803  590286  707051  846915
+ 1014445 1215115 1455480]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 4.927462087506408, type = <class 'numpy.float64'>
+Redshift z = 4.927462087506408
+  f_IGM       = 0.8397181554064767
+  f_CGM       = 0.15970012827715555
+  f_star      = 0.0005817163163678567
+  f_BH        = 0.0
+  f_cold_dense= 0.0092054473261696
+  f_hot_dense = 0.13317036671639065
+  f_cold_IGM  = 0.3590460670638511
+  f_hot_IGM   = 0.4979425040744255
+Redshift z=4.93
+  f_IGM          = 0.8397
+  f_CGM          = 0.1597
+  f_star         = 0.0006
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0092
+  f_hot_dense    = 0.1332
+  f_cold_IGM     = 0.3590
+  f_hot_IGM      = 0.4979
+
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_009n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_009/snapshot_009, dataset: PartType0/Density
+Max sphpos for snapshot 9.0: 28.9723 Mpc
+Min sphpos for snapshot 9.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 9.0: 28.9723 Mpc
+Min halopos for snapshot 9.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.5043e+04
+Hot condensed gas mass: 2.5817e+05
+Cold IGM gas mass: 2.6598e+05
+Hot IGM gas mass: 1.4508e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1615628
+Halo 0: ID=0, Center=[17.531391 27.642385 14.465342], R200=0.13814646005630493, M200=1171.651611328125
+Halo 1: ID=1, Center=[ 8.319365  26.391981   7.0628014], R200=0.1226838082075119, M200=820.6087646484375
+Halo 2: ID=2, Center=[18.339743 12.013707 27.807156], R200=0.1193481832742691, M200=755.4627685546875
+Halo 3: ID=3, Center=[22.630709 28.109388 20.530365], R200=0.11767403036355972, M200=724.1419677734375
+Halo 4: ID=4, Center=[14.517346 18.709055 25.958267], R200=0.11187366396188736, M200=622.232666015625
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     115     138     166     198     238     285
+     341     408     489     586     701     840    1005    1204    1441
+    1726    2066    2474    2962    3546    4246    5084    6087    7288
+    8725   10447   12507   14975   17929   21466   25700   30770   36840
+   44108   52809   63227   75699   90632  108511  129917  155546  186230
+  222967  266951  319611  382660  458146  548523  656729  786280  941387
+ 1127092 1349430 1615628]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 4.09517720650799, type = <class 'numpy.float64'>
+Redshift z = 4.09517720650799
+  f_IGM       = 0.7783538907197709
+  f_CGM       = 0.22027962251222988
+  f_star      = 0.001366486767999234
+  f_BH        = 0.0
+  f_cold_dense= 0.012504471187762798
+  f_hot_dense = 0.12890804123497718
+  f_cold_IGM  = 0.1328055735013337
+  f_hot_IGM   = 0.7244128693063782
+Redshift z=4.10
+  f_IGM          = 0.7784
+  f_CGM          = 0.2203
+  f_star         = 0.0014
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0125
+  f_hot_dense    = 0.1289
+  f_cold_IGM     = 0.1328
+  f_hot_IGM      = 0.7244
+
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_010/snapshot_010, dataset: PartType0/Density
+Max sphpos for snapshot 10.0: 33.7048 Mpc
+Min sphpos for snapshot 10.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 10.0: 33.7048 Mpc
+Min halopos for snapshot 10.0: 0.0000 Mpc
+region counts: 19
+Cold condensed gas mass: 2.9341e+04
+Hot condensed gas mass: 2.3769e+05
+Cold IGM gas mass: 8.7889e+04
+Hot IGM gas mass: 1.6420e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1630650
+Halo 0: ID=0, Center=[20.376541 32.090267 16.90153 ], R200=0.19141608476638794, M200=1998.0665283203125
+Halo 1: ID=1, Center=[ 9.642327  30.655449   8.2421875], R200=0.1660536378622055, M200=1304.470458984375
+Halo 2: ID=2, Center=[15.651905 29.239086 20.441742], R200=0.16063730418682098, M200=1180.91845703125
+Halo 3: ID=3, Center=[21.302242 14.072531 32.24362 ], R200=0.15925152599811554, M200=1150.706787109375
+Halo 4: ID=4, Center=[26.315605 32.55561  23.880377], R200=0.15444731712341309, M200=1049.6910400390625
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     116     139     166     199     238     285
+     342     409     490     587     703     842    1009    1208    1446
+    1732    2074    2484    2974    3562    4265    5107    6116    7323
+    8770   10501   12575   15057   18030   21590   25853   30958   37070
+   44390   53154   63649   76216   91264  109283  130860  156697  187635
+  224682  269043  322163  385771  461938  553143  662356  793132  949728
+ 1137242 1361780 1630650]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 3.3797548398390322, type = <class 'numpy.float64'>
+Redshift z = 3.3797548398390322
+  f_IGM       = 0.7660472501361228
+  f_CGM       = 0.23096393572635823
+  f_star      = 0.0029888141375189053
+  f_BH        = 0.0
+  f_cold_dense= 0.014647505927044113
+  f_hot_dense = 0.11865543569834973
+  f_cold_IGM  = 0.0438753679890508
+  f_hot_IGM   = 0.8197206999219295
+Redshift z=3.38
+  f_IGM          = 0.7660
+  f_CGM          = 0.2310
+  f_star         = 0.0030
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0146
+  f_hot_dense    = 0.1187
+  f_cold_IGM     = 0.0439
+  f_hot_IGM      = 0.8197
+
+
+Processing Snapshot: snapdir_011/snapshot_011 and groups_011/fof_subhalo_tab_011
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_011n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_011/snapshot_011, dataset: PartType0/Density
+Max sphpos for snapshot 11.0: 39.4940 Mpc
+Min sphpos for snapshot 11.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_011/fof_subhalo_tab_011, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_011/fof_subhalo_tab_011, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_011/fof_subhalo_tab_011, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 11.0: 39.4940 Mpc
+Min halopos for snapshot 11.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 3.2262e+04
+Hot condensed gas mass: 1.9852e+05
+Cold IGM gas mass: 2.9357e+05
+Hot IGM gas mass: 1.4663e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1546883
+Halo 0: ID=0, Center=[23.87552  37.534454 19.879318], R200=0.24459870159626007, M200=2631.7890625
+Halo 1: ID=1, Center=[ 4.632461 20.269138 23.80729 ], R200=0.23833267390727997, M200=2434.857666015625
+Halo 2: ID=2, Center=[11.240816 35.901604  9.713704], R200=0.22958534955978394, M200=2176.258056640625
+Halo 3: ID=3, Center=[ 3.7086465 20.740255  27.733725 ], R200=0.21414946019649506, M200=1766.1727294921875
+Halo 4: ID=4, Center=[18.374207 34.269497 23.952032], R200=0.2140149623155594, M200=1762.9781494140625
+[      0      15      17      21      25      30      36      44      53
+      63      76      91     109     130     156     187     224     268
+     321     385     461     553     662     793     950    1137    1362
+    1632    1954    2341    2803    3358    4021    4816    5769    6909
+    8275    9910   11869   14216   17025   20391   24421   29249   35030
+   41954   50247   60179   72074   86320  103383  123817  148291  177603
+  212708  254752  305107  365415  437643  524148  627752  751834  900442
+ 1078424 1291586 1546883]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 2.7377589146433547, type = <class 'numpy.float64'>
+Redshift z = 2.7377589146433547
+  f_IGM       = 0.6735773466376199
+  f_CGM       = 0.32037785468320074
+  f_star      = 0.0060447986791793175
+  f_BH        = 0.0
+  f_cold_dense= 0.016107578317651017
+  f_hot_dense = 0.09911520017544621
+  f_cold_IGM  = 0.14657075103362985
+  f_hot_IGM   = 0.7320993308179718
+Redshift z=2.74
+  f_IGM          = 0.6736
+  f_CGM          = 0.3204
+  f_star         = 0.0060
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0161
+  f_hot_dense    = 0.0991
+  f_cold_IGM     = 0.1466
+  f_hot_IGM      = 0.7321
+
+
+Processing Snapshot: snapdir_012/snapshot_012 and groups_012/fof_subhalo_tab_012
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_012n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_012/snapshot_012, dataset: PartType0/Density
+Max sphpos for snapshot 12.0: 45.9452 Mpc
+Min sphpos for snapshot 12.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_012/fof_subhalo_tab_012, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_012/fof_subhalo_tab_012, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_012/fof_subhalo_tab_012, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 12.0: 45.9452 Mpc
+Min halopos for snapshot 12.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 3.1953e+04
+Hot condensed gas mass: 1.6034e+05
+Cold IGM gas mass: 3.4139e+05
+Hot IGM gas mass: 1.4485e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1456258
+Halo 0: ID=0, Center=[ 5.4382114 23.483162  27.478458 ], R200=0.3606594204902649, M200=5484.4794921875
+Halo 1: ID=1, Center=[27.730867 43.631683 23.244577], R200=0.32458892464637756, M200=3997.885986328125
+Halo 2: ID=2, Center=[30.22411  11.834455 42.81268 ], R200=0.30787989497184753, M200=3411.69482421875
+Halo 3: ID=3, Center=[28.353157 19.760208 42.914093], R200=0.29348233342170715, M200=2954.990234375
+Halo 4: ID=4, Center=[12.998744 41.64549  11.300296], R200=0.29254812002182007, M200=2927.156982421875
+[      0      13      16      20      24      28      34      41      49
+      59      71      85     101     122     146     175     209     251
+     301     360     432     517     619     742     889    1065    1276
+    1528    1831    2193    2627    3147    3769    4515    5408    6478
+    7759    9295   11133   13336   15974   19134   22919   27454   32885
+   39390   47182   56516   67696   81088   97129  116344  139359  166928
+  199950  239505  286884  343636  411615  493042  590577  707406  847346
+ 1014970 1215754 1456258]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 2.2129339241922694, type = <class 'numpy.float64'>
+Redshift z = 2.2129339241922694
+  f_IGM       = 0.6372969280666575
+  f_CGM       = 0.3524062668761567
+  f_star      = 0.01029680505718575
+  f_BH        = 0.0
+  f_cold_dense= 0.01595551285914771
+  f_hot_dense = 0.08006446676275647
+  f_cold_IGM  = 0.17046915684567449
+  f_hot_IGM   = 0.7232947575962835
+Redshift z=2.21
+  f_IGM          = 0.6373
+  f_CGM          = 0.3524
+  f_star         = 0.0103
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0160
+  f_hot_dense    = 0.0801
+  f_cold_IGM     = 0.1705
+  f_hot_IGM      = 0.7233
+
+
+Processing Snapshot: snapdir_013/snapshot_013 and groups_013/fof_subhalo_tab_013
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_013n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_013/snapshot_013, dataset: PartType0/Density
+Max sphpos for snapshot 13.0: 53.4502 Mpc
+Min sphpos for snapshot 13.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_013/fof_subhalo_tab_013, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_013/fof_subhalo_tab_013, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_013/fof_subhalo_tab_013, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 13.0: 53.4502 Mpc
+Min halopos for snapshot 13.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 3.0223e+04
+Hot condensed gas mass: 1.3214e+05
+Cold IGM gas mass: 3.3480e+05
+Hot IGM gas mass: 1.4745e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1378328
+Halo 0: ID=0, Center=[32.206467 50.815952 27.278095], R200=0.4776025116443634, M200=8380.7685546875
+Halo 1: ID=1, Center=[ 6.150215 27.293531 31.917416], R200=0.432576984167099, M200=6227.65966796875
+Halo 2: ID=2, Center=[35.07738  13.881982 49.993916], R200=0.4129903316497803, M200=5419.283203125
+Halo 3: ID=3, Center=[18.529104 50.167847 27.304167], R200=0.41187381744384766, M200=5375.16796875
+Halo 4: ID=4, Center=[ 6.7456503 50.77216   34.003216 ], R200=0.3761439621448517, M200=4094.287353515625
+[      0      12      15      18      22      26      32      38      46
+      55      66      79      94     113     136     163     195     234
+     281     336     403     483     579     694     831     996    1193
+    1430    1714    2053    2460    2948    3532    4232    5071    6077
+    7281    8724   10453   12525   15007   17981   21544   25814   30930
+   37060   44405   53205   63749   76383   91521  109659  131391  157430
+  188629  226012  270803  324471  388775  465822  558139  668751  801284
+  960082 1150351 1378328 1378327]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 1.7618004898024626, type = <class 'numpy.float64'>
+Redshift z = 1.7618004898024626
+  f_IGM       = 0.6041003645265833
+  f_CGM       = 0.3803298343283104
+  f_star      = 0.015569801145106222
+  f_BH        = 0.0
+  f_cold_dense= 0.015089333368053568
+  f_hot_dense = 0.06597194419857012
+  f_cold_IGM  = 0.16715608884227903
+  f_hot_IGM   = 0.7361588115619256
+Redshift z=1.76
+  f_IGM          = 0.6041
+  f_CGM          = 0.3803
+  f_star         = 0.0156
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0151
+  f_hot_dense    = 0.0660
+  f_cold_IGM     = 0.1672
+  f_hot_IGM      = 0.7362
+
+
+Processing Snapshot: snapdir_014/snapshot_014 and groups_014/fof_subhalo_tab_014
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_014n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_014/snapshot_014, dataset: PartType0/Density
+Max sphpos for snapshot 14.0: 62.1812 Mpc
+Min sphpos for snapshot 14.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_014/fof_subhalo_tab_014, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_014/fof_subhalo_tab_014, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_014/fof_subhalo_tab_014, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 14.0: 62.1812 Mpc
+Min halopos for snapshot 14.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.8022e+04
+Hot condensed gas mass: 1.1425e+05
+Cold IGM gas mass: 3.1387e+05
+Hot IGM gas mass: 1.5036e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1306064
+Halo 0: ID=0, Center=[ 7.626219 58.772903 39.648987], R200=0.6384191513061523, M200=13411.13671875
+Halo 1: ID=1, Center=[37.47877  59.050198 31.875282], R200=0.636045515537262, M200=13263.4501953125
+Halo 2: ID=2, Center=[ 6.977667 31.70674  36.974693], R200=0.5490365624427795, M200=8530.009765625
+Halo 3: ID=3, Center=[38.838776 27.049906 58.249928], R200=0.5194057822227478, M200=7222.931640625
+Halo 4: ID=4, Center=[21.631775 58.384857 31.771967], R200=0.4996649920940399, M200=6429.63330078125
+[      0      12      15      18      22      26      31      38      45
+      54      65      78      94     112     134     161     193     231
+     277     331     397     475     569     681     815     976    1169
+    1399    1675    2005    2401    2875    3441    4120    4932    5905
+    7070    8464   10132   12130   14522   17386   20814   24918   29831
+   35713   42755   51185   61277   73359   87824  105141  125871  150690
+  180402  215972  258556  309536  370568  443634  531106  635825  761192
+  911278 1090957 1306064]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 1.374011456644158, type = <class 'numpy.float64'>
+Redshift z = 1.374011456644158
+  f_IGM       = 0.569710422196942
+  f_CGM       = 0.4087387402643233
+  f_star      = 0.021550837538734782
+  f_BH        = 0.0
+  f_cold_dense= 0.013989859607770452
+  f_hot_dense = 0.05703785750592781
+  f_cold_IGM  = 0.1566976732140188
+  f_hot_IGM   = 0.7506762809741742
+Redshift z=1.37
+  f_IGM          = 0.5697
+  f_CGM          = 0.4087
+  f_star         = 0.0216
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0140
+  f_hot_dense    = 0.0570
+  f_cold_IGM     = 0.1567
+  f_hot_IGM      = 0.7507
+
+
+Processing Snapshot: snapdir_015/snapshot_015 and groups_015/fof_subhalo_tab_015
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_015n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_015/snapshot_015, dataset: PartType0/Density
+Max sphpos for snapshot 15.0: 72.3384 Mpc
+Min sphpos for snapshot 15.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_015/fof_subhalo_tab_015, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_015/fof_subhalo_tab_015, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_015/fof_subhalo_tab_015, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 15.0: 72.3383 Mpc
+Min halopos for snapshot 15.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.5610e+04
+Hot condensed gas mass: 1.0356e+05
+Cold IGM gas mass: 2.9343e+05
+Hot IGM gas mass: 1.5243e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1235646
+Halo 0: ID=0, Center=[ 9.092371 68.39932  45.911087], R200=0.7852290868759155, M200=17150.546875
+Halo 1: ID=1, Center=[43.615   68.47871 37.02355], R200=0.7324556112289429, M200=13919.55859375
+Halo 2: ID=2, Center=[19.93554  64.94581  17.672405], R200=0.7049654126167297, M200=12410.1513671875
+Halo 3: ID=3, Center=[ 7.8821387 36.777866  42.975803 ], R200=0.7021233439445496, M200=12260.431640625
+Halo 4: ID=4, Center=[32.131836 64.20289  41.993896], R200=0.6498508453369141, M200=9720.3603515625
+[      0      12      14      17      20      24      29      35      42
+      50      60      72      87     104     125     149     179     214
+     257     308     369     442     529     634     759     909    1089
+    1304    1562    1871    2241    2684    3215    3850    4611    5523
+    6614    7921    9487   11362   13608   16297   19518   23376   27996
+   33529   40155   48091   57595   68978   82611   98938  118491  141909
+  169955  203543  243770  291947  349646  418747  501505  600619  719321
+  861483 1031740 1235646]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 1.0406725312300988, type = <class 'numpy.float64'>
+Redshift z = 1.0406725312300988
+  f_IGM       = 0.5427743269630705
+  f_CGM       = 0.4292448700231119
+  f_star      = 0.027980803013817543
+  f_BH        = 0.0
+  f_cold_dense= 0.012785817789910819
+  f_hot_dense = 0.05170037402814931
+  f_cold_IGM  = 0.14649517495262632
+  f_hot_IGM   = 0.7610173241151895
+Redshift z=1.04
+  f_IGM          = 0.5428
+  f_CGM          = 0.4292
+  f_star         = 0.0280
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0128
+  f_hot_dense    = 0.0517
+  f_cold_IGM     = 0.1465
+  f_hot_IGM      = 0.7610
+
+
+Processing Snapshot: snapdir_016/snapshot_016 and groups_016/fof_subhalo_tab_016
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_016n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_016/snapshot_016, dataset: PartType0/Density
+Max sphpos for snapshot 16.0: 84.1546 Mpc
+Min sphpos for snapshot 16.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_016/fof_subhalo_tab_016, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_016/fof_subhalo_tab_016, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_016/fof_subhalo_tab_016, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 16.0: 84.1546 Mpc
+Min halopos for snapshot 16.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.3272e+04
+Hot condensed gas mass: 9.7471e+04
+Cold IGM gas mass: 2.7966e+05
+Hot IGM gas mass: 1.5330e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1170461
+Halo 0: ID=0, Center=[ 8.907449 42.867672 50.132217], R200=0.9917294979095459, M200=24562.9921875
+Halo 1: ID=1, Center=[ 2.2386968 10.121343  40.60055  ], R200=0.9335723519325256, M200=20491.466796875
+Halo 2: ID=2, Center=[10.789171 79.599754 53.28488 ], R200=0.8951748609542847, M200=18064.720703125
+Halo 3: ID=3, Center=[50.595154 79.320335 42.942028], R200=0.8926787972450256, M200=17913.212890625
+Halo 4: ID=4, Center=[54.44593  45.678364 75.99935 ], R200=0.8516173362731934, M200=15552.287109375
+[      0      11      13      15      18      22      27      32      39
+      46      56      67      80      96     115     138     165     198
+     238     285     341     409     490     588     704     844    1011
+    1212    1452    1740    2085    2499    2994    3588    4299    5151
+    6173    7397    8863   10620   12726   15249   18272   21894   26235
+   31436   37668   45136   54084   64806   77653   93048  111494  133598
+  160083  191819  229847  275414  330014  395438  473833  567769  680327
+  815200  976811 1170461]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 0.7541382827207026, type = <class 'numpy.float64'>
+Redshift z = 0.7541382827207026
+  f_IGM       = 0.5139612394221904
+  f_CGM       = 0.45132201377533687
+  f_star      = 0.03471674680247275
+  f_BH        = 0.0
+  f_cold_dense= 0.011618852626545592
+  f_hot_dense = 0.04866370573787516
+  f_cold_IGM  = 0.13962508624761227
+  f_hot_IGM   = 0.7653717958575185
+Redshift z=0.75
+  f_IGM          = 0.5140
+  f_CGM          = 0.4513
+  f_star         = 0.0347
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0116
+  f_hot_dense    = 0.0487
+  f_cold_IGM     = 0.1396
+  f_hot_IGM      = 0.7654
+
+
+Processing Snapshot: snapdir_017/snapshot_017 and groups_017/fof_subhalo_tab_017
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_017n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_017/snapshot_017, dataset: PartType0/Density
+Max sphpos for snapshot 17.0: 97.9011 Mpc
+Min sphpos for snapshot 17.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_017/fof_subhalo_tab_017, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_017/fof_subhalo_tab_017, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_017/fof_subhalo_tab_017, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 17.0: 97.9011 Mpc
+Min halopos for snapshot 17.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.1789e+04
+Hot condensed gas mass: 9.1358e+04
+Cold IGM gas mass: 2.7529e+05
+Hot IGM gas mass: 1.5308e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1106471
+Halo 0: ID=0, Center=[10.821271 49.875305 57.930847], R200=1.2007824182510376, M200=32344.0625
+Halo 1: ID=1, Center=[ 2.950556 12.376794 46.611897], R200=1.1867012977600098, M200=31220.52734375
+Halo 2: ID=2, Center=[58.88599  91.76142  49.715866], R200=1.0202794075012207, M200=19840.978515625
+Halo 3: ID=3, Center=[12.694932 92.63337  62.102833], R200=1.011765718460083, M200=19349.87890625
+Halo 4: ID=4, Center=[74.00932  90.660126 73.20433 ], R200=0.9594179391860962, M200=16496.234375
+[      0      11      13      15      18      22      27      32      38
+      46      55      66      79      95     114     136     163     195
+     234     280     336     402     481     576     690     826     989
+    1184    1418    1698    2033    2434    2914    3488    4176    5000
+    5986    7166    8580   10272   12297   14722   17625   21101   25262
+   30244   36208   43348   51896   62130   74382   89049  106609  127632
+  152801  182932  219006  262193  313896  375795  449900  538617  644830
+  771987  924219 1106471]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 0.5078367880276939, type = <class 'numpy.float64'>
+Redshift z = 0.5078367880276939
+  f_IGM       = 0.5039073846477337
+  f_CGM       = 0.454332580693968
+  f_star      = 0.04176003465829835
+  f_BH        = 0.0
+  f_cold_dense= 0.010878818137297762
+  f_hot_dense = 0.045612430679814776
+  f_cold_IGM  = 0.13744392459701318
+  f_hot_IGM   = 0.7643108397644404
+Redshift z=0.51
+  f_IGM          = 0.5039
+  f_CGM          = 0.4543
+  f_star         = 0.0418
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0109
+  f_hot_dense    = 0.0456
+  f_cold_IGM     = 0.1374
+  f_hot_IGM      = 0.7643
+
+
+Processing Snapshot: snapdir_018/snapshot_018 and groups_018/fof_subhalo_tab_018
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_018n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_018/snapshot_018, dataset: PartType0/Density
+Max sphpos for snapshot 18.0: 114.7166 Mpc
+Min sphpos for snapshot 18.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_018/fof_subhalo_tab_018, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 18.0: 114.7166 Mpc
+Min halopos for snapshot 18.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.1078e+04
+Hot condensed gas mass: 8.6557e+04
+Cold IGM gas mass: 2.8109e+05
+Hot IGM gas mass: 1.5148e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1049607
+Halo 0: ID=0, Center=[ 69.206894 107.12058   58.11293 ], R200=1.3680119514465332, M200=36865.625
+Halo 1: ID=1, Center=[12.738751 58.383675 68.12062 ], R200=1.3378161191940308, M200=34474.83984375
+Halo 2: ID=2, Center=[ 87.206985 106.255165  85.278984], R200=1.298433542251587, M200=31517.97265625
+Halo 3: ID=3, Center=[ 3.7480175 14.299247  54.48064  ], R200=1.2869960069656372, M200=30695.779296875
+Halo 4: ID=4, Center=[ 97.234726  68.998    101.248375], R200=1.263312578201294, M200=29032.462890625
+[      0      10      11      14      17      20      24      29      35
+      42      50      60      72      87     104     125     150     179
+     215     258     309     370     444     532     637     763     914
+    1095    1312    1572    1884    2257    2704    3239    3881    4649
+    5570    6673    7994    9577   11473   13744   16466   19726   23632
+   28311   33916   40631   48676   58313   69859   83690  100260  120111
+  143892  172381  206511  247399  296382  355063  425362  509580  610472
+  731340  876139 1049607]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 0.2868141259899497, type = <class 'numpy.float64'>
+Redshift z = 0.2868141259899497
+  f_IGM       = 0.5024116957623953
+  f_CGM       = 0.4480320898580971
+  f_star      = 0.04955621437950756
+  f_BH        = 0.0
+  f_cold_dense= 0.010524058303709399
+  f_hot_dense = 0.04321605147075344
+  f_cold_IGM  = 0.14034467780227022
+  f_hot_IGM   = 0.7563256252855256
+Redshift z=0.29
+  f_IGM          = 0.5024
+  f_CGM          = 0.4480
+  f_star         = 0.0496
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0105
+  f_hot_dense    = 0.0432
+  f_cold_IGM     = 0.1403
+  f_hot_IGM      = 0.7563
+
+
+Processing Snapshot: snapdir_019/snapshot_019 and groups_019/fof_subhalo_tab_019
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_019n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_019/snapshot_019, dataset: PartType0/Density
+Max sphpos for snapshot 19.0: 133.4552 Mpc
+Min sphpos for snapshot 19.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_019/fof_subhalo_tab_019, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_019/fof_subhalo_tab_019, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_019/fof_subhalo_tab_019, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 19.0: 133.4552 Mpc
+Min halopos for snapshot 19.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 1.2436e+04
+Hot condensed gas mass: 6.7307e+04
+Cold IGM gas mass: 2.9101e+05
+Hot IGM gas mass: 1.5646e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1001824
+Halo 0: ID=0, Center=[ 4.5671926 16.657555  63.408257 ], R200=1.6288695335388184, M200=51141.65234375
+Halo 1: ID=1, Center=[15.143367 67.60451  79.40088 ], R200=1.430106520652771, M200=34610.37890625
+Halo 2: ID=2, Center=[ 80.32133 124.27617  67.6359 ], R200=1.4097269773483276, M200=33148.75
+Halo 3: ID=3, Center=[101.36817 123.12103  99.39299], R200=1.3621636629104614, M200=29906.97265625
+Halo 4: ID=4, Center=[22.75016  13.444112  8.504843], R200=1.3566381931304932, M200=29544.35546875
+[      0      10      11      14      17      20      24      29      35
+      42      50      60      72      86     103     124     148     177
+     212     254     305     365     437     523     626     750     898
+    1075    1287    1541    1844    2208    2643    3165    3789    4535
+    5430    6500    7781    9315   11152   13350   15982   19132   22903
+   27418   32823   39293   47038   56311   67411   80699   96606  115649
+  138445  165736  198406  237515  284334  340382  407478  487800  583954
+  699063  836862 1001824]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 0.10613039897396104, type = <class 'numpy.float64'>
+Redshift z = 0.10613039897396104
+  f_IGM       = 0.5211626325876549
+  f_CGM       = 0.44528793626924174
+  f_star      = 0.0335494311431033
+  f_BH        = 0.0
+  f_cold_dense= 0.006210010198487867
+  f_hot_dense = 0.033611513610905155
+  f_cold_IGM  = 0.14532128919673143
+  f_hot_IGM   = 0.7813039208061012
+Redshift z=0.11
+  f_IGM          = 0.5212
+  f_CGM          = 0.4453
+  f_star         = 0.0335
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0062
+  f_hot_dense    = 0.0336
+  f_cold_IGM     = 0.1453
+  f_hot_IGM      = 0.7813
+
+
+Processing Snapshot: snapdir_020/snapshot_020 and groups_020/fof_subhalo_tab_020
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_020n
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Temperature
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/snapdir_020/snapshot_020, dataset: PartType0/Density
+Max sphpos for snapshot 20.0: 147.6189 Mpc
+Min sphpos for snapshot 20.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_NoBH/output/groups_020/fof_subhalo_tab_020, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 20.0: 147.6189 Mpc
+Min halopos for snapshot 20.0: 0.0000 Mpc
+region counts: 20
+Cold condensed gas mass: 2.0601e+04
+Hot condensed gas mass: 7.4034e+04
+Cold IGM gas mass: 3.0755e+05
+Hot IGM gas mass: 1.4763e+06
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 973062
+Halo 0: ID=0, Center=[ 5.59568  18.334188 69.80367 ], R200=1.6322109699249268, M200=46388.85546875
+Halo 1: ID=1, Center=[ 88.824524 137.21611   74.7622  ], R200=1.5334725379943848, M200=38468.01953125
+Halo 2: ID=2, Center=[16.939243 74.611404 88.123474], R200=1.4906446933746338, M200=35331.76953125
+Halo 3: ID=3, Center=[24.933235 14.773275  8.98764 ], R200=1.408769965171814, M200=29825.173828125
+Halo 4: ID=4, Center=[112.17194 135.81476 109.94894], R200=1.4064610004425049, M200=29678.052734375
+[     0      9     10     12     15     18     22     26     31     38
+     45     55     65     79     94    113    136    163    195    234
+    280    336    403    483    579    694    832    998   1196   1434
+   1718   2060   2469   2959   3546   4251   5095   6106   7319   8772
+  10514  12601  15103  18102  21696  26004  31167  37355  44772  53661
+  64316  77085  92391 110734 132720 159072 190655 228508 273878 328255
+ 393429 471543 565166 677378 811868 973062]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+<class 'numpy.float64'>
+DEBUG: z = 0.0, type = <class 'numpy.float64'>
+Redshift z = 0.0
+  f_IGM       = 0.5194504150942726
+  f_CGM       = 0.4184671144662992
+  f_star      = 0.06208247043942823
+  f_BH        = 0.0
+  f_cold_dense= 0.010285757173526224
+  f_hot_dense = 0.036963680350084197
+  f_cold_IGM  = 0.15355439269400578
+  f_hot_IGM   = 0.7370966585340418
+Redshift z=0.00
+  f_IGM          = 0.5195
+  f_CGM          = 0.4185
+  f_star         = 0.0621
+  f_BH           = 0.0000
+  f_cold_dense   = 0.0103
+  f_hot_dense    = 0.0370
+  f_cold_IGM     = 0.1536
+  f_hot_IGM      = 0.7371
+
+code finised in 9.532266525824864 hours (noBH)
+code finised in 9.532266531056829 hours (Combied)

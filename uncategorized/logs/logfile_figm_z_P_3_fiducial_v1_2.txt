@@ -1,0 +1,475 @@
+
+Processing Snapshot: snapdir_000/snapshot_000 and groups_000/fof_subhalo_tab_000
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_000f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_000/snapshot_000, dataset: PartType5/Masses
+Max sphpos for snapshot 0.0: 7.3700 Mpc
+Min sphpos for snapshot 0.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_000/fof_subhalo_tab_000, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_000/fof_subhalo_tab_000, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 0.0: 7.2909 Mpc
+Min halopos for snapshot 0.0: 0.0313 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 13
+Halo 0: ID=0, Center=[3.1471984 4.3895    6.7151527], R200=0.001984237926080823, M200=0.20755071938037872
+Halo 1: ID=1, Center=[0.8458391 1.8303493 0.7753757], R200=0.001851817942224443, M200=0.16870234906673431
+Halo 2: ID=2, Center=[0.18961874 5.839532   0.46596247], R200=0.0018206513486802578, M200=0.16035056114196777
+Halo 3: ID=3, Center=[3.8750236 3.7775238 6.710659 ], R200=0.001814815797843039, M200=0.15879541635513306
+Halo 4: ID=4, Center=[1.263527  2.0606756 4.7385073], R200=0.0017085423460230231, M200=0.13249222934246063
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=19.03, f_IGM=1.0000
+Saved/Updated f_IGM data for z=19.029668 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_001/snapshot_001 and groups_001/fof_subhalo_tab_001
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_001f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_001/snapshot_001, dataset: PartType5/Masses
+Max sphpos for snapshot 1.0: 8.5739 Mpc
+Min sphpos for snapshot 1.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_001/fof_subhalo_tab_001, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_001/fof_subhalo_tab_001, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 1.0: 8.5692 Mpc
+Min halopos for snapshot 1.0: 0.0023 Mpc
+region counts: 19
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 446
+Halo 0: ID=0, Center=[1.711349  3.9916518 5.52967  ], R200=0.0033893773797899485, M200=0.6571664214134216
+Halo 1: ID=1, Center=[8.09812   1.1156124 4.252308 ], R200=0.003331192769110203, M200=0.6238229870796204
+Halo 2: ID=2, Center=[4.5118985 4.4000154 7.8138003], R200=0.003159033600240946, M200=0.5319954752922058
+Halo 3: ID=3, Center=[3.6649604 5.109582  7.8236394], R200=0.003149377880617976, M200=0.5271997451782227
+Halo 4: ID=4, Center=[1.4692968 2.3970766 5.51591  ], R200=0.0031182027887552977, M200=0.5116509199142456
+[  0   6  13  20  27  34  41  48  55  62  69  76  83  90  97 104 111 118
+ 125 132 139 146 153 160 167 174 181 188 195 202 209 216 223 229 236 243
+ 250 257 264 271 278 285 292 299 306 313 320 327 334 341 348 355 362 369
+ 376 383 390 397 404 411 418 425 432 439 446]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=16.22, f_IGM=1.0000
+Saved/Updated f_IGM data for z=16.217268 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_002/snapshot_002 and groups_002/fof_subhalo_tab_002
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_002f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_002/snapshot_002, dataset: PartType5/Masses
+Max sphpos for snapshot 2.0: 9.9744 Mpc
+Min sphpos for snapshot 2.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_002/fof_subhalo_tab_002, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_002/fof_subhalo_tab_002, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 2.0: 9.9744 Mpc
+Min halopos for snapshot 2.0: 0.0003 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 5855
+Halo 0: ID=0, Center=[7.7904153 9.847834  7.05989  ], R200=0.005840879399329424, M200=2.136378526687622
+Halo 1: ID=1, Center=[9.437436  1.2943106 4.94241  ], R200=0.005761726293712854, M200=2.0509417057037354
+Halo 2: ID=2, Center=[3.9309688 3.2629402 4.6461515], R200=0.00569688156247139, M200=1.9822397232055664
+Halo 3: ID=3, Center=[0.11280593 5.11184    7.1666718 ], R200=0.00541557464748621, M200=1.7026664018630981
+Halo 4: ID=4, Center=[4.305787 5.663567 9.613883], R200=0.005363549571484327, M200=1.6542338132858276
+[   0   91  182  274  365  457  548  640  731  823  914 1006 1097 1189
+ 1280 1372 1463 1555 1646 1738 1829 1921 2012 2104 2195 2287 2378 2470
+ 2561 2653 2744 2836 2927 3018 3110 3201 3293 3384 3476 3567 3659 3750
+ 3842 3933 4025 4116 4208 4299 4391 4482 4574 4665 4757 4848 4940 5031
+ 5123 5214 5306 5397 5489 5580 5672 5763 5855]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=13.80, f_IGM=0.9998
+Saved/Updated f_IGM data for z=13.799763 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_003/snapshot_003 and groups_003/fof_subhalo_tab_003
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_003f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_003/snapshot_003, dataset: PartType5/Masses
+Max sphpos for snapshot 3.0: 11.6876 Mpc
+Min sphpos for snapshot 3.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_003/fof_subhalo_tab_003, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_003/fof_subhalo_tab_003, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 3.0: 11.6875 Mpc
+Min halopos for snapshot 3.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 40980
+Halo 0: ID=0, Center=[ 9.922374  11.259296   7.9814487], R200=0.01044493354856968, M200=7.596232891082764
+Halo 1: ID=1, Center=[0.14275478 5.9940658  8.3964    ], R200=0.010437754914164543, M200=7.580333709716797
+Halo 2: ID=2, Center=[ 9.130228 11.522849  8.274402], R200=0.010188068263232708, M200=7.049956321716309
+Halo 3: ID=3, Center=[11.084436   1.5096531  5.783702 ], R200=0.009439843706786633, M200=5.6075825691223145
+Halo 4: ID=4, Center=[7.4576106 4.3783584 2.2036552], R200=0.009426766075193882, M200=5.584132194519043
+[    0   640  1280  1920  2561  3201  3841  4482  5122  5762  6403  7043
+  7683  8324  8964  9604 10245 10885 11525 12165 12806 13446 14086 14727
+ 15367 16007 16648 17288 17928 18569 19209 19849 20490 21130 21770 22410
+ 23051 23691 24331 24972 25612 26252 26893 27533 28173 28814 29454 30094
+ 30735 31375 32015 32655 33296 33936 34576 35217 35857 36497 37138 37778
+ 38418 39059 39699 40339 40980]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=11.63, f_IGM=0.9980
+Saved/Updated f_IGM data for z=11.630375 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_004/snapshot_004 and groups_004/fof_subhalo_tab_004
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_004f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_004/snapshot_004, dataset: PartType5/Masses
+Max sphpos for snapshot 4.0: 13.5968 Mpc
+Min sphpos for snapshot 4.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_004/fof_subhalo_tab_004, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_004/fof_subhalo_tab_004, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 4.0: 13.5967 Mpc
+Min halopos for snapshot 4.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 153575
+Halo 0: ID=0, Center=[10.623551 13.383552  9.628458], R200=0.015767371281981468, M200=16.608022689819336
+Halo 1: ID=1, Center=[11.5391035 13.088784   9.295104 ], R200=0.015267131850123405, M200=15.075357437133789
+Halo 2: ID=2, Center=[12.922761   1.7466192  6.7197413], R200=0.014830023050308228, M200=13.818684577941895
+Halo 3: ID=3, Center=[0.18204571 6.9827776  9.764054  ], R200=0.014807057566940784, M200=13.75534725189209
+Halo 4: ID=4, Center=[8.681223  5.099032  2.5372262], R200=0.014456677250564098, M200=12.799803733825684
+[     0      1      2      3      4      5      6      7      9     11
+     13     16     19     23     28     34     41     50     60     73
+     88    106    127    154    185    223    269    325    391    472
+    569    685    826    996   1200   1446   1743   2101   2532   3051
+   3677   4432   5341   6437   7757   9349  11267  13578  16363  19720
+  23766  28641  34516  41597  50130  60414  72807  87742 105742 127433
+ 153575 153574]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=9.86, f_IGM=0.9916
+Saved/Updated f_IGM data for z=9.856923 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_005/snapshot_005 and groups_005/fof_subhalo_tab_005
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_005f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_005/snapshot_005, dataset: PartType5/Masses
+Max sphpos for snapshot 5.0: 15.8177 Mpc
+Min sphpos for snapshot 5.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_005/fof_subhalo_tab_005, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_005/fof_subhalo_tab_005, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 5.0: 15.8177 Mpc
+Min halopos for snapshot 5.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 391979
+Halo 0: ID=0, Center=[ 4.5751343 14.417583   3.8357568], R200=0.02686402015388012, M200=52.21579360961914
+Halo 1: ID=1, Center=[ 0.24601519  8.136465   11.340669  ], R200=0.02605718933045864, M200=47.65400314331055
+Halo 2: ID=2, Center=[12.397116 15.521054 11.185771], R200=0.025266392156481743, M200=43.44106674194336
+Halo 3: ID=3, Center=[10.104458   5.931282   2.9148946], R200=0.024209648370742798, M200=38.217044830322266
+Halo 4: ID=4, Center=[ 4.9551854 12.6570835  3.1206112], R200=0.022666046395897865, M200=31.366077423095703
+[     0      3      4      5      6      7      9     10     13     15
+     18     22     27     32     39     47     57     68     82     99
+    119    143    172    206    248    298    359    432    519    624
+    750    902   1084   1303   1567   1883   2264   2722   3272   3933
+   4728   5683   6832   8213   9873  11868  14267  17150  20617  24783
+  29792  35813  43051  51751  62210  74783  89896 108064 129904 156158
+ 187717 225654 271258 326079 391979 391978]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=8.33, f_IGM=0.9750
+Saved/Updated f_IGM data for z=8.332484 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_006/snapshot_006 and groups_006/fof_subhalo_tab_006
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_006f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_006/snapshot_006, dataset: PartType5/Masses
+Max sphpos for snapshot 6.0: 18.4015 Mpc
+Min sphpos for snapshot 6.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_006/fof_subhalo_tab_006, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_006/fof_subhalo_tab_006, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 6.0: 18.4015 Mpc
+Min halopos for snapshot 6.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 757655
+Halo 0: ID=0, Center=[14.4026   18.022734 13.017275], R200=0.04444291070103645, M200=150.40695190429688
+Halo 1: ID=1, Center=[ 5.7434325 14.721435   3.6377344], R200=0.040899865329265594, M200=117.23046875
+Halo 2: ID=2, Center=[ 5.322734  16.766155   4.4597692], R200=0.03900805860757828, M200=101.7007064819336
+Halo 3: ID=3, Center=[ 0.3126929  9.470973  13.211278 ], R200=0.036778442561626434, M200=85.233642578125
+Halo 4: ID=4, Center=[11.763319   6.897552   3.3557448], R200=0.03475561738014221, M200=71.93524169921875
+[     0      6      8     10     12     14     17     20     24     29
+     35     42     51     61     73     88    105    126    152    182
+    218    262    314    376    451    540    648    776    931   1115
+   1337   1603   1921   2302   2760   3308   3965   4752   5696   6827
+   8183   9808  11755  14089  16887  20240  24260  29077  34851  41771
+  50065  60007  71922  86203 103320 123837 148426 177899 213224 255563
+ 306309 367132 440032 527408 632134 757655]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=7.02, f_IGM=0.9435
+Saved/Updated f_IGM data for z=7.022094 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_007/snapshot_007 and groups_007/fof_subhalo_tab_007
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_007f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_007/snapshot_007, dataset: PartType5/Masses
+Max sphpos for snapshot 7.0: 21.4074 Mpc
+Min sphpos for snapshot 7.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_007/fof_subhalo_tab_007, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_007/fof_subhalo_tab_007, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 7.0: 21.4074 Mpc
+Min halopos for snapshot 7.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1153781
+Halo 0: ID=0, Center=[16.739     20.917421  15.1508255], R200=0.0603828951716423, M200=240.16172790527344
+Halo 1: ID=1, Center=[ 6.6853037 17.124899   4.211114 ], R200=0.05506938695907593, M200=182.17677307128906
+Halo 2: ID=2, Center=[ 1.9949391 11.232863  14.864746 ], R200=0.05455300956964493, M200=177.08804321289062
+Halo 3: ID=3, Center=[12.898537 20.52652  10.722267], R200=0.054144252091646194, M200=173.13658142089844
+Halo 4: ID=4, Center=[ 6.167302  19.506952   5.2020535], R200=0.053412750363349915, M200=166.2088623046875
+[      0      11      13      15      18      22      27      32      38
+      46      55      66      80      96     115     137     165     197
+     237     284     340     407     488     585     700     839    1006
+    1205    1443    1729    2072    2482    2973    3562    4267    5112
+    6124    7337    8790   10530   12615   15112   18104   21689   25983
+   31127   37290   44672   53517   64112   76805   92010  110226  132049
+  158192  189510  227029  271976  325822  390328  467604  560180  671083
+  803943  963106 1153781]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=5.90, f_IGM=0.8972
+Saved/Updated f_IGM data for z=5.895699 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_008/snapshot_008 and groups_008/fof_subhalo_tab_008
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_008f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_008/snapshot_008, dataset: PartType5/Masses
+Max sphpos for snapshot 8.0: 24.9042 Mpc
+Min sphpos for snapshot 8.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_008/fof_subhalo_tab_008, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_008/fof_subhalo_tab_008, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 8.0: 24.9042 Mpc
+Min halopos for snapshot 8.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1455486
+Halo 0: ID=0, Center=[19.462477 24.26064  17.629839], R200=0.08488186448812485, M200=425.30303955078125
+Halo 1: ID=1, Center=[ 7.1422195 22.694569   6.0829334], R200=0.07912980020046234, M200=344.59295654296875
+Halo 2: ID=2, Center=[ 2.3270426 13.069327  17.332394 ], R200=0.07656113803386688, M200=312.1193542480469
+Halo 3: ID=3, Center=[15.028943 23.83474  12.470594], R200=0.0748223066329956, M200=291.32696533203125
+Halo 4: ID=4, Center=[15.746543 10.23439  23.933136], R200=0.07342448085546494, M200=275.269287109375
+[      0      13      16      20      24      28      34      41      49
+      59      71      85     101     122     146     175     209     251
+     301     360     432     517     619     742     889    1065    1275
+    1528    1830    2192    2626    3146    3768    4514    5407    6476
+    7757    9292   11130   13332   15969   19128   22912   27444   32873
+   39376   47165   56495   67670   81056   97090  116296  139301  166856
+  199862  239398  286753  343477  411421  492805  590288  707054  846918
+ 1014449 1215120 1455486]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=4.93, f_IGM=0.8401
+Saved/Updated f_IGM data for z=4.927462 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_009/snapshot_009 and groups_009/fof_subhalo_tab_009
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_009f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_009/snapshot_009, dataset: PartType5/Masses
+Max sphpos for snapshot 9.0: 28.9723 Mpc
+Min sphpos for snapshot 9.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_009/fof_subhalo_tab_009, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_009/fof_subhalo_tab_009, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 9.0: 28.9723 Mpc
+Min halopos for snapshot 9.0: 0.0000 Mpc
+region counts: 20
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1615666
+Halo 0: ID=0, Center=[17.531973 27.643396 14.465528], R200=0.1381606161594391, M200=1171.827880859375
+Halo 1: ID=1, Center=[ 8.319694 26.391617  7.062655], R200=0.12258806079626083, M200=818.5962524414062
+Halo 2: ID=2, Center=[18.34025   12.0134735 27.806677 ], R200=0.11938706785440445, M200=756.2240600585938
+Halo 3: ID=3, Center=[22.631216 28.109163 20.530535], R200=0.11775269359350204, M200=725.5675048828125
+Halo 4: ID=4, Center=[14.517222 18.710238 25.95932 ], R200=0.11182818561792374, M200=621.4424438476562
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     115     138     166     198     238     285
+     341     408     489     586     701     840    1005    1204    1441
+    1726    2066    2474    2962    3546    4246    5084    6087    7288
+    8725   10447   12508   14975   17929   21466   25701   30771   36841
+   44109   52810   63228   75701   90634  108513  129919  155548  186233
+  222971  266956  319618  382668  458156  548535  656743  786297  941408
+ 1127117 1349461 1615666 1615665]
+All KDTree files are consistent and up-to-date.
+Halo KDTree files are up-to-date. Skipping KDTree build.
+Redshift z=4.10, f_IGM=0.7795
+Saved/Updated f_IGM data for z=4.095177 to /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/f_igm_z_f_3_0p0_temp_MPI.txt
+
+Processing Snapshot: snapdir_010/snapshot_010 and groups_010/fof_subhalo_tab_010
+region_kdtree_path: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType0/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType0/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType1/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType1/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType4/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType4/Masses
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType5/Coordinates
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/snapdir_010/snapshot_010, dataset: PartType5/Masses
+Max sphpos for snapshot 10.0: 33.7048 Mpc
+Min sphpos for snapshot 10.0: 0.0000 Mpc
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_010/fof_subhalo_tab_010, dataset: Group/GroupPos
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_R_Crit200
+Parallel loading files for pattern: /sqfs/work/hp240141/z6b340/Data/L100N1024_Fiducial_v1/output/groups_010/fof_subhalo_tab_010, dataset: Group/Group_M_Crit200
+Max halopos for snapshot 10.0: 33.7048 Mpc
+Min halopos for snapshot 10.0: 0.0000 Mpc
+region counts: 19
+KDTree files are up-to-date.
+Regional KDTree files are up-to-date. Skipping KDTree build.
+Number of valid halos: 1630996
+Halo 0: ID=0, Center=[20.376595 32.0899   16.900476], R200=0.19137027859687805, M200=1996.696533203125
+Halo 1: ID=1, Center=[ 9.642459  30.655243   8.2415285], R200=0.16591796278953552, M200=1301.3292236328125
+Halo 2: ID=2, Center=[15.652665 29.239502 20.441395], R200=0.16058923304080963, M200=1179.9971923828125
+Halo 3: ID=3, Center=[21.302608 14.073627 32.243595], R200=0.1591973453760147, M200=1149.554931640625
+Halo 4: ID=4, Center=[26.315588 32.555607 23.880774], R200=0.15443311631679535, M200=1049.3560791015625
+[      0      16      19      22      27      32      39      47      56
+      67      80      96     116     139     166     199     238     285
+     342     409     490     587     703     842    1009    1208    1447
+    1732    2074    2484    2975    3562    4266    5108    6117    7324
+    8771   10502   12576   15059   18033   21593   25857   30962   37076
+   44396   53162   63658   76227   91278  109301  130882  156723  187668
+  224722  269092  322222  385843  462026  553250  662486  793290  949920
+ 1137476 1362064 1630996]
+Halo number mismatch in /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_11_5RV.h5. Expected 1630996, found 1630994. Clearing...
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_11_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_15_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_61_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_16_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_9_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_23_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_58_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_42_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_2_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_32_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_3_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_62_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_57_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_63_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_27_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_64_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_14_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_56_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_50_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_8_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_52_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_6_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_54_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_49_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_53_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_34_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_45_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_47_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_21_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_59_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_44_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_4_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_25_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_24_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_37_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_46_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_36_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_12_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_43_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_35_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_7_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_10_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_19_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_13_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_26_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_22_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_48_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_28_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_40_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_18_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_31_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_38_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_29_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_30_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_60_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_39_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_5_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_55_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_33_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_41_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_17_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_51_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_1_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_0_5RV.h5
+Removed old file: /sqfs/work/hp240141/z6b340/results/f_IGM_results/kdtree_storage/Box_010f/halos_kdtree_20_5RV.h5
+Clearing finished! Rebuilding...
+KDTree construction and saving completed.
+Halo kdtree rebuilt and saved.

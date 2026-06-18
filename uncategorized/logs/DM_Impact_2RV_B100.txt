@@ -1,0 +1,9 @@
+tot_snapfile: 1
+tot_snapfile: 2
+tot_snapfile: 3
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 0 PID 1122473 RUNNING AT cpu0416
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

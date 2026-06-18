@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N JOBNAME_copy
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=5:00:00
+
+#PBS -l cpunum_job=1
+#PBS -b 1
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+module load BaseCPU
+#module load BasePy
+python  $PBS_O_WORKDIR/copy_tree.py > logfile_copy_tree_0
+
+

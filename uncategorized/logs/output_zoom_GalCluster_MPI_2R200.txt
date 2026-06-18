@@ -1,0 +1,643 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.8  Build 20221129 (id: 339ec755a1)
+[0] MPI startup(): Copyright (C) 2003-2022 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat"
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/tuning_icx_shm-ofi.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi.json" not found
+[0] MPI startup(): Unable to read tuning file for ch4 level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_network.json" not found
+[0] MPI startup(): Unable to read tuning file for net level
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/etc/icx_shm-ofi_node.json" not found
+[0] MPI startup(): Unable to read tuning file for shm level
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       3127892  cpu0714    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): 1       8348     cpu2611    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): 2       8948     cpu2616    {0,1,2,3,4,5,6,7,8,9,10,11,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,
+                                 56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA environment variable is not supported.
+[0] MPI startup(): Similar variables:
+[0] 	 I_MPI_RETURN_INTERNAL_MEM_NUMA
+[0] MPI startup(): To check the list of supported variables, use the impi_info utility or refer to https://software.intel.com/en-us/mpi-library/documentation/get-started.
+MPI Parallel Execution: 3 MPI processes, each using 50 CPU cores.
+Galaxy: GalCluster
+Mode: Center
+factor_R200: 2
+los_length: 4.106 Mpc, n_bins: 1008, Rd: 5.1325 Mpc
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/GalCluster/snapshot_050...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.6774
+Mass table: [0.         0.00672772 0.         0.         0.         0.        ]
+Total number of particles: [69552368 76345344        0        0 15463680 18271298]
+
+reading 0th file.
+Number of particles in this file: [16468038 18154766        0        0  3827818 12353821]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/GalCluster/snapshot_050...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.6774
+Mass table: [0.         0.00672772 0.         0.         0.         0.        ]
+Total number of particles: [69552368 76345344        0        0 15463680 18271298]
+
+reading 0th file.
+Number of particles in this file: [16468038 18154766        0        0  3827818 12353821]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+start reading data of /sqfs/work/hp240141/z6b340/Data/Zoom_in/GalCluster/snapshot_050...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.6774
+Mass table: [0.         0.00672772 0.         0.         0.         0.        ]
+Total number of particles: [69552368 76345344        0        0 15463680 18271298]
+
+reading 0th file.
+Number of particles in this file: [16468038 18154766        0        0  3827818 12353821]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [18042815 19653817        0        0  3906924  2874387]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 1th file.
+Number of particles in this file: [18042815 19653817        0        0  3906924  2874387]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 1th file.
+Number of particles in this file: [18042815 19653817        0        0  3906924  2874387]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 2th file.
+Number of particles in this file: [17773392 19152573        0        0  3909795  1588447]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 2th file.
+Number of particles in this file: [17773392 19152573        0        0  3909795  1588447]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 2th file.
+Number of particles in this file: [17773392 19152573        0        0  3909795  1588447]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 3th file.
+Number of particles in this file: [17268123 19384188        0        0  3819143  1454643]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 3th file.
+Number of particles in this file: [17268123 19384188        0        0  3819143  1454643]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+
+reading 3th file.
+Number of particles in this file: [17268123 19384188        0        0  3819143  1454643]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading dmpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading dmpos
+loading starpos.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading starpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading sphID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading dmID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading starID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading bhID.
+	multipling by a^0 h^0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading bhmass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+loading halomass.
+	multipling by a^0 h^-1 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+0 -1 halomass
+0 -1 halomass
+loading halopos.
+	multipling by a^1 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+1 -1 halopos
+3
+3
+loading halonum.
+	multipling by a^0 h^0 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halonum
+0 0 halonum
+loading halo0.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halo0
+0 0 halo0
+loading halolen.
+	multipling by a^0 h^0 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+0 0 halolen
+0 0 halolen
+loading haloRV.
+	multipling by a^1 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+1 -1 haloRV
+1 -1 haloRV
+loading haloMV.
+	multipling by a^0 h^-1 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+0 -1 haloMV
+0 -1 haloMV
+loading GroupID.
+	multipling by a^0 h^0 to get physical value
+0 0 GroupID
+0 0 GroupID
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+0 0 GroupID
+0 0 GroupID
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+0 0 GroupID
+0 0 GroupID
+loading subhalopos.
+	multipling by a^1 h^-1 to get physical value
+loading subhalomass.
+	multipling by a^0 h^0 to get physical value
+Halomass0 =  125507.6015625
+HaloMV =  92315.578125
+HaloRV =  2.0529441833496094
+Halomass0 =  125507.6015625
+HaloMV =  92315.578125
+HaloRV =  2.0529441833496094
+Halomass0 =  125507.6015625
+HaloMV =  92315.578125
+HaloRV =  2.0529441833496094
+start data storing
+start data storing
+start data storing
+Traceback (most recent call last):
+  File "/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py", line 1107, in <module>
+    group.create_dataset(key, data=value)
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py/_hl/group.py", line 183, in create_dataset
+    dsid = dataset.make_new_dset(group, shape, dtype, data, name, **kwds)
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py/_hl/dataset.py", line 166, in make_new_dset
+    dset_id.write(h5s.ALL, h5s.ALL, data)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5d.pyx", line 282, in h5py.h5d.DatasetID.write
+  File "h5py/_proxy.pyx", line 115, in h5py._proxy.dset_rw
+OSError: [Errno 122] Can't synchronously write data (file write failed: time = Thu Feb 27 01:03:00 2025
+, filename = '/sqfs/work/hp240141/z6b340/results/data_100_050.h5', file descriptor = 45, errno = 122, error message = 'Disk quota exceeded', buf = 0x14ef5dd2b690, total write size = 489308416, bytes this sub-write = 489308416, bytes actually written = 18446744073709551615, offset = 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/sqfs2/cmc/1/home/z6b340/code/Zoom_in_MPI_free.py", line 1109, in <module>
+    group[key] = value
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py/_hl/files.py", line 599, in __exit__
+    self.close()
+  File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/lib/python3.8/site-packages/h5py/_hl/files.py", line 581, in close
+    self.id._close_open_objects(h5f.OBJ_LOCAL | h5f.OBJ_FILE)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 355, in h5py.h5f.FileID._close_open_objects
+RuntimeError: Can't decrement id ref count (unable to close file, errno = 5, error message = 'Input/output error')

@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -N JOBNAME_combine_DP
+#PBS --group=hp230089
+#PBS -q SQUID
+#PBS -l elapstim_req=30:00:00
+
+#PBS -l cpunum_job=1
+#PBS -b 1
+cd $PBS_O_WORKDIR
+#module load BaseGCC
+module load BaseCPU
+#module load BasePy
+python3  $PBS_O_WORKDIR/Halo_density_profile_combine.py > logfile_combine_DP

@@ -1,0 +1,589 @@
+z	 a	        dC (Mpc)
+0.00	1.000000	0.000000
+0.02	0.980392	88.203649
+0.04	0.961538	175.573785
+0.06	0.943396	262.101975
+0.08	0.925926	347.780799
+0.10	0.909091	432.603839
+0.12	0.892857	516.565660
+0.14	0.877193	599.661787
+0.16	0.862069	681.888683
+0.18	0.847458	763.243719
+0.20	0.833333	843.725146
+0.22	0.819672	923.332062
+0.24	0.806452	1002.064383
+0.26	0.793651	1079.922800
+0.28	0.781250	1156.908751
+0.30	0.769231	1233.024381
+0.32	0.757576	1308.272504
+0.34	0.746269	1382.656571
+0.36	0.735294	1456.180624
+0.38	0.724638	1528.849268
+0.40	0.714286	1600.667630
+0.42	0.704225	1671.641323
+0.44	0.694444	1741.776412
+0.46	0.684932	1811.079378
+0.48	0.675676	1879.557089
+0.50	0.666667	1947.216762
+0.52	0.657895	2014.065935
+0.54	0.649351	2080.112438
+0.56	0.641026	2145.364360
+0.58	0.632911	2209.830027
+0.60	0.625000	2273.517972
+0.62	0.617284	2336.436911
+0.64	0.609756	2398.595719
+0.66	0.602410	2460.003410
+0.68	0.595238	2520.669112
+0.70	0.588235	2580.602049
+0.72	0.581395	2639.811525
+0.74	0.574713	2698.306902
+0.76	0.568182	2756.097584
+0.78	0.561798	2813.193008
+0.80	0.555556	2869.602619
+0.82	0.549451	2925.335869
+0.84	0.543478	2980.402193
+0.86	0.537634	3034.811008
+0.88	0.531915	3088.571695
+0.90	0.526316	3141.693593
+0.92	0.520833	3194.185990
+0.94	0.515464	3246.058115
+0.96	0.510204	3297.319130
+0.98	0.505051	3347.978123
+1.00	0.500000	3398.044104
+1.02	0.495050	3447.525996
+1.04	0.490196	3496.432636
+1.06	0.485437	3544.772763
+1.08	0.480769	3592.555023
+1.10	0.476190	3639.787958
+1.12	0.471698	3686.480007
+1.14	0.467290	3732.639502
+1.16	0.462963	3778.274668
+1.18	0.458716	3823.393618
+1.20	0.454545	3868.004353
+1.22	0.450450	3912.114764
+1.24	0.446429	3955.732625
+1.26	0.442478	3998.865596
+1.28	0.438596	4041.521222
+1.30	0.434783	4083.706934
+1.32	0.431034	4125.430045
+1.34	0.427350	4166.697757
+1.36	0.423729	4207.517152
+1.38	0.420168	4247.895202
+1.40	0.416667	4287.838761
+1.42	0.413223	4327.354575
+1.44	0.409836	4366.449273
+1.46	0.406504	4405.129374
+1.48	0.403226	4443.401289
+1.50	0.400000	4481.271315
+1.52	0.396825	4518.745645
+1.54	0.393701	4555.830363
+1.56	0.390625	4592.531447
+1.58	0.387597	4628.854772
+1.60	0.384615	4664.806110
+1.62	0.381679	4700.391129
+1.64	0.378788	4735.615400
+1.66	0.375940	4770.484392
+1.68	0.373134	4805.003480
+1.70	0.370370	4839.177940
+1.72	0.367647	4873.012956
+1.74	0.364964	4906.513618
+1.76	0.362319	4939.684925
+1.78	0.359712	4972.531786
+1.80	0.357143	5005.059023
+1.82	0.354610	5037.271369
+1.84	0.352113	5069.173473
+1.86	0.349650	5100.769901
+1.88	0.347222	5132.065135
+1.90	0.344828	5163.063578
+1.92	0.342466	5193.769551
+1.94	0.340136	5224.187301
+1.96	0.337838	5254.320995
+1.98	0.335570	5284.174726
+2.00	0.333333	5313.752514
+共动距离 dC = 5330.00 Mpc 对应的红移为 z = 2.0111，尺度因子为 a = 0.3321
+Start the data-reading part
+4.440892098500626e-16 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_024/snapshot_024']
+0.1111111125972577 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_022/snapshot_022']
+0.25000000500961095 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_021/snapshot_021']
+0.42857143758955396 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_020/snapshot_020']
+0.6666666771559357 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_019/snapshot_019']
+1.0000000144838048 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_018/snapshot_018']
+1.200000009978098 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_017/snapshot_017']
+1.3999999990698688 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_016/snapshot_016']
+1.6000000024444825 ['/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_015/snapshot_015']
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_024/snapshot_024...
+This is cosmological run. Scaling code values to physical value.
+a = 0.9999999999999996, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1058572924 1073741824          0          0   61214543          0]
+
+reading 0th file.
+Number of particles in this file: [16004434 16237324        0        0   923474        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16262596 16512611        0        0   994876        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_022/snapshot_022...
+This is cosmological run. Scaling code values to physical value.
+a = 0.8999999987962213, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1061645197 1073741824          0          0   52304016          0]
+
+reading 0th file.
+Number of particles in this file: [15873512 16063593        0        0   788914        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16238352 16433348        0        0   838164        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_021/snapshot_021...
+This is cosmological run. Scaling code values to physical value.
+a = 0.799999996793849, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1064787025 1073741824          0          0   42317415          0]
+
+reading 0th file.
+Number of particles in this file: [15154563 15292586        0        0   612552        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16450130 16601126        0        0   694760        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_020/snapshot_020...
+This is cosmological run. Scaling code values to physical value.
+a = 0.6999999955811186, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1067778930 1073741824          0          0   31691403          0]
+
+reading 0th file.
+Number of particles in this file: [16534223 16632583        0        0   486736        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16001376 16106596        0        0   518584        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_019/snapshot_019...
+This is cosmological run. Scaling code values to physical value.
+a = 0.5999999962238631, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1070366879 1073741824          0          0   21296917          0]
+
+reading 0th file.
+Number of particles in this file: [16203589 16257247        0        0   319674        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16358717 16417966        0        0   349802        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_018/snapshot_018...
+This is cosmological run. Scaling code values to physical value.
+a = 0.49999999637904885, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1072154925 1073741824          0          0   12856389          0]
+
+reading 0th file.
+Number of particles in this file: [16223871 16248190        0        0   193065        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16366735 16397545        0        0   209042        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_017/snapshot_017...
+This is cosmological run. Scaling code values to physical value.
+a = 0.454545452483864, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1072683512 1073741824          0          0    9907223          0]
+
+reading 0th file.
+Number of particles in this file: [16626566 16643074        0        0   150227        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16293342 16313421        0        0   161326        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_016/snapshot_016...
+This is cosmological run. Scaling code values to physical value.
+a = 0.41666666682814774, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1073005911 1073741824          0          0    7910521          0]
+
+reading 0th file.
+Number of particles in this file: [16437053 16448125        0        0   119063        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16455378 16470983        0        0   129344        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+start reading data of /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_015/snapshot_015...
+This is cosmological run. Scaling code values to physical value.
+a = 0.3846153842537748, h = 0.67742
+Mass table: [0. 0. 0. 0. 0. 0.]
+Total number of particles: [1073220840 1073741824          0          0    6449031          0]
+
+reading 0th file.
+Number of particles in this file: [15989183 15997041        0        0    95240        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+
+reading 1th file.
+Number of particles in this file: [16879425 16891043        0        0   107828        0]
+loading rho.
+	multipling by a^-3 h^2 to get physical value
+loading u.
+	multipling by a^0 h^0 to get physical value
+loading sphpos.
+	multipling by a^1 h^-1 to get physical value
+loading sphpos
+loading smoothlen.
+	multipling by a^1 h^-1 to get physical value
+loading T.
+	multipling by a^0 h^-0 to get physical value
+loading sphmass.
+	multipling by a^0 h^-1 to get physical value
+loading dmmass.
+	multipling by a^0 h^-1 to get physical value
+loading starmass.
+	multipling by a^0 h^-1 to get physical value
+Finish the data-reading part
+Start the DM_IGM calucalte part
+Start the DM calucalte part of/sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_024/snapshot_024
+z_temp 0
+z_up 0.1111111125972577
+Bin_edges_bound =  0.0 710.9025054287301
+  Bin_centers  = [  3.55451253  10.66353758  17.77256264  24.88158769  31.99061274
+  39.0996378   46.20866285  53.31768791  60.42671296  67.53573802
+  74.64476307  81.75378812  88.86281318  95.97183823 103.08086329
+ 110.18988834 117.2989134  124.40793845 131.5169635  138.62598856
+ 145.73501361 152.84403867 159.95306372 167.06208878 174.17111383
+ 181.28013888 188.38916394 195.49818899 202.60721405 209.7162391
+ 216.82526416 223.93428921 231.04331426 238.15233932 245.26136437
+ 252.37038943 259.47941448 266.58843954 273.69746459 280.80648964
+ 287.9155147  295.02453975 302.13356481 309.24258986 316.35161492
+ 323.46063997 330.56966502 337.67869008 344.78771513 351.89674019
+ 359.00576524 366.1147903  373.22381535 380.3328404  387.44186546
+ 394.55089051 401.65991557 408.76894062 415.87796568 422.98699073
+ 430.09601578 437.20504084 444.31406589 451.42309095 458.532116
+ 465.64114106 472.75016611 479.85919116 486.96821622 494.07724127
+ 501.18626633 508.29529138 515.40431644 522.51334149 529.62236654
+ 536.7313916  543.84041665 550.94944171 558.05846676 565.16749182
+ 572.27651687 579.38554192 586.49456698 593.60359203 600.71261709
+ 607.82164214 614.9306672  622.03969225 629.1487173  636.25774236
+ 643.36676741 650.47579247 657.58481752 664.69384258 671.80286763
+ 678.91189268 686.02091774 693.12994279 700.23896785 707.3479929 ]
+  LC_length  = 710.9025054287TThiTThis is the 0 steps
+程序已运行时间为：114.71秒 
+for /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_024/snapshot_024
+程序剩余时间约为：114709233045577978136560735879168.00小时
+for /sqfs/work/hp230089/z6b340/Data/L500N1024/snapshot_024/snapshotBoundBound =  -405.23823576850623 428.34076581455275 500.0
+m,n,o =  -1.2338421103126773 1.1672949200834917 1.0
+random_0_2 2
+z_low:  4.440892098500626e-16 z_up:  0.1111111125972577 z_temp:  0.18243934368678857
+D_C_up:  479.3559331127475 DC:  773.1066157958879 LC_length_total:  773.1066157958868
+Smoothlen 32267030
+Smoothlen_up
+ imax, iimimax, imin =  5.0 0.0
+random_num_0_2: 2
+imin: 0.0
+imax: 5.0
+sphpos.shape: (32267030, 3)
+sphpos_up.shape: (32111864, 3)
+index error:  [ True  True  True ... False False iimaiimimax, imin =  5.0 0.0
+random_num_0_2: 2
+imin: 0.0
+imax: 5.0
+sphpos.shape: (32267030, 3)
+sphpos_up.shape: (32111864, 3)
+index error:  [ True  True  True ... False False iimaimaimax, imin =  5.0 0.0
+random_num_0_2: 2
+imin: 0.0
+imax: 5.0
+sphpos.shape: (32267030, 3)
+sphpos_up.shape: (32111864, 3)
+index error:  [ True  True  True ... False False imaximiimax, imin =  5.0 0.0
+random_num_0_2: 2
+imin: 0.0
+imax: 5.0
+sphpos.shape: (32267030, 3)
+sphpos_up.shape: (32111864, 3)
+index error:  [ True  True  True ... False False False]

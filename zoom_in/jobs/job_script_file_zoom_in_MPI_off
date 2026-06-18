@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N Zoom_in
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=10:00:00,cpunum_job=50,memsz_job=248GB
+#PBS -b 30
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=50
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseGCC
+#source activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 10  python3 $PBS_O_WORKDIR/Zoom_in_MPI_off.py AGORA > output_zoom_AGORA_MPI_off.txt 2>&1 &
+
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 10  python3 $PBS_O_WORKDIR/Zoom_in_MPI_off.py Dwarf > output_zoom_Dwarf_MPI_off.txt 2>&1 &
+
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 10  python3 $PBS_O_WORKDIR/Zoom_in_MPI_off.py GalCluster > output_zoom_GalCluster_MPI_off.txt 2>&1 &

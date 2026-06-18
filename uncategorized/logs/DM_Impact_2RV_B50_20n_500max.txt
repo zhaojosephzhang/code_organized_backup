@@ -1,0 +1,272 @@
+tot_snapfile: 1
+Processing particle type: sphpos, Index: 0
+Processing particle type: sphpos, Index: 10000000
+Processing particle type: sphpos, Index: 20000000
+Processing particle type: sphpos, Index: 30000000
+Processing particle type: sphpos, Index: 40000000
+Processing particle type: sphpos, Index: 50000000
+Processing particle type: sphpos, Index: 60000000
+Processing particle type: sphpos, Index: 70000000
+Processing particle type: sphpos, Index: 80000000
+Processing particle type: sphpos, Index: 90000000
+Processing particle type: sphpos, Index: 100000000
+Processing particle type: sphpos, Index: 110000000
+Processing particle type: sphpos, Index: 120000000
+Processing particle type: sphpos, Index: 130000000
+Processing particle type: sphpos, Index: 140000000
+Processing particle type: sphpos, Index: 150000000
+Processing particle type: sphpos, Index: 160000000
+Processing particle type: sphpos, Index: 170000000
+Processing particle type: sphpos, Index: 180000000
+Processing particle type: sphpos, Index: 190000000
+Processing particle type: sphpos, Index: 200000000
+Processing particle type: sphpos, Index: 210000000
+Processing particle type: sphpos, Index: 220000000
+Processing particle type: sphpos, Index: 230000000
+Processing particle type: sphpos, Index: 240000000
+Processing particle type: sphpos, Index: 250000000
+Processing particle type: sphpos, Index: 260000000
+Processing particle type: sphpos, Index: 270000000
+Processing particle type: sphpos, Index: 280000000
+Processing particle type: sphpos, Index: 290000000
+Processing particle type: sphpos, Index: 300000000
+Processing particle type: sphpos, Index: 310000000
+Processing particle type: sphpos, Index: 320000000
+Processing particle type: sphpos, Index: 330000000
+Processing particle type: sphpos, Index: 340000000
+Processing particle type: sphpos, Index: 350000000
+Processing particle type: sphpos, Index: 360000000
+Processing particle type: sphpos, Index: 370000000
+Processing particle type: sphpos, Index: 380000000
+Processing particle type: sphpos, Index: 390000000
+Processing particle type: sphpos, Index: 400000000
+Processing particle type: sphpos, Index: 410000000
+Processing particle type: sphpos, Index: 420000000
+Processing particle type: sphpos, Index: 430000000
+Processing particle type: sphpos, Index: 440000000
+Processing particle type: sphpos, Index: 450000000
+Processing particle type: sphpos, Index: 460000000
+Processing particle type: sphpos, Index: 470000000
+Processing particle type: sphpos, Index: 480000000
+Processing particle type: sphpos, Index: 490000000
+Processing particle type: sphpos, Index: 500000000
+Processing particle type: sphpos, Index: 510000000
+Processing particle type: sphpos, Index: 520000000
+Processing particle type: sphpos, Index: 530000000
+Processing particle type: sphpos, Index: 540000000
+Processing particle type: sphpos, Index: 550000000
+Processing particle type: sphpos, Index: 560000000
+Processing particle type: sphpos, Index: 570000000
+Processing particle type: sphpos, Index: 580000000
+Processing particle type: sphpos, Index: 590000000
+Processing particle type: sphpos, Index: 600000000
+Processing particle type: sphpos, Index: 610000000
+Processing particle type: sphpos, Index: 620000000
+Processing particle type: sphpos, Index: 630000000
+Processing particle type: sphpos, Index: 640000000
+Processing particle type: sphpos, Index: 650000000
+Processing particle type: sphpos, Index: 660000000
+Processing particle type: sphpos, Index: 670000000
+Processing particle type: sphpos, Index: 680000000
+Processing particle type: sphpos, Index: 690000000
+Processing particle type: sphpos, Index: 700000000
+Processing particle type: sphpos, Index: 710000000
+Processing particle type: sphpos, Index: 720000000
+Processing particle type: sphpos, Index: 730000000
+Processing particle type: sphpos, Index: 740000000
+Processing particle type: sphpos, Index: 750000000
+Processing particle type: sphpos, Index: 760000000
+Processing particle type: sphpos, Index: 770000000
+Processing particle type: sphpos, Index: 780000000
+Processing particle type: sphpos, Index: 790000000
+Processing particle type: sphpos, Index: 800000000
+Processing particle type: sphpos, Index: 810000000
+Processing particle type: sphpos, Index: 820000000
+Processing particle type: sphpos, Index: 830000000
+Processing particle type: sphpos, Index: 840000000
+Processing particle type: sphpos, Index: 850000000
+Processing particle type: sphpos, Index: 860000000
+Processing particle type: sphpos, Index: 870000000
+Processing particle type: sphpos, Index: 880000000
+Processing particle type: sphpos, Index: 890000000
+Processing particle type: sphpos, Index: 900000000
+Processing particle type: sphpos, Index: 910000000
+Processing particle type: sphpos, Index: 920000000
+Processing particle type: sphpos, Index: 930000000
+Processing particle type: sphpos, Index: 940000000
+Processing particle type: sphpos, Index: 950000000
+Processing particle type: sphpos, Index: 960000000
+Processing particle type: sphpos, Index: 970000000
+Processing particle type: sphpos, Index: 980000000
+Processing particle type: sphpos, Index: 990000000
+Processing particle type: sphpos, Index: 1000000000
+Processing particle type: sphpos, Index: 1010000000
+Processing particle type: starpos, Index: 0
+Processing particle type: starpos, Index: 10000000
+Processing particle type: starpos, Index: 20000000
+Processing particle type: starpos, Index: 30000000
+Processing particle type: starpos, Index: 40000000
+Processing particle type: starpos, Index: 50000000
+Processing particle type: starpos, Index: 60000000
+Processing particle type: starpos, Index: 70000000
+Processing particle type: starpos, Index: 80000000
+Processing particle type: starpos, Index: 90000000
+Processing particle type: starpos, Index: 100000000
+Processing particle type: starpos, Index: 110000000
+Processing particle type: starpos, Index: 120000000
+Processing particle type: starpos, Index: 130000000
+Processing particle type: starpos, Index: 140000000
+len_grid_indices: 1
+mass_min: 8.798104
+pos_max: 147.6189
+pos_max: 147.6189
+Total halos in snapfile 1: 1289662
+total_halos: 1289662
+data_content_len: 1
+Selected 100 halos in mass range 3.16e+10 - 3.16e+11
+Selected 100 halos in mass range 3.16e+11 - 3.16e+12
+Selected 100 halos in mass range 3.16e+12 - 3.16e+13
+Selected 100 halos in mass range 3.16e+13 - 3.16e+14
+Selected 9 halos in mass range 3.16e+14 - 3.16e+15
+ HaloRV:0.13052743673324585
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1289562 halos. 
+###################
+ne_DM_results[DM]:[393.74307035  16.15607977   8.67107573   6.08695286   4.87732194
+   4.2273943    3.45037581   2.70293107   2.12225392   1.70302984
+   1.40799721   1.18943082   1.00382988   0.8363262    0.69302095
+   0.582352     0.50591005   0.45962023   0.43713459   0.43257703]
+Processed snapfile 1/1, halo 100/409. Estimated remaining time: 2 hours 57 minutes 39.01 seconds.
+ HaloRV:0.28264325857162476
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1289562 halos. 
+###################
+ne_DM_results[DM]:[961.35330345 218.51457918 106.996868    65.55187337  38.95345398
+  27.81766917  22.13552025  20.85080459  17.1999111   14.22622057
+  10.9556648    8.99433511   7.85842228   6.68435039   5.54801161
+   4.95962509   4.48493521   4.11576671   3.72178054   3.15885391]
+Processed snapfile 1/1, halo 200/409. Estimated remaining time: 2 hours 12 minutes 55.64 seconds.
+ HaloRV:0.5412601232528687
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1289562 halos. 
+###################
+ne_DM_results[DM]:[1358.57624004  481.57740454  265.22889681  155.43054226  104.39626603
+   72.79999644   57.99815104   52.13178717   57.56778937   53.64130473
+   59.16876922   54.40265863   50.29548807   52.79485801   47.92193682
+   31.01361044   21.0485349    16.84237979   13.84071709   13.26111935]
+Processed snapfile 1/1, halo 300/409. Estimated remaining time: 2 hours 11 minutes 42.95 seconds.
+ HaloRV:0.783697247505188
+Inside function: process_halo_block
+We have processed 100 Halos, Left 1289562 halos. 
+###################
+ne_DM_results[DM]:[4.01124935e+03 8.04157429e+02 3.79385520e+02 2.27728086e+02
+ 1.46845239e+02 9.57291431e+01 7.73331738e+01 6.49208795e+01
+ 4.67745894e+01 2.70527147e+01 1.84746141e+01 1.46608001e+01
+ 1.09361069e+01 7.61842378e+00 5.40972900e+00 4.60388654e+00
+ 4.14862028e+00 3.80616138e+00 3.55550618e+00 2.89416830e+00]
+No handles with labels found to put in legend.
+No handles with labels found to put in legend.
+No handles with labels found to put in legend.
+No handles with labels found to put in legend.
+No handles with labels found to put in legend.
+Processed snapfile 1/1, halo 400/409. Estimated remaining time: 0 hours 23 minutes 32.80 seconds.
+Processed snapfile 1/1, halo 409/409. Estimated remaining time: 0 hours 0 minutes 0.00 seconds.
+DM_array,  mass_range_key:[[2.87817494e+02 2.19124984e+01 7.23102695e+00 ... 6.56892789e-01
+  5.74904203e-01 5.10105980e-01]
+ [3.61921412e+02 1.41767398e+01 8.19539585e+00 ... 8.37787533e-01
+  7.43833849e-01 6.56207878e-01]
+ [5.08912312e+02 1.17111322e+01 5.51005269e+00 ... 7.06579329e-01
+  6.46067328e-01 5.82349520e-01]
+ ...
+ [4.29449644e+02 1.04236945e+01 4.46822378e+00 ... 7.89803277e-01
+  6.83384587e-01 5.90483597e-01]
+ [3.49706233e+02 2.88789032e+01 6.55082045e+00 ... 9.61030969e-01
+  8.73802281e-01 7.88823045e-01]
+ [3.93743070e+02 1.61560798e+01 8.67107573e+00 ... 4.59620230e-01
+  4.37134588e-01 4.32577028e-01]] 3.16e+10-3.16e+11
+DM_array,  mass_range_key:[[4.96386835e+02 1.02679658e+02 7.92843563e+01 ... 2.06905570e+00
+  1.76710672e+00 1.48999171e+00]
+ [1.36931336e+03 2.75178735e+02 1.31938931e+02 ... 1.33606426e+00
+  1.12915382e+00 9.69690195e-01]
+ [1.05642077e+03 1.76498865e+02 9.51992123e+01 ... 7.70181941e+00
+  7.65128936e+00 7.64016046e+00]
+ ...
+ [6.81563262e+02 1.61677633e+02 1.22485178e+02 ... 1.73296951e+00
+  1.37509575e+00 1.06401666e+00]
+ [7.09104723e+02 1.63523251e+02 9.87958972e+01 ... 9.96471545e-01
+  8.43054203e-01 6.93857056e-01]
+ [9.61353303e+02 2.18514579e+02 1.06996868e+02 ... 4.11576671e+00
+  3.72178054e+00 3.15885391e+00]] 3.16e+11-3.16e+12
+DM_array,  mass_range_key:[[5.67960610e+03 6.40361705e+02 3.67961176e+02 ... 3.88632728e+00
+  2.98245899e+00 2.43591426e+00]
+ [4.15953372e+03 3.95695698e+02 2.09260671e+02 ... 5.14518921e+00
+  5.00361272e+00 4.72706930e+00]
+ [9.45243122e+03 6.89065264e+02 3.28094467e+02 ... 3.48708260e+00
+  3.13449984e+00 3.16626183e+00]
+ ...
+ [1.65932266e+03 3.92020168e+02 2.28874709e+02 ... 3.86109990e+00
+  3.01558789e+00 2.52962736e+00]
+ [4.10311479e+03 5.00219099e+02 2.49308386e+02 ... 6.55918308e+00
+  5.20618145e+00 4.40929097e+00]
+ [1.35857624e+03 4.81577405e+02 2.65228897e+02 ... 1.68423798e+01
+  1.38407171e+01 1.32611194e+01]] 3.16e+12-3.16e+13
+DM_array,  mass_range_key:[[1.70983371e+03 1.04349967e+03 8.10545556e+02 ... 6.91974260e+00
+  6.38817902e+00 5.98345633e+00]
+ [1.56088887e+04 1.61822465e+03 8.06442174e+02 ... 1.64844182e+00
+  1.00429249e+00 7.06080009e-01]
+ [3.26677051e+04 7.15206138e+02 3.87567694e+02 ... 6.35164189e+00
+  6.50840519e+00 4.07990536e+00]
+ ...
+ [2.32798488e+03 3.94773731e+02 2.28234720e+02 ... 5.86995267e+00
+  5.32608693e+00 4.98943556e+00]
+ [1.28123930e+03 8.32145274e+02 4.85770723e+02 ... 7.01121467e+00
+  5.50660478e+00 4.49019998e+00]
+ [4.01124935e+03 8.04157429e+02 3.79385520e+02 ... 3.80616138e+00
+  3.55550618e+00 2.89416830e+00]] 3.16e+13-3.16e+14
+DM_array,  mass_range_key:[[2.13537623e+03 1.20352095e+03 7.38482366e+02 3.97413991e+02
+  3.40643505e+02 2.61908668e+02 2.10727486e+02 1.77920740e+02
+  1.50594609e+02 1.26971065e+02 1.02608336e+02 7.03300204e+01
+  2.90730337e+01 1.96280697e+01 1.57912371e+01 1.35057620e+01
+  8.72735685e+00 5.61421878e+00 5.54607334e+00 4.85190536e+00]
+ [2.79253757e+03 1.53151509e+03 7.25980394e+02 4.60008981e+02
+  2.88747398e+02 2.02575765e+02 1.39128950e+02 9.61986955e+01
+  6.68212120e+01 5.21776410e+01 4.04292336e+01 2.72294923e+01
+  1.77313178e+01 1.61387477e+01 1.23893429e+01 9.97911014e+00
+  7.69436770e+00 6.62669684e+00 4.40141364e+00 3.16933799e+00]
+ [8.81825425e+03 1.03486371e+03 7.17217841e+02 5.04784027e+02
+  4.66059024e+02 3.35062291e+02 3.13810391e+02 2.39909272e+02
+  1.85834319e+02 1.29414406e+02 9.21137512e+01 6.61794867e+01
+  5.05759528e+01 3.51695531e+01 2.67377380e+01 2.19896325e+01
+  1.29685233e+01 1.00812274e+01 8.79740148e+00 7.31461528e+00]
+ [1.37821654e+04 2.28624872e+03 1.00673955e+03 6.04824370e+02
+  3.77926562e+02 1.93594076e+02 1.18801084e+02 1.01226818e+02
+  8.62377311e+01 4.93224851e+01 3.60536892e+01 3.11248496e+01
+  2.59889768e+01 1.87083363e+01 1.42609512e+01 1.07570974e+01
+  7.46292410e+00 5.69753739e+00 4.01497098e+00 2.81595375e+00]
+ [1.06030976e+04 1.54226995e+03 8.44951161e+02 5.46543679e+02
+  3.94679684e+02 2.89801515e+02 1.89333724e+02 1.15694197e+02
+  7.37098978e+01 6.90373326e+01 6.33900330e+01 5.66898354e+01
+  5.18439390e+01 3.10627039e+01 2.55880335e+01 1.73817623e+01
+  1.49305584e+01 1.34946606e+01 1.12941441e+01 7.91525775e+00]
+ [1.12149177e+04 1.69221163e+03 8.23647096e+02 4.62270394e+02
+  2.75837480e+02 1.80766386e+02 1.33295537e+02 9.36070681e+01
+  8.16625822e+01 6.09552724e+01 4.37191189e+01 3.10722029e+01
+  2.61326213e+01 2.08677954e+01 1.57420165e+01 1.25612629e+01
+  9.76882510e+00 7.79958556e+00 6.41681673e+00 5.42722877e+00]
+ [3.77149036e+03 1.01255198e+03 5.36878238e+02 3.28548238e+02
+  2.52653411e+02 1.75968753e+02 1.34973097e+02 1.05894191e+02
+  8.65554219e+01 7.57467902e+01 6.13474345e+01 5.13768274e+01
+  3.59561825e+01 2.89832000e+01 2.18200984e+01 1.40750775e+01
+  1.03149324e+01 6.38405830e+00 4.62317596e+00 6.35776270e+00]
+ [1.22543789e+04 1.06404056e+03 5.62858145e+02 4.09190957e+02
+  3.04929377e+02 2.38526297e+02 1.80425051e+02 1.49649470e+02
+  1.11551902e+02 6.19094063e+01 3.57546864e+01 2.52432902e+01
+  1.73048005e+01 1.58143606e+01 9.30200505e+00 7.85722547e+00
+  5.34912171e+00 4.86709402e+00 3.12122525e+00 2.63385107e+00]
+ [8.71241325e+03 1.33953599e+03 7.04031677e+02 4.71512339e+02
+  3.35529364e+02 2.63781079e+02 1.99386782e+02 1.43373382e+02
+  1.03460117e+02 6.67938136e+01 5.71722621e+01 4.78323515e+01
+  3.81208301e+01 2.81657995e+01 1.94378811e+01 1.18078659e+01
+  8.95166416e+00 6.91574537e+00 5.73021419e+00 3.86577624e+00]] 3.16e+14-3.16e+15
+all_ne_DM has been saved to /sqfs/work/hp230089/z6b340/results/all_ne_DM_2RV_N500_B100_20_n_alongx_max.h5
+all_DM_Haloinfo has been saved to /sqfs/work/hp230089/z6b340/results/all_DM_Haloinfo_2RV_N500_B100_20_n_alongx_max.h5

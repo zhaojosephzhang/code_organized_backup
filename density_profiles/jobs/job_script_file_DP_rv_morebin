@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS  -N D100_Rv_morebin
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=10:00:00,cpunum_job=60,memsz_job=248GB
+#PBS -b 1
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=60
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseGCC
+#source activate zhangzhao-env
+#imodule load BaseCPU
+#module load BasePy
+#python3 $PBS_O_WORKDIR/density_profile_rv.py >> density_100_rv.txt 2>&1 &
+# 参数说明:
+# <Boxsize> <Boxname> <b> <C_R_max> <data_source> [a_] [h_]
+# data_source: crocodile_v1 或 halo2d
+# halo2d 模式下若文件包含 HubbleParam/Time 会自动读取并覆盖 a_/h_，可保留占位值 1 和 0.6774
+
+BOXSIZE=100
+BOXNAME='"20_f"'
+B_IMPACT=0.5
+C_R_MAX=11
+DATA_SOURCE=halo2d
+A_INPUT=1
+H_INPUT=0.6774
+BOXNAME_CLEAN=$(echo "${BOXNAME}" | tr -d '"' | tr -d "'")
+BOXMODE=$(echo "${BOXNAME_CLEAN}" | cut -d'_' -f2)
+LOG_FILE="density_${BOXSIZE}${BOXMODE}_rv_morebin_b${B_IMPACT}_CR${C_R_MAX}_${DATA_SOURCE}.txt"
+
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node \
+python3 $PBS_O_WORKDIR/density_profile_rv_morebins.py \
+${BOXSIZE} ${BOXNAME} ${B_IMPACT} ${C_R_MAX} ${DATA_SOURCE}\
+> ${LOG_FILE} 2>&1 &

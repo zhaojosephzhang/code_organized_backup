@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N DM_map_PT
+#PBS --group=hp240141
+#PBS -l elapstim_req=50:00:00,cpunum_job=25
+#PBS -b 1
+#PBS -T intmpi
+
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 1 -genv I_MPI_PIN_DOMAIN=node python3 $PBS_O_WORKDIR/Halo_DM_map_process_thread_P.py > DM_map_process_thread.txt 2>&1 &

@@ -1,0 +1,6 @@
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 0 PID 2290719 RUNNING AT cpu7503
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

@@ -1,0 +1,6 @@
+
+%NQSV(INFO): ------- Output from job:0000 -------
+python3: can't open file '/sqfs2/cmc/1/home/z6b340/code/f_igm_z_halo_paralell_MPI_type_formali_FoF.py': [Errno 2] No such file or directory
+python3: can't open file '/sqfs2/cmc/1/home/z6b340/code/f_igm_z_halo_paralell_MPI_type_formali_FoF.py': [Errno 2] No such file or directory
+
+%NQSV(INFO): ------- Output from job:0001 -------

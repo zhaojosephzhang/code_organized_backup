@@ -1,0 +1,338 @@
+[0] MPI startup(): Intel(R) MPI Library, Version 2021.13  Build 20240515 (id: df72937)
+[0] MPI startup(): Copyright (C) 2003-2024 Intel Corporation.  All rights reserved.
+[0] MPI startup(): library kind: release
+[0] MPI startup(): libfabric version: 1.20.1-impi
+[0] MPI startup(): libfabric provider: mlx
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200_x1.dat" not found
+[0] MPI startup(): File "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx_200.dat" not found
+[0] MPI startup(): Load tuning file: "/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env/opt/mpi/etc/tuning_icx_shm-ofi_mlx.dat"
+[0] MPI startup(): Number of NICs:  1 
+[0] MPI startup(): ===== NIC pinning on cpu0616 =====
+[0] MPI startup(): Rank    Thread id  Pin nic
+[0] MPI startup(): 0       0          mlx
+[0] MPI startup(): ===== CPU pinning =====
+[0] MPI startup(): Rank    Pid      Node name  Pin cpu
+[0] MPI startup(): 0       845550   cpu0616    {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,38,39,40,41,42,43,44,45,
+                                 46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72
+                                 ,73,74,75}
+[0] MPI startup(): 1       1759076  cpu0316    {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,38,39,40,41,42,43,44,45,
+                                 46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72
+                                 ,73,74,75}
+[0] MPI startup(): I_MPI_ROOT=/sqfs/work/hp240141/z6b340/zhangzhao_env/zhangzhao-env
+[0] MPI startup(): I_MPI_MPIRUN=mpirun
+[0] MPI startup(): I_MPI_BIND_WIN_ALLOCATE=localalloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP_EXEC=/opt/nec/nqsv/sbin/jmm_intmpi_hydra
+[0] MPI startup(): I_MPI_HYDRA_RMK=pbs
+[0] MPI startup(): I_MPI_HYDRA_TOPOLIB=hwloc
+[0] MPI startup(): I_MPI_HYDRA_BOOTSTRAP=rsh
+[0] MPI startup(): I_MPI_RETURN_WIN_MEM_NUMA=0
+[0] MPI startup(): I_MPI_PIN_DOMAIN=node
+[0] MPI startup(): I_MPI_INTERNAL_MEM_POLICY=default
+[0] MPI startup(): I_MPI_DEBUG=5
+Snapshots for noAGN:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+
+Snapshots for fiducial:
+['snapdir_000/snapshot_000', 'groups_000/fof_subhalo_tab_000', 'snapdir_001/snapshot_001', 'groups_001/fof_subhalo_tab_001', 'snapdir_002/snapshot_002', 'groups_002/fof_subhalo_tab_002', 'snapdir_003/snapshot_003', 'groups_003/fof_subhalo_tab_003', 'snapdir_004/snapshot_004', 'groups_004/fof_subhalo_tab_004', 'snapdir_005/snapshot_005', 'groups_005/fof_subhalo_tab_005', 'snapdir_006/snapshot_006', 'groups_006/fof_subhalo_tab_006', 'snapdir_007/snapshot_007', 'groups_007/fof_subhalo_tab_007', 'snapdir_008/snapshot_008', 'groups_008/fof_subhalo_tab_008', 'snapdir_009/snapshot_009', 'groups_009/fof_subhalo_tab_009', 'snapdir_010/snapshot_010', 'groups_010/fof_subhalo_tab_010', 'snapdir_011/snapshot_011', 'groups_011/fof_subhalo_tab_011', 'snapdir_012/snapshot_012', 'groups_012/fof_subhalo_tab_012', 'snapdir_013/snapshot_013', 'groups_013/fof_subhalo_tab_013', 'snapdir_014/snapshot_014', 'groups_014/fof_subhalo_tab_014', 'snapdir_015/snapshot_015', 'groups_015/fof_subhalo_tab_015', 'snapdir_016/snapshot_016', 'groups_016/fof_subhalo_tab_016', 'snapdir_017/snapshot_017', 'groups_017/fof_subhalo_tab_017', 'snapdir_018/snapshot_018', 'groups_018/fof_subhalo_tab_018', 'snapdir_019/snapshot_019', 'groups_019/fof_subhalo_tab_019', 'snapdir_020/snapshot_020', 'groups_020/fof_subhalo_tab_020']
+R_max=10.0, R_num=30 -> step=0.3333333333333333 ; C_list[0:5]=[0.05       0.39310345 0.7362069  1.07931034 1.42241379] ... C_list[-1]=10.0
+mass_bin_log10=[9.0,10.0], z_target=0.0, z_tol=0.001
+[DBG] halo_id=6 R200=1.38183 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=47 R200=0.918586 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=4 R200=1.40646 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=38 R200=0.961802 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=64 R200=0.849645 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=27 R200=1.02456 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=31 R200=1.01227 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=43 R200=0.931063 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=15 R200=1.16911 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=44 R200=0.930402 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=48 R200=0.916514 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=14 R200=1.18052 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=61 R200=0.857122 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=22 R200=1.07834 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=56 R200=0.871332 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=41 R200=0.935119 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=60 R200=0.860455 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=53 R200=0.881302 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=24 R200=1.03865 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=71 R200=0.833142 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=66 R200=0.847586 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=35 R200=0.983684 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=34 R200=1.00674 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=26 R200=1.0336 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=45 R200=0.928337 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=2 R200=1.49064 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=7 R200=1.36278 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=52 R200=0.883327 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=39 R200=0.958948 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=55 R200=0.874995 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=3 R200=1.40877 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=62 R200=0.856953 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=70 R200=0.834144 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=74 R200=0.816064 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=8 R200=1.31717 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=9 R200=1.3147 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=49 R200=0.914933 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=40 R200=0.942593 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=0 R200=1.63221 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=61 kdtree load failed -> None
+[DBG] halo_id=23 R200=1.04549 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=67 R200=0.847592 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=13 R200=1.19458 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=69 R200=0.840091 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=65 R200=0.847754 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=59 R200=0.866155 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=32 R200=1.0088 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=37 R200=0.964715 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=10 R200=1.30071 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=28 R200=1.02063 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=72 R200=0.831404 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=12 R200=1.23664 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=17 R200=1.12582 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=36 R200=0.981766 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=29 R200=1.01843 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=68 R200=0.840832 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=30 R200=1.0149 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=73 R200=0.822287 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=21 R200=1.09402 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=51 R200=0.896692 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=50 R200=0.901029 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=54 R200=0.879207 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=11 R200=1.26911 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=58 R200=0.867327 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=33 R200=1.00745 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=1 R200=1.53347 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=16 R200=1.14334 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=25 R200=1.03628 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=57 R200=0.87085 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=63 R200=0.852746 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=19 R200=1.09778 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=18 R200=1.1135 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=46 R200=0.926885 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=42 R200=0.935045 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=5 R200=1.39235 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=14 kdtree load failed -> None
+[DBG] halo_id=20 R200=1.09688 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=35 kdtree load failed -> None
+[DBG] halo_id=29 kdtree load failed -> None
+[DBG] halo_id=17 kdtree load failed -> None
+[DBG] halo_id=12 kdtree load failed -> None
+[DBG] halo_id=73 kdtree load failed -> None
+[DBG] halo_id=20 kdtree load failed -> None
+[DBG] halo_id=51 kdtree load failed -> None
+[DBG] halo_id=75 R200=0.815357 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=76 R200=0.813729 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=42 kdtree load failed -> None
+[DBG] halo_id=77 R200=0.813524 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=78 R200=0.807962 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=79 R200=0.80653 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=80 R200=0.805989 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=81 R200=0.803307 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=82 R200=0.802642 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=83 R200=0.800758 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=84 R200=0.800045 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=24 kdtree load failed -> None
+[DBG] halo_id=85 R200=0.798914 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=78 C_max=10 Rmax=8.07962
+[DBG] halo_id=60 C_max=10 Rmax=8.60455
+[DBG] halo_id=72 C_max=10 Rmax=8.31404
+[DBG] halo_id=82 C_max=10 Rmax=8.02642
+[DBG] halo_id=69 C_max=10 Rmax=8.40091
+[DBG] halo_id=75 C_max=10 Rmax=8.15357
+[DBG] halo_id=53 C_max=10 Rmax=8.81302
+[DBG] halo_id=74 C_max=10 Rmax=8.16064
+[DBG] halo_id=84 C_max=10 Rmax=8.00045
+[DBG] halo_id=71 C_max=10 Rmax=8.33142
+[DBG] halo_id=34 C_max=10 Rmax=10.0674
+[DBG] halo_id=50 C_max=10 Rmax=9.01029
+[DBG] halo_id=41 C_max=10 Rmax=9.35119
+[DBG] halo_id=52 C_max=10 Rmax=8.83327
+[DBG] halo_id=59 C_max=10 Rmax=8.66155
+[DBG] halo_id=40 C_max=10 Rmax=9.42593
+[DBG] halo_id=19 C_max=10 Rmax=10.9778
+[DBG] halo_id=62 C_max=10 Rmax=8.56953
+[DBG] halo_id=45 C_max=10 Rmax=9.28337
+[DBG] halo_id=28 C_max=10 Rmax=10.2063
+[DBG] halo_id=67 C_max=10 Rmax=8.47592
+[DBG] halo_id=25 C_max=10 Rmax=10.3628
+[DBG] halo_id=57 C_max=10 Rmax=8.7085
+[DBG] halo_id=47 C_max=10 Rmax=9.18586
+[DBG] halo_id=46 C_max=10 Rmax=9.26885
+[DBG] halo_id=80 C_max=10 Rmax=8.05989
+[DBG] halo_id=66 C_max=10 Rmax=8.47586
+[DBG] halo_id=44 C_max=10 Rmax=9.30402
+[DBG] halo_id=63 C_max=10 Rmax=8.52746
+[DBG] halo_id=49 C_max=10 Rmax=9.14933
+[DBG] halo_id=85 C_max=10 Rmax=7.98914
+[DBG] halo_id=58 C_max=10 Rmax=8.67327
+[DBG] halo_id=48 C_max=10 Rmax=9.16514
+[DBG] halo_id=77 C_max=10 Rmax=8.13524
+[DBG] halo_id=70 C_max=10 Rmax=8.34144
+[DBG] halo_id=10 C_max=10 Rmax=13.0071
+[DBG] halo_id=30 C_max=10 Rmax=10.149
+[DBG] halo_id=79 C_max=10 Rmax=8.0653
+[DBG] halo_id=11 C_max=10 Rmax=12.6911
+[DBG] halo_id=65 C_max=10 Rmax=8.47754
+[DBG] halo_id=76 C_max=10 Rmax=8.13729
+[DBG] halo_id=31 C_max=10 Rmax=10.1227
+[DBG] halo_id=83 C_max=10 Rmax=8.00758
+[DBG] halo_id=55 C_max=10 Rmax=8.74995
+[DBG] halo_id=64 C_max=10 Rmax=8.49645
+[DBG] halo_id=27 C_max=10 Rmax=10.2456
+[DBG] halo_id=26 C_max=10 Rmax=10.336
+[DBG] halo_id=82 ptype=gas N=1179393 pos_shape=(1179393, 3)
+[DBG] halo_id=82 ptype=dm N=1290194 pos_shape=(1290194, 3)
+[DBG] halo_id=82 ptype=star N=262021 pos_shape=(262021, 3)
+[DBG] halo_id=78 ptype=gas N=1131263 pos_shape=(1131263, 3)
+[DBG] halo_id=78 ptype=dm N=1228814 pos_shape=(1228814, 3)
+[DBG] halo_id=78 ptype=star N=244129 pos_shape=(244129, 3)
+[DBG] halo_id=75 ptype=gas N=1385428 pos_shape=(1385428, 3)
+[DBG] halo_id=75 ptype=dm N=1498862 pos_shape=(1498862, 3)
+[DBG] halo_id=75 ptype=star N=248358 pos_shape=(248358, 3)
+[DBG] halo_id=69 ptype=gas N=1490019 pos_shape=(1490019, 3)
+[DBG] halo_id=69 ptype=dm N=1643028 pos_shape=(1643028, 3)
+[DBG] halo_id=69 ptype=star N=343265 pos_shape=(343265, 3)
+[DBG] halo_id=23 C_max=10 Rmax=10.4549
+[DBG] halo_id=37 C_max=10 Rmax=9.64715
+[DBG] halo_id=32 C_max=10 Rmax=10.088
+[DBG] halo_id=21 C_max=10 Rmax=10.9402
+[DBG] halo_id=43 C_max=10 Rmax=9.31063
+[DBG] halo_id=36 C_max=10 Rmax=9.81766
+[DBG] halo_id=56 C_max=10 Rmax=8.71332
+[DBG] halo_id=54 C_max=10 Rmax=8.79207
+[DBG] halo_id=53 ptype=gas N=1657615 pos_shape=(1657615, 3)
+[DBG] halo_id=53 ptype=dm N=1844100 pos_shape=(1844100, 3)
+[DBG] halo_id=53 ptype=star N=413757 pos_shape=(413757, 3)
+[DBG] halo_id=71 ptype=gas N=1828917 pos_shape=(1828917, 3)
+[DBG] halo_id=71 ptype=dm N=1974975 pos_shape=(1974975, 3)
+[DBG] halo_id=71 ptype=star N=386724 pos_shape=(386724, 3)
+[DBG] halo_id=72 ptype=gas N=1862627 pos_shape=(1862627, 3)
+[DBG] halo_id=72 ptype=dm N=2095484 pos_shape=(2095484, 3)
+[DBG] halo_id=72 ptype=star N=452212 pos_shape=(452212, 3)
+[DBG] halo_id=86 R200=0.784983 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=87 R200=0.783724 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=74 ptype=gas N=1824637 pos_shape=(1824637, 3)
+[DBG] halo_id=74 ptype=dm N=1984682 pos_shape=(1984682, 3)
+[DBG] halo_id=74 ptype=star N=359664 pos_shape=(359664, 3)
+[DBG] halo_id=84 ptype=gas N=1756719 pos_shape=(1756719, 3)
+[DBG] halo_id=84 ptype=dm N=1940784 pos_shape=(1940784, 3)
+[DBG] halo_id=84 ptype=star N=395559 pos_shape=(395559, 3)
+[DBG] halo_id=33 C_max=10 Rmax=10.0745
+[DBG] halo_id=87 kdtree load failed -> None
+[DBG] halo_id=88 R200=0.783697 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=89 R200=0.78198 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=90 R200=0.781661 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=60 ptype=gas N=1986301 pos_shape=(1986301, 3)
+[DBG] halo_id=60 ptype=dm N=2194179 pos_shape=(2194179, 3)
+[DBG] halo_id=60 ptype=star N=450581 pos_shape=(450581, 3)
+[DBG] halo_id=91 R200=0.780964 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=92 R200=0.777373 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=93 R200=0.77669 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=94 R200=0.776168 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=95 R200=0.772287 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=76 ptype=gas N=1634874 pos_shape=(1634874, 3)
+[DBG] halo_id=76 ptype=dm N=1830234 pos_shape=(1830234, 3)
+[DBG] halo_id=76 ptype=star N=437757 pos_shape=(437757, 3)
+[DBG] halo_id=45 ptype=gas N=2304670 pos_shape=(2304670, 3)
+[DBG] halo_id=45 ptype=dm N=2462338 pos_shape=(2462338, 3)
+[DBG] halo_id=45 ptype=star N=401302 pos_shape=(401302, 3)
+[DBG] halo_id=15 C_max=10 Rmax=11.6911
+[DBG] halo_id=7 C_max=10 Rmax=13.6278
+[DBG] halo_id=81 C_max=10 Rmax=8.03307
+[DBG] halo_id=77 ptype=gas N=1829071 pos_shape=(1829071, 3)
+[DBG] halo_id=77 ptype=dm N=2031524 pos_shape=(2031524, 3)
+[DBG] halo_id=77 ptype=star N=464008 pos_shape=(464008, 3)
+[DBG] halo_id=22 C_max=10 Rmax=10.7834
+[DBG] halo_id=96 R200=0.769541 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=13 C_max=10 Rmax=11.9458
+[DBG] halo_id=70 ptype=gas N=2204083 pos_shape=(2204083, 3)
+[DBG] halo_id=70 ptype=dm N=2457879 pos_shape=(2457879, 3)
+[DBG] halo_id=70 ptype=star N=522696 pos_shape=(522696, 3)
+[DBG] halo_id=52 ptype=gas N=2212265 pos_shape=(2212265, 3)
+[DBG] halo_id=52 ptype=dm N=2398718 pos_shape=(2398718, 3)
+[DBG] halo_id=52 ptype=star N=431752 pos_shape=(431752, 3)
+[DBG] halo_id=16 C_max=10 Rmax=11.4334
+[DBG] halo_id=18 C_max=10 Rmax=11.135
+[DBG] halo_id=39 C_max=10 Rmax=9.58948
+[DBG] halo_id=47 ptype=gas N=2352875 pos_shape=(2352875, 3)
+[DBG] halo_id=47 ptype=dm N=2662837 pos_shape=(2662837, 3)
+[DBG] halo_id=47 ptype=star N=678270 pos_shape=(678270, 3)
+[DBG] halo_id=80 ptype=gas N=2346318 pos_shape=(2346318, 3)
+[DBG] halo_id=80 ptype=dm N=2570731 pos_shape=(2570731, 3)
+[DBG] halo_id=80 ptype=star N=482425 pos_shape=(482425, 3)
+[DBG] halo_id=63 ptype=gas N=2761518 pos_shape=(2761518, 3)
+[DBG] halo_id=63 ptype=dm N=3086678 pos_shape=(3086678, 3)
+[DBG] halo_id=63 ptype=star N=674335 pos_shape=(674335, 3)
+[DBG] halo_id=62 ptype=gas N=2449195 pos_shape=(2449195, 3)
+[DBG] halo_id=62 ptype=dm N=2687781 pos_shape=(2687781, 3)
+[DBG] halo_id=62 ptype=star N=535346 pos_shape=(535346, 3)
+[DBG] halo_id=68 C_max=10 Rmax=8.40832
+[DBG] halo_id=38 C_max=10 Rmax=9.61802
+[DBG] halo_id=86 C_max=10 Rmax=7.84983
+[DBG] halo_id=1 C_max=10 Rmax=15.3347
+[DBG] halo_id=97 R200=0.763105 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=49 ptype=gas N=2451117 pos_shape=(2451117, 3)
+[DBG] halo_id=49 ptype=dm N=2702048 pos_shape=(2702048, 3)
+[DBG] halo_id=49 ptype=star N=554865 pos_shape=(554865, 3)
+[DBG] halo_id=6 C_max=10 Rmax=13.8183
+[DBG] halo_id=98 R200=0.762156 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=50 ptype=gas N=3146678 pos_shape=(3146678, 3)
+[DBG] halo_id=50 ptype=dm N=3529492 pos_shape=(3529492, 3)
+[DBG] halo_id=50 ptype=star N=792351 pos_shape=(792351, 3)
+[DBG] halo_id=99 R200=0.756842 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=41 ptype=gas N=3000664 pos_shape=(3000664, 3)
+[DBG] halo_id=41 ptype=dm N=3241086 pos_shape=(3241086, 3)
+[DBG] halo_id=41 ptype=star N=546112 pos_shape=(546112, 3)
+[DBG] halo_id=9 C_max=10 Rmax=13.147
+[DBG] halo_id=4 C_max=10 Rmax=14.0646
+[DBG] halo_id=66 ptype=gas N=2530736 pos_shape=(2530736, 3)
+[DBG] halo_id=66 ptype=dm N=2814460 pos_shape=(2814460, 3)
+[DBG] halo_id=66 ptype=star N=599045 pos_shape=(599045, 3)
+[DBG] halo_id=100 R200=0.756589 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=101 R200=0.753606 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=91 C_max=10 Rmax=7.80964
+[DBG] halo_id=94 C_max=10 Rmax=7.76168
+[DBG] halo_id=88 C_max=10 Rmax=7.83697
+[DBG] halo_id=102 R200=0.751374 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=2 C_max=10 Rmax=14.9064
+[DBG] halo_id=95 C_max=10 Rmax=7.72287
+[DBG] halo_id=0 C_max=10 Rmax=16.3221
+[DBG] halo_id=25 ptype=gas N=3298125 pos_shape=(3298125, 3)
+[DBG] halo_id=25 ptype=dm N=3547687 pos_shape=(3547687, 3)
+[DBG] halo_id=25 ptype=star N=625647 pos_shape=(625647, 3)
+[DBG] halo_id=44 ptype=gas N=3203407 pos_shape=(3203407, 3)
+[DBG] halo_id=44 ptype=dm N=3495288 pos_shape=(3495288, 3)
+[DBG] halo_id=44 ptype=star N=597676 pos_shape=(597676, 3)
+[DBG] halo_id=34 ptype=gas N=3661620 pos_shape=(3661620, 3)
+[DBG] halo_id=34 ptype=dm N=3989945 pos_shape=(3989945, 3)
+[DBG] halo_id=34 ptype=star N=747206 pos_shape=(747206, 3)
+[DBG] halo_id=8 C_max=10 Rmax=13.1717
+[DBG] halo_id=57 ptype=gas N=3152711 pos_shape=(3152711, 3)
+[DBG] halo_id=57 ptype=dm N=3524979 pos_shape=(3524979, 3)
+[DBG] halo_id=57 ptype=star N=884488 pos_shape=(884488, 3)
+[DBG] halo_id=85 ptype=gas N=2952938 pos_shape=(2952938, 3)
+[DBG] halo_id=85 ptype=dm N=3273208 pos_shape=(3273208, 3)
+[DBG] halo_id=85 ptype=star N=696355 pos_shape=(696355, 3)
+[DBG] halo_id=58 ptype=gas N=3280857 pos_shape=(3280857, 3)
+[DBG] halo_id=58 ptype=dm N=3644248 pos_shape=(3644248, 3)
+[DBG] halo_id=58 ptype=star N=762204 pos_shape=(762204, 3)
+[DBG] halo_id=65 ptype=gas N=3028279 pos_shape=(3028279, 3)
+[DBG] halo_id=65 ptype=dm N=3392380 pos_shape=(3392380, 3)
+[DBG] halo_id=65 ptype=star N=831590 pos_shape=(831590, 3)
+[DBG] halo_id=67 ptype=gas N=2950586 pos_shape=(2950586, 3)
+[DBG] halo_id=67 ptype=dm N=3281215 pos_shape=(3281215, 3)
+[DBG] halo_id=67 ptype=star N=652782 pos_shape=(652782, 3)
+[DBG] halo_id=90 C_max=10 Rmax=7.81661
+[DBG] halo_id=40 ptype=gas N=3553368 pos_shape=(3553368, 3)
+[DBG] halo_id=40 ptype=dm N=3880150 pos_shape=(3880150, 3)
+[DBG] halo_id=40 ptype=star N=686395 pos_shape=(686395, 3)
+[DBG] halo_id=103 R200=0.748159 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=79 ptype=gas N=3006722 pos_shape=(3006722, 3)
+[DBG] halo_id=79 ptype=dm N=3369192 pos_shape=(3369192, 3)
+[DBG] halo_id=79 ptype=star N=808109 pos_shape=(808109, 3)
+[DBG] halo_id=59 ptype=gas N=3429008 pos_shape=(3429008, 3)
+[DBG] halo_id=59 ptype=dm N=3923486 pos_shape=(3923486, 3)
+[DBG] halo_id=59 ptype=star N=993395 pos_shape=(993395, 3)
+[DBG] halo_id=93 C_max=10 Rmax=7.7669
+[DBG] halo_id=104 R200=0.747175 box=147.61890702961236 C_search=10 C_list(min/max)=0.05/10
+[DBG] halo_id=92 C_max=10 Rmax=7.77373

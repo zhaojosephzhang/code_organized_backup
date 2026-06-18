@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -q SQUID
+#PBS -N R500_Dala_load_P
+#PBS --group=hp230089
+#PBS -l elapstim_req=30:00:00,cpunum_job=2
+#PBS -b 30
+#PBS -T intmpi
+cd $PBS_O_WORKDIR
+source activate zhangzhao-env
+mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -np 60  python3 500Mpc_nodes_parallell.py  > Nodes_1.txt

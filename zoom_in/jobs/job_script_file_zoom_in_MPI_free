@@ -1,0 +1,54 @@
+#!/bin/bash
+#PBS -N Zoom_in
+#PBS --group=hp240141
+#PBS -q SQUID
+#PBS -l elapstim_req=10:00:00,cpunum_job=50,memsz_job=248GB
+#PBS -b 5
+#PBS -T intmpi
+#PBS -v OMP_NUM_THREADS=50
+#PBS -M zzhang@astro-osaka.jp
+#PBS -mabe
+cd $PBS_O_WORKDIR
+source ~/.bashrc
+conda activate zhangzhao-env
+#module load BaseGCC
+#source activate zhangzhao-env
+#module load BaseCPU
+#module load BasePy
+
+
+# Dwarf - center - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py Dwarf center 2 > output_zoom_Dwarf_MPI_2R200_test.txt 2>&1 &
+
+# Dwarf - off - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py Dwarf off 2 > output_zoom_Dwarf_MPI_off_2R200.txt 2>&1 &
+
+# AGORA - center - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py AGORA center 2 > output_zoom_AGORA_MPI_2R200_test.txt 2>&1 &
+
+# AGORA - off - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py AGORA off 2 > output_zoom_AGORA_MPI_off_2R200.txt 2>&1 &
+
+# GalCluster - center - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py GalCluster center 2 > output_zoom_GalCluster_MPI_2R200.txt 2>&1 &
+
+# GalCluster - off - num_param=2
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 3 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py GalCluster off 2 > output_zoom_GalCluster_MPI_off_2R200.txt 2>&1 &
+
+# Dwarf - center - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py Dwarf center 3 > output_zoom_Dwarf_MPI_3R200.txt 2>&1 &
+
+# Dwarf - off - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py Dwarf off 3 > output_zoom_Dwarf_MPI_off_3R200.txt 2>&1 &
+
+# AGORA - center - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py AGORA center 3 > output_zoom_AGORA_MPI_3R200.txt 2>&1 &
+
+# AGORA - off - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py AGORA off 3 > output_zoom_AGORA_MPI_off_3R200.txt 2>&1 &
+
+# GalCluster - center - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py GalCluster center 3 > output_zoom_GalCluster_MPI_3R200.txt 2>&1 &
+
+# GalCluster - off - num_param=3
+#mpirun ${NQSV_MPIOPTS} -genv I_MPI_DEBUG 5 -genv I_MPI_PIN_DOMAIN=node -np 5 python3 $PBS_O_WORKDIR/Zoom_in_MPI_free.py GalCluster off 3 > output_zoom_GalCluster_MPI_off_3R200.txt 2>&1 &
